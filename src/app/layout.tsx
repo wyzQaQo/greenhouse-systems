@@ -3,8 +3,10 @@ import Navbar from "@/components/ui/Navbar";
 import Footer from "@/components/ui/Footer";
 import { buildOrganizationSchema, buildWebSiteSchema, renderJSONLD, buildFAQSchema } from "@/lib/seo-schema";
 import "./globals.css";
+import GoogleAnalytics from './components/GoogleAnalytics';
 
 export const metadata: Metadata = {
+  verification: { google: "b_3HY1OMsR0kQ9nVbwgszrQk7XxDSb7yGUS2MXGvWfE" },
   title: "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems Manufacturer",
   description:
     "Industrial-grade greenhouse blackout screen motors, rack & pinion drives, roll-up sidewall motors, and climate controllers. CE & UL certified. 500+ commercial greenhouse projects. Changzhou-based manufacturer.",
@@ -27,13 +29,13 @@ export const metadata: Metadata = {
     locale: "en_US",
   },
   alternates: {
-    canonical: "https://www.verdant-automation.com",
+    canonical: "https://100shade.com",
   },
 };
 
 const orgSchema = buildOrganizationSchema({
   name: "VERDANT AUTOMATION",
-  url: "https://www.verdant-automation.com",
+  url: "https://100shade.com",
   description:
     "Manufacturer of commercial greenhouse shading systems, blackout screen motors, gear motors, and climate automation solutions. Based in Changzhou — the global greenhouse components manufacturing hub.",
   telephone: "+86-519-8888-0000",
@@ -48,9 +50,9 @@ const orgSchema = buildOrganizationSchema({
 });
 
 const websiteSchema = buildWebSiteSchema(
-  "https://www.verdant-automation.com",
+  "https://100shade.com",
   "VERDANT AUTOMATION",
-  "https://www.verdant-automation.com/search?q={search_term_string}"
+  "https://100shade.com/search?q={search_term_string}"
 );
 
 const generalFAQSchema = buildFAQSchema([
@@ -85,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: renderJSONLD(generalFAQSchema) }} />
       </head>
       <body className="bg-[#0A1A0F] text-[#E8F5E9] antialiased">
+        <GoogleAnalytics />
         <Navbar />
         {children}
         <Footer />
