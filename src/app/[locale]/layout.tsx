@@ -6,6 +6,7 @@ import { hasLocale } from "next-intl";
 import { routing, localeDir, type Locale } from "@/i18n/routing";
 import { seo } from "@/data/seo";
 import { baseMetadata } from "@/lib/i18n-meta";
+import { GOOGLE_SITE_VERIFICATION } from "@/data/verify";
 import {
   buildOrganizationSchema,
   buildWebSiteSchema,
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!locale) notFound();
 
   const b = baseMetadata(locale, "");
-  return { ...b, title: { absolute: seo.title } };
+  return { ...b, title: { absolute: seo.title }, verification: { google: GOOGLE_SITE_VERIFICATION } };
 }
 
 // Site-wide structured data, emitted once per localized page.
