@@ -1,38 +1,31 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/ui/Navbar";
-import Footer from "@/components/ui/Footer";
-import { buildOrganizationSchema, buildWebSiteSchema, renderJSONLD, buildFAQSchema } from "@/lib/seo-schema";
+import {
+  buildOrganizationSchema,
+  buildWebSiteSchema,
+  buildFAQSchema,
+  renderJSONLD,
+} from "@/lib/seo-schema";
+import { seo } from "@/data/seo";
+import GoogleAnalytics from "./components/GoogleAnalytics";
 import "./globals.css";
-import GoogleAnalytics from './components/GoogleAnalytics';
 
 export const metadata: Metadata = {
   verification: { google: "b_3HY1OMsR0kQ9nVbwgszrQk7XxDSb7yGUS2MXGvWfE" },
-  title: "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems Manufacturer",
-  description:
-    "Industrial-grade greenhouse blackout screen motors, rack & pinion drives, roll-up sidewall motors, and climate controllers. CE & UL certified. 500+ commercial greenhouse projects. Changzhou-based manufacturer.",
-  keywords: [
-    "greenhouse shading system manufacturer",
-    "automated greenhouse gear motor",
-    "light deprivation greenhouse kits",
-    "greenhouse roll up motor wholesale",
-    "24V DC internal blackout screen motor for commercial greenhouse",
-    "commercial greenhouse drive systems",
-    "greenhouse ventilation motor supplier",
-    "greenhouse gear motor wholesale price",
-  ],
+  metadataBase: new URL("https://100shade.com"),
+  title: { default: seo.title, template: "%s | VERDANT AUTOMATION" },
+  description: seo.description,
+  keywords: [...seo.keywords],
   openGraph: {
-    title: "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems",
-    description:
-      "Precision-engineered gear motors, blackout screen systems, and climate control automation for next-generation commercial greenhouses. CE & UL certified.",
+    title: seo.openGraph.title,
+    description: seo.openGraph.description,
     type: "website",
-    siteName: "VERDANT AUTOMATION",
+    siteName: seo.openGraph.siteName,
     locale: "en_US",
   },
-  alternates: {
-    canonical: "https://100shade.com",
-  },
+  robots: { index: true, follow: true },
 };
 
+// Site-wide structured data (preserved from the single-locale build).
 const orgSchema = buildOrganizationSchema({
   name: "VERDANT AUTOMATION",
   url: "https://100shade.com",
@@ -80,7 +73,7 @@ const generalFAQSchema = buildFAQSchema([
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" suppressHydrationWarning className="dark">
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: renderJSONLD(orgSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: renderJSONLD(websiteSchema) }} />
@@ -88,9 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="bg-[#0A1A0F] text-[#E8F5E9] antialiased">
         <GoogleAnalytics />
-        <Navbar />
         {children}
-        <Footer />
       </body>
     </html>
   );

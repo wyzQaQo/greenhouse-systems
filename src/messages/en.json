@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "technology": "Technology",
+    "projects": "Projects",
+    "contact": "Contact",
+    "requestQuote": "Request quote"
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "certifications": "Certifications",
+    "rights": "All rights reserved",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "section": {
+    "catalog": "PRODUCT CATALOG",
+    "about": "ABOUT VERDANT",
+    "faq": "FAQ",
+    "getInTouch": "GET IN TOUCH",
+    "faqOrdering": "ORDERING FAQ",
+    "explore": "EXPLORE OUR SYSTEMS",
+    "productLines": "OUR PRODUCT LINES"
+  }
+}

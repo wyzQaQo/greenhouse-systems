@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "solutions": "Soluciones",
+    "technology": "Tecnología",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "requestQuote": "Solicitar"
+  },
+  "footer": {
+    "navigation": "presupuesto",
+    "contact": "Navegación",
+    "certifications": "Contacto",
+    "rights": "Certificaciones",
+    "privacy": "Todos",
+    "terms": "los"
+  },
+  "section": {
+    "catalog": "derechos",
+    "about": "reservados",
+    "faq": "Privacidad",
+    "getInTouch": "Términos",
+    "faqOrdering": "Catálogo",
+    "explore": "de",
+    "productLines": "productos"
+  }
+}

@@ -1,5 +1,5 @@
 /** Products now come from @/data/products to keep page and sitemap in sync. */
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { products } from "@/data/products";
 
 export default function ProductsPage() {

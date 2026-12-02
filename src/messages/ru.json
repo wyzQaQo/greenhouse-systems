@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Главная",
+    "products": "Продукция",
+    "solutions": "Решения",
+    "technology": "Технологии",
+    "projects": "Проекты",
+    "contact": "Контакты",
+    "requestQuote": "Запросить"
+  },
+  "footer": {
+    "navigation": "котировку",
+    "contact": "Навигация",
+    "certifications": "Контакты",
+    "rights": "Сертификаты",
+    "privacy": "Все",
+    "terms": "права"
+  },
+  "section": {
+    "catalog": "защищены",
+    "about": "Конфиденциальность",
+    "faq": "Условия",
+    "getInTouch": "Каталог",
+    "faqOrdering": "продукции",
+    "explore": "О",
+    "productLines": "нас"
+  }
+}

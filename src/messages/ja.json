@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "products": "製品",
+    "solutions": "ソリューション",
+    "technology": "技術",
+    "projects": "導入事例",
+    "contact": "お問い合わせ",
+    "requestQuote": "見積もり依頼"
+  },
+  "footer": {
+    "navigation": "ナビゲーション",
+    "contact": "お問い合わせ",
+    "certifications": "認証",
+    "rights": "無断転載を禁じます",
+    "privacy": "プライバシー",
+    "terms": "利用規約"
+  },
+  "section": {
+    "catalog": "製品カタログ",
+    "about": "会社概要",
+    "faq": "よくあるご質問",
+    "getInTouch": "お問い合わせ",
+    "faqOrdering": "受注よくあるご質問",
+    "explore": "私たちのシステム",
+    "productLines": "製品ライン"
+  }
+}
