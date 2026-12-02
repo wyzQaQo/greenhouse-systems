@@ -1,8 +1,17 @@
 "use client";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { companyInfo, navLinks } from "@/data/navigation";
 
-export default function Footer() {
+export default function Footer({ locale: _locale }: { locale?: string }) {
+  const t = useTranslations("footer");
+  const nav = useTranslations("nav");
+
+  const items = navLinks.map((l) => {
+    const key = l.label.toLowerCase();
+    return { href: l.href, label: nav.raw(key) || l.label };
+  });
+
   return (
     <footer className="border-t border-white/5 bg-[#0A1A0F] relative z-10">
       <div className="max-w-[1400px] mx-auto px-6 py-16">
@@ -13,37 +22,26 @@ export default function Footer() {
                 <span className="text-white font-bold text-sm">V</span>
               </div>
               <div>
-                <div className="text-white font-bold text-sm">
-                  {companyInfo.shortName}
-                </div>
+                <div className="text-white font-bold text-sm">{companyInfo.shortName}</div>
                 <div className="text-[#7FA88C] text-xs">Automation</div>
               </div>
             </div>
             <p className="text-sm text-[#81C784] leading-relaxed mb-4">
-              {companyInfo.tagline}. CE &amp; UL certified motors for global
-              greenhouse projects.
+              {companyInfo.tagline}. CE &amp; UL certified motors for global greenhouse projects.
             </p>
           </div>
           <div>
-            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">
-              Navigation
-            </h4>
+            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">{t("navigation")}</h4>
             <div className="space-y-2">
-              {navLinks.map((l) => (
-                <Link
-                  key={l.href}
-                  href={l.href}
-                  className="block text-sm text-[#81C784] hover:text-[#F59E0B] transition-colors duration-200"
-                >
+              {items.map((l) => (
+                <Link key={l.href} href={l.href} className="block text-sm text-[#81C784] hover:text-[#F59E0B] transition-colors duration-200">
                   {l.label}
                 </Link>
               ))}
             </div>
           </div>
           <div>
-            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">
-              Contact
-            </h4>
+            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">{t("contact")}</h4>
             <div className="space-y-2 text-sm text-[#81C784]">
               <p>T: {companyInfo.phone}</p>
               <p>E: {companyInfo.email}</p>
@@ -51,9 +49,7 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">
-              Certifications
-            </h4>
+            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">{t("certifications")}</h4>
             <div className="space-y-1 text-sm text-[#81C784]">
               <p>CE Certified</p>
               <p>UL Listed Motors</p>
@@ -64,22 +60,11 @@ export default function Footer() {
         </div>
         <div className="mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-[#7FA88C]">
-            &copy; {new Date().getFullYear()} {companyInfo.name}. All rights
-            reserved.
+            &copy; {new Date().getFullYear()} {companyInfo.name}. {t("rights")}.
           </p>
           <div className="flex gap-6">
-            <Link
-              href="/privacy"
-              className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200"
-            >
-              Privacy
-            </Link>
-            <Link
-              href="/terms"
-              className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200"
-            >
-              Terms
-            </Link>
+            <Link href="/privacy" className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200">{t("privacy")}</Link>
+            <Link href="/terms" className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200">{t("terms")}</Link>
           </div>
         </div>
       </div>

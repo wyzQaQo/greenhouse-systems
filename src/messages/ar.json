@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "solutions": "الحلول",
+    "technology": "التقنية",
+    "projects": "المشاريع",
+    "contact": "اتصل",
+    "requestQuote": "بنا"
+  },
+  "footer": {
+    "navigation": "اطلب",
+    "contact": "عرض",
+    "certifications": "سعر",
+    "rights": "التنقل",
+    "privacy": "اتصل",
+    "terms": "بنا"
+  },
+  "section": {
+    "catalog": "الشهادات",
+    "about": "جميع",
+    "faq": "الحقوق",
+    "getInTouch": "محفوظة",
+    "faqOrdering": "الخصوصية",
+    "explore": "الشروط",
+    "productLines": "كتالوج"
+  }
+}

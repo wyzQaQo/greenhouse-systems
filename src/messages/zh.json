@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "solutions": "解决方案",
+    "technology": "技术",
+    "projects": "案例",
+    "contact": "联系我们",
+    "requestQuote": "获取报价"
+  },
+  "footer": {
+    "navigation": "导航",
+    "contact": "联系方式",
+    "certifications": "认证",
+    "rights": "保留所有权利",
+    "privacy": "隐私",
+    "terms": "条款"
+  },
+  "section": {
+    "catalog": "产品目录",
+    "about": "关于我们",
+    "faq": "常见问题",
+    "getInTouch": "联系我们",
+    "faqOrdering": "订购常见问题",
+    "explore": "了解我们的系统",
+    "productLines": "我们的产品线"
+  }
+}

@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { stats } from "@/data/navigation";
 
 export default function AboutPage() {

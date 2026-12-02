@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Start",
+    "products": "Produkte",
+    "solutions": "Lösungen",
+    "technology": "Technologie",
+    "projects": "Projekte",
+    "contact": "Kontakt",
+    "requestQuote": "Anfrage"
+  },
+  "footer": {
+    "navigation": "stellen",
+    "contact": "Navigation",
+    "certifications": "Kontakt",
+    "rights": "Zertifizierungen",
+    "privacy": "Alle",
+    "terms": "Rechte"
+  },
+  "section": {
+    "catalog": "vorbehalten",
+    "about": "Datenschutz",
+    "faq": "AGB",
+    "getInTouch": "Produktkatalog",
+    "faqOrdering": "Über",
+    "explore": "uns",
+    "productLines": "FAQ"
+  }
+}

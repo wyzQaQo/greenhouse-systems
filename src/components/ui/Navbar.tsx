@@ -1,9 +1,25 @@
 "use client";
 import { useState, useEffect } from "react";
-import Link from "next/link";
-import { navLinks, companyInfo } from "@/data/navigation";
+import { useTranslations } from "next-intl";
+import { useLocale } from "next-intl";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
+import { localesMeta } from "@/i18n/locales";
+import { companyInfo } from "@/data/navigation";
 
-export default function Navbar() {
+const NAV_ITEMS: { key: string; href: string }[] = [
+  { key: "products", href: "/products" },
+  { key: "solutions", href: "/about#solutions" },
+  { key: "technology", href: "/about#tech" },
+  { key: "projects", href: "/about#projects" },
+  { key: "contact", href: "/contact" },
+];
+
+export default function Navbar({ locale: _locale }: { locale?: string }) {
+  const t = useTranslations("nav");
+  const locale = useLocale();
+  const router = useRouter();
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   useEffect(() => {
@@ -11,6 +27,10 @@ export default function Navbar() {
     window.addEventListener("scroll", h, { passive: true });
     return () => window.removeEventListener("scroll", h);
   }, []);
+
+  const switchLocale = (next: string) => {
+    if (next !== locale) router.replace(pathname, { locale: next as never });
+  };
 
   return (
     <header
@@ -33,61 +53,68 @@ export default function Navbar() {
             <div className="text-[#7FA88C] text-xs">{companyInfo.tagline}</div>
           </div>
         </Link>
+
         <div className="hidden lg:flex items-center gap-8">
-          {navLinks.map((l) => (
+          {NAV_ITEMS.map((item) => (
             <Link
-              key={l.href}
-              href={l.href}
+              key={item.href}
+              href={item.href}
               className="text-sm text-[#81C784] hover:text-[#F59E0B] transition-colors duration-200 relative group"
             >
-              {l.label}
+              {t(item.key)}
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#F59E0B] transition-[width] duration-200 group-hover:w-full" />
             </Link>
           ))}
         </div>
-        <Link
-          href="/contact"
-          className="hidden lg:block btn-glass btn-primary text-xs px-5 py-2.5"
-        >
-          Request quote
-        </Link>
+
+        <div className="hidden lg:flex items-center gap-3">
+          {/* Locale switcher */}
+          <select
+            aria-label="Language"
+            value={locale}
+            onChange={(e) => switchLocale(e.target.value)}
+            className="bg-white/5 border border-white/10 rounded-lg px-2 py-1.5 text-xs text-[#81C784] focus:border-[#F59E0B] focus:outline-none"
+          >
+            {routing.locales.map((code) => (
+              <option key={code} value={code} className="bg-[#0A1A0F] text-white">
+                {localesMeta[code]}
+              </option>
+            ))}
+          </select>
+          <Link
+            href="/contact"
+            className="btn-glass btn-primary text-xs px-5 py-2.5"
+          >
+            {t("requestQuote")}
+          </Link>
+        </div>
+
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="lg:hidden p-2 min-h-11 min-w-11 flex flex-col items-center justify-center"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
         >
-          <div
-            className={`w-6 h-0.5 bg-white mb-1.5 transition-transform duration-200 ${
-              mobileOpen ? "rotate-45 translate-y-1" : ""
-            }`}
-          />
-          <div
-            className={`w-6 h-0.5 bg-white mb-1.5 transition-opacity duration-200 ${
-              mobileOpen ? "opacity-0" : ""
-            }`}
-          />
-          <div
-            className={`w-6 h-0.5 bg-white transition-transform duration-200 ${
-              mobileOpen ? "-rotate-45 -translate-y-3" : ""
-            }`}
-          />
+          <div className={`w-6 h-0.5 bg-white mb-1.5 transition-transform duration-200 ${mobileOpen ? "rotate-45 translate-y-1" : ""}`} />
+          <div className={`w-6 h-0.5 bg-white mb-1.5 transition-opacity duration-200 ${mobileOpen ? "opacity-0" : ""}`} />
+          <div className={`w-6 h-0.5 bg-white transition-transform duration-200 ${mobileOpen ? "-rotate-45 -translate-y-3" : ""}`} />
         </button>
       </nav>
+
       <div
         className={`lg:hidden fixed top-[72px] left-0 right-0 bg-[#0A1A0F]/95 backdrop-blur-xl border-b border-white/5 transition-[max-height] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           mobileOpen ? "max-h-96" : "max-h-0"
         } overflow-hidden`}
       >
         <div className="px-6 py-6 flex flex-col gap-4">
-          {navLinks.map((l) => (
+          {NAV_ITEMS.map((item) => (
             <Link
-              key={l.href}
-              href={l.href}
+              key={item.href}
+              href={item.href}
               onClick={() => setMobileOpen(false)}
               className="text-[#81C784] hover:text-[#F59E0B] transition-colors duration-200"
             >
-              {l.label}
+              {t(item.key)}
             </Link>
           ))}
           <Link
@@ -95,7 +122,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen(false)}
             className="btn-glass btn-primary text-center text-sm py-3"
           >
-            Request quote
+            {t("requestQuote")}
           </Link>
         </div>
       </div>
