@@ -8,8 +8,8 @@ export default function HomePage() {
   return (
     <main className="relative z-10 w-full overflow-x-hidden">
       <HeroSection />
-      <StatsBar />
       <ProductShowcase />
+      <StatsBar />
       <TechnologySection />
       <WhyChooseUs />
       <IndustriesSection />
@@ -26,37 +26,32 @@ function HeroSection() {
     <section className="relative overflow-hidden bg-[#0A1A0F]">
       {/* ambient texture (static) */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 right-[-10%] h-[520px] w-[520px] rounded-full bg-[#4CAF50]/10 blur-[140px]" />
+        <div className="absolute -top-24 left-1/2 h-[560px] w-[880px] -translate-x-1/2 rounded-full bg-[#4CAF50]/10 blur-[160px]" />
         <div className="absolute bottom-[-20%] left-[-10%] h-[420px] w-[420px] rounded-full bg-[#F59E0B]/10 blur-[120px]" />
       </div>
 
-      <div className="relative mx-auto flex min-h-[100dvh] w-full max-w-[1400px] flex-col justify-center px-6 pb-16 pt-28 lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-14 lg:pb-24">
-        <div>
-          <h1 className="text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.02] tracking-[-0.03em] text-[#E8F5E9]">
-            Intelligent{" "}
-            <span className="text-[#F59E0B]">shading &amp; drive</span>{" "}
-            systems
-          </h1>
-          <p className="mt-6 max-w-[44ch] text-lg leading-relaxed text-[#81C784]">
-            Precision gear motors, blackout screen systems and climate control
-            automation for commercial greenhouses.
-          </p>
-          <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
-            <Link href="/contact" className="btn-glass btn-primary">
-              Get a quote
-            </Link>
-            <Link
-              href="/products"
-              className="inline-flex min-h-11 items-center gap-2 py-3 text-[15px] font-semibold text-[#81C784] transition-colors duration-200 hover:text-[#F59E0B]"
-            >
-              Explore products <span aria-hidden>&rarr;</span>
-            </Link>
-          </div>
+      {/* Centered monumental headline — full-width, not a 50/50 split */}
+      <div className="relative mx-auto flex w-full max-w-[1400px] flex-col items-center px-6 pb-10 pt-36 text-center lg:pt-40">
+        <h1 className="max-w-[20ch] text-[clamp(2.75rem,6.5vw,5.5rem)] font-bold leading-[1.0] tracking-[-0.035em] text-[#E8F5E9]">
+          Intelligent <span className="text-[#F59E0B]">shading &amp; drive</span> systems
+        </h1>
+        <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-[#81C784]">
+          Precision gear motors, blackout screen systems and climate control
+          automation for commercial greenhouses.
+        </p>
+        <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+          <Link href="/contact" className="btn-glass btn-primary">
+            Get a quote
+          </Link>
+          <Link href="/products" className="btn-glass">
+            Explore products
+          </Link>
         </div>
+      </div>
 
-        <div className="mt-14 lg:mt-0">
-          <ShadeScreenVisual />
-        </div>
+      {/* Wide tactile stage — full-width preview below the fold */}
+      <div className="relative mx-auto w-full max-w-[1400px] px-6 pb-20 lg:pb-24">
+        <ShadeScreenVisual />
       </div>
     </section>
   );
@@ -65,13 +60,13 @@ function HeroSection() {
 /* Shade-screen visual — one-time "screen closes" gesture, honors reduced motion */
 function ShadeScreenVisual() {
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-white/10 shadow-[0_24px_80px_-24px_rgba(0,0,0,0.6)]">
-      <div className="relative h-[260px] sm:h-[340px] lg:h-[480px]">
+    <div className="relative overflow-hidden rounded-3xl border border-white/10 shadow-[0_24px_80px_-24px_rgba(0,0,0,0.6)]">
+      <div className="relative h-[280px] w-full sm:h-[360px] lg:h-[440px]">
         <div className="absolute inset-0 bg-gradient-to-br from-[#122B1B] via-[#0F2415] to-[#0A1A0F]" />
         <div className="shade-slats absolute inset-0" aria-hidden />
         <div className="shade-sweep absolute inset-0" aria-hidden />
 
-        <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4">
+        <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 sm:bottom-6 sm:left-6 sm:right-6">
           <div className="rounded-xl border border-white/10 bg-[#0A1A0F]/70 px-4 py-3 backdrop-blur">
             <p className="text-sm font-semibold text-[#E8F5E9]">
               Blackout screen system

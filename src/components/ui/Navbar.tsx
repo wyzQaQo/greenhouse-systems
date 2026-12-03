@@ -47,10 +47,10 @@ export default function Navbar({ locale: _locale }: { locale?: string }) {
             <span className="text-white font-bold text-sm">V</span>
           </div>
           <div className="hidden sm:block">
-            <div className="text-white font-bold text-sm tracking-tight">
+            <div className="text-white font-bold text-base tracking-tight">
               {companyInfo.shortName}
             </div>
-            <div className="text-[#7FA88C] text-xs">{companyInfo.tagline}</div>
+            <div className="text-[#7FA88C] text-sm">{companyInfo.tagline}</div>
           </div>
         </Link>
 
@@ -73,7 +73,7 @@ export default function Navbar({ locale: _locale }: { locale?: string }) {
             aria-label="Language"
             value={locale}
             onChange={(e) => switchLocale(e.target.value)}
-            className="bg-white/5 border border-white/10 rounded-lg px-2 py-1.5 text-xs text-[#81C784] focus:border-[#F59E0B] focus:outline-none"
+            className="bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-sm text-[#81C784] focus:border-[#F59E0B] focus:outline-none"
           >
             {routing.locales.map((code) => (
               <option key={code} value={code} className="bg-[#0A1A0F] text-white">
@@ -83,7 +83,7 @@ export default function Navbar({ locale: _locale }: { locale?: string }) {
           </select>
           <Link
             href="/contact"
-            className="btn-glass btn-primary text-xs px-5 py-2.5"
+            className="btn-glass btn-primary text-sm px-5 py-2.5"
           >
             {t("requestQuote")}
           </Link>

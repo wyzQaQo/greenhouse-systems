@@ -1,6 +1,5 @@
 export const localesMeta: Record<string, string> = {
   en: "English",
-  zh: "中文",
   de: "Deutsch",
   fr: "Français",
   es: "Español",

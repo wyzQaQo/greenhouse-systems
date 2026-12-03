@@ -22,8 +22,8 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
                 <span className="text-white font-bold text-sm">V</span>
               </div>
               <div>
-                <div className="text-white font-bold text-sm">{companyInfo.shortName}</div>
-                <div className="text-[#7FA88C] text-xs">Automation</div>
+                <div className="text-white font-bold text-base">{companyInfo.shortName}</div>
+                <div className="text-[#7FA88C] text-sm">Automation</div>
               </div>
             </div>
             <p className="text-sm text-[#81C784] leading-relaxed mb-4">
@@ -31,7 +31,7 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
             </p>
           </div>
           <div>
-            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">{t("navigation")}</h4>
+            <h4 className="text-sm font-semibold text-[#E8F5E9] mb-4">{t("navigation")}</h4>
             <div className="space-y-2">
               {items.map((l) => (
                 <Link key={l.href} href={l.href} className="block text-sm text-[#81C784] hover:text-[#F59E0B] transition-colors duration-200">
@@ -41,7 +41,7 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
             </div>
           </div>
           <div>
-            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">{t("contact")}</h4>
+            <h4 className="text-sm font-semibold text-[#E8F5E9] mb-4">{t("contact")}</h4>
             <div className="space-y-2 text-sm text-[#81C784]">
               <p>T: {companyInfo.phone}</p>
               <p>E: {companyInfo.email}</p>
@@ -49,7 +49,7 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
             </div>
           </div>
           <div>
-            <h4 className="text-xs font-semibold text-[#E8F5E9] uppercase tracking-[0.08em] mb-4">{t("certifications")}</h4>
+            <h4 className="text-sm font-semibold text-[#E8F5E9] mb-4">{t("certifications")}</h4>
             <div className="space-y-1 text-sm text-[#81C784]">
               <p>CE Certified</p>
               <p>UL Listed Motors</p>

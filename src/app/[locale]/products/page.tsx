@@ -3,41 +3,63 @@ import { Link } from "@/i18n/navigation";
 import { products } from "@/data/products";
 
 export default function ProductsPage() {
-
-
   return (
     <main className="overflow-x-hidden w-full max-w-full relative z-10">
       <section className="min-h-[40vh] flex items-center border-b border-white/5">
-        <div className="max-w-[1400px] mx-auto px-6 pt-32 pb-16 w-full">
-          <div className="section-tag mb-4">PRODUCT CATALOG</div>
-          <h1 className="text-[clamp(2rem,5vw,3.5rem)] font-bold mb-4">Greenhouse <span className="text-[#F59E0B]">Automation</span> Components</h1>
-          <p className="text-[#81C784] max-w-[600px]">Industrial-grade motors, fabrics, controllers, and drive assemblies for commercial greenhouse projects worldwide.</p>
+        <div className="max-w-[1400px] mx-auto px-6 pt-36 pb-16 w-full">
+          <h1 className="max-w-[20ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.02] tracking-[-0.03em] mb-5">
+            Greenhouse <span className="text-[#F59E0B]">Automation</span> Components
+          </h1>
+          <p className="max-w-[58ch] text-base leading-relaxed text-[#81C784]">
+            Industrial-grade motors, fabrics, controllers, and drive assemblies
+            for commercial greenhouse projects worldwide.
+          </p>
         </div>
       </section>
-      <section className="py-16">
+      <section className="py-16 md:py-24">
         <div className="max-w-[1400px] mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {products.map((p) => (
-              <div key={p.name} className="glass-card group !p-0 overflow-hidden">
+              <article
+                key={p.name}
+                className="glass-card group !p-0 overflow-hidden flex flex-col"
+              >
                 <div className="relative h-52 overflow-hidden">
-                  <img src={p.img} alt={p.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0F2415]" />
-                  <span className="absolute top-3 right-3 text-[8px] bg-[#F59E0B]/20 text-[#F59E0B] px-2 py-1 rounded-full border border-[#F59E0B]/30">{p.tag}</span>
+                  <img
+                    src={p.img}
+                    alt={p.name}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0F2415] to-transparent" />
+                  <span className="absolute top-3 right-3 rounded-full bg-[#0A1A0F]/70 border border-[#F59E0B]/30 px-3 py-1 text-[13px] font-medium text-[#F59E0B] backdrop-blur">
+                    {p.tag}
+                  </span>
                 </div>
-                <div className="p-5">
-                  <h3 className="font-bold text-sm mb-1 group-hover:text-[#F59E0B] transition-colors">{p.name}</h3>
-                  <p className="text-xs text-[#81C784]/70 mb-4">{p.desc}</p>
-                  <div className="grid grid-cols-2 gap-2 mb-4">
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="text-lg font-semibold text-[#E8F5E9] mb-2 group-hover:text-[#F59E0B] transition-colors duration-200">
+                    {p.name}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-[#81C784]">
+                    {p.desc}
+                  </p>
+                  <dl className="mt-4 grid grid-cols-2 gap-2">
                     {p.feat.map((f) => (
-                      <div key={f.l} className="bg-white/5 rounded-lg p-2">
-                        <div className="text-[8px] text-[#4A7C59] uppercase">{f.l}</div>
-                        <div className="text-[10px] font-bold text-white">{f.v}</div>
+                      <div key={f.l} className="rounded-lg bg-white/5 px-3 py-2">
+                        <dt className="text-[13px] text-[#7FA88C]">{f.l}</dt>
+                        <dd className="text-[13px] font-bold tabular-nums text-[#E8F5E9]">
+                          {f.v}
+                        </dd>
                       </div>
                     ))}
-                  </div>
-                  <Link href="/contact" className="btn-glass btn-primary text-[10px] w-full justify-center py-2 text-center block">REQUEST QUOTE</Link>
+                  </dl>
+                  <Link
+                    href="/contact"
+                    className="btn-glass btn-primary mt-5 w-full justify-center text-center"
+                  >
+                    Request quote
+                  </Link>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
