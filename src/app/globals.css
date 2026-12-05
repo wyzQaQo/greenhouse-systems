@@ -20,7 +20,13 @@
   --glass-highlight: rgba(255, 255, 255, 0.06);
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+/* Reset must live in @layer base so Tailwind v4 utility classes (padding-*/margin-*)
+   can override it. An un-layered `*{padding:0}` beats every utility because
+   un-layered styles always win over layered styles, zeroing ALL pt-*/pb-*/px-*
+   site-wide — the root cause of the hero collapsing into the navbar. */
+@layer base {
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+}
 html { scroll-behavior: smooth; background: var(--bg-deep); color: var(--fg-primary); }
 body { background: var(--bg-deep); overflow-x: hidden; min-height: 100dvh; }
 
