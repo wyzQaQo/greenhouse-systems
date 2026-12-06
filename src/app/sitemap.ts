@@ -4,11 +4,13 @@ import { navLinks } from "@/data/navigation";
 
 const BASE_URL = "https://100shade.com";
 
-const CORE: Array<{ path: string; priority: number; frequency: "weekly" | "monthly" }> = [
+const CORE: Array<{ path: string; priority: number; frequency: "weekly" | "monthly" | "yearly" }> = [
   { path: "", priority: 1.0, frequency: "weekly" },
   { path: "/products", priority: 0.9, frequency: "weekly" },
   { path: "/about", priority: 0.6, frequency: "monthly" },
   { path: "/contact", priority: 0.7, frequency: "monthly" },
+  { path: "/privacy", priority: 0.3, frequency: "yearly" },
+  { path: "/terms", priority: 0.3, frequency: "yearly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
