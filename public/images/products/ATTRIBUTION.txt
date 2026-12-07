@@ -1,0 +1,34 @@
+Image attribution / 图片来源与授权
+=================================
+
+All photographs in this folder are published under free licences on Wikimedia Commons
+(Public Domain, CC BY, CC BY-SA). Each file is re-hosted locally; nothing is hot-linked
+from a third party. Where a licence requires attribution (CC BY / CC BY-SA), the author,
+licence and source are listed below.
+
+Every image is a genuine photograph of real equipment, greenhouse or crop. None is an AI
+image, a stock mock-up or a competitor catalogue shot.
+
++-------------------------------+--------------------------------------------------------+------------------+--------------+--------------------------------------------------+---------------------------------------------------------------+
+| Local file                    | Commons file                                           | Author           | Licence      | Licence URL                                      | Source (Commons file page)                                    |
++-------------------------------+--------------------------------------------------------+------------------+--------------+--------------------------------------------------+---------------------------------------------------------------+
+| p1-blackout-screen-motor.webp | Unipolar stepper motor with reduction gear mechanism.jpg| Kushagra Keshari | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/  | https://commons.wikimedia.org/wiki/File:Unipolar_stepper_motor_with_reduction_gear_mechanism.jpg |
+| p2-gear-motor-3phase.webp     | Gearbox on Small Electric Motor (50448613406).jpg      | Daniel Garcia    | CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0/  | https://commons.wikimedia.org/wiki/File:Gearbox_on_Small_Electric_Motor_(50448613406).jpg |
+| p3-rollup-sidewall-motor.webp | Asatech ASA-9829B-B01-01 - tray motor and limit switch-3262.jpg | Raimond Spekking | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/wiki/File:Asatech_ASA-9829B-B01-01_-_tray_motor_and_limit_switch-3262.jpg |
+| p4-blackout-screen-fabric.webp| Agricultural shade net.jpg                             | Sandhiya Rangasami | CC BY 4.0  | https://creativecommons.org/licenses/by/4.0/     | https://commons.wikimedia.org/wiki/File:Agricultural_shade_net.jpg |
+| p5-climate-controller.webp    | Net house.jpg                                          | Goodmorninghpvn  | CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/  | https://commons.wikimedia.org/wiki/File:Net_house.jpg |
+| p6-rack-pinion-assembly.webp  | Rack and Pinion Drive, Tyne Swing Bridge - geograph.org.uk - 966013.jpg | Stephen Horncastle | CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0/ | https://commons.wikimedia.org/wiki/File:Rack_and_Pinion_Drive,_Tyne_Swing_Bridge_-_geograph.org.uk_-_966013.jpg |
+| about-greenhouse-facility.webp| AT HAWAIIAN GREENHOUSE, INC, NEAR PAHOA, ANTHURIUMS GROW UNDER A SUN SCREEN ... NARA - 554105.jpg | Charles O'Rear (US National Archives) | Public domain | (PD) | https://commons.wikimedia.org/wiki/File:AT_HAWAIIAN_GREENHOUSE,_INC,_NEAR_PAHOA,_ANTHURIUMS_GROW_UNDER_A_SUN_SCREEN._THIS_AREA_IS_ENTIRELY_AGRICULTURAL_-_NARA_-_554105.jpg |
++-------------------------------+--------------------------------------------------------+------------------+--------------+--------------------------------------------------+---------------------------------------------------------------+
+
+Notes
+-----
+- CC BY / CC BY-SA require visible attribution where the image is displayed. The text
+  above is the attribution record for this repository; the site's credits/footer should
+  link to this file (or reproduce the relevant rows) so the requirement is met on the
+  published page.
+- CC BY-SA is share-alike for adapted versions of the image itself; displaying the
+  unmodified photo in a web page is not an adaptation, so attribution is what applies.
+- Sources were found via the Wikimedia Commons API (search + imageinfo) on 2026-12-07.
+  Licence, author and file page were read from each file's Commons metadata
+  (LicenseShortName / Artist / DescriptionUrl).
