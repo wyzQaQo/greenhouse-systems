@@ -10,7 +10,10 @@ export function localeAlternates(path = ""): Record<string, string> {
 }
 
 export function localeCanonical(locale: string, path = ""): string {
-  return `${SITE_URL}/${locale}${path}`;
+  // 2026-12-12 GSC audit: non-en bodies are untranslated English, so every
+  // locale canonicalizes to /en until real translations land. Self-canonicals
+  // on untranslated pages made Google pick its own canonical (32 pages).
+  return `${SITE_URL}/en${path}`;
 }
 
 /** Base metadata shared by every localized route. */
@@ -18,7 +21,6 @@ export function baseMetadata(locale: string, path = "") {
   return {
     alternates: {
       canonical: localeCanonical(locale, path),
-      languages: localeAlternates(path),
     },
     description: seo.description,
     keywords: [...seo.keywords],

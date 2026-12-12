@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { routing } from "@/i18n/routing";
 import { navLinks } from "@/data/navigation";
 
 const BASE_URL = "https://100shade.com";
@@ -23,7 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     CORE.find((r) => (r.path === "" ? "/" : r.path) === path)?.priority ?? 0.5;
 
   const entries: MetadataRoute.Sitemap = [];
-  for (const locale of routing.locales) {
+  // 2026-12-12 GSC audit: non-en bodies are untranslated English; only /en
+  // URLs stay in the sitemap until those locales get real translations.
+  for (const locale of ["en"]) {
     for (const path of paths) {
       entries.push({
         url: `${BASE_URL}/${locale}${path === "/" ? "" : path}`,
