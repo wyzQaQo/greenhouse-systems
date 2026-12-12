@@ -5,6 +5,7 @@ import { getMessages } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { routing, localeDir, type Locale } from "@/i18n/routing";
 import { seo } from "@/data/seo";
+import { companyInfo } from "@/data/navigation";
 import { baseMetadata } from "@/lib/i18n-meta";
 import { GOOGLE_SITE_VERIFICATION } from "@/data/verify";
 import {
@@ -43,7 +44,7 @@ const orgSchema = buildOrganizationSchema({
   description:
     "Manufacturer of commercial greenhouse shading systems, blackout screen motors, gear motors, and climate automation solutions. Based in Changzhou — the global greenhouse components manufacturing hub.",
   telephone: "+86-519-8888-0000",
-  email: "inquiry@verdant-automation.com",
+  email: companyInfo.email,
   address: {
     streetAddress: "No. 168, Taihu East Road",
     addressLocality: "Changzhou",
