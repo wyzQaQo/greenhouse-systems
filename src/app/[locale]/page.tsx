@@ -3,6 +3,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "re
 import { Link } from "@/i18n/navigation";
 import { companyInfo, stats } from "@/data/navigation";
 import { products } from "@/data/products";
+import { useCopy } from "@/lib/use-copy";
 
 export default function HomePage() {
   return (
@@ -22,6 +23,7 @@ export default function HomePage() {
 /* Hero — full-width, benefit-led, no 50/50 split, no KPI strip        */
 /* ------------------------------------------------------------------ */
 function HeroSection() {
+  const c = useCopy();
   return (
     <section className="relative overflow-hidden bg-[#0A1A0F]">
       {/* ambient texture (static) */}
@@ -33,18 +35,17 @@ function HeroSection() {
       {/* Centered monumental headline — full-width, not a 50/50 split */}
       <div className="relative mx-auto flex w-full max-w-[1400px] flex-col items-center px-6 pb-10 pt-36 text-center lg:pt-40">
         <h1 className="max-w-[20ch] text-[clamp(2.75rem,6.5vw,5.5rem)] font-bold leading-[1.0] tracking-[-0.035em] text-[#E8F5E9]">
-          Intelligent <span className="text-[#F59E0B]">shading &amp; drive</span> systems
+          {c.home.hero.h1a} <span className="text-[#F59E0B]">{c.home.hero.h1b}</span> {c.home.hero.h1c}
         </h1>
         <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-[#81C784]">
-          Precision gear motors, blackout screen systems and climate control
-          automation for commercial greenhouses.
+          {c.home.hero.sub}
         </p>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
           <Link href="/contact" className="btn-glass btn-primary">
-            Get a quote
+            {c.home.hero.ctaQuote}
           </Link>
           <Link href="/products" className="btn-glass">
-            Explore products
+            {c.home.hero.ctaProducts}
           </Link>
         </div>
       </div>
@@ -59,6 +60,7 @@ function HeroSection() {
 
 /* Shade-screen visual — one-time "screen closes" gesture, honors reduced motion */
 function ShadeScreenVisual() {
+  const c = useCopy();
   return (
     <div className="relative overflow-hidden rounded-3xl border border-white/10 shadow-[0_24px_80px_-24px_rgba(0,0,0,0.6)]">
       <div className="relative h-[280px] w-full sm:h-[360px] lg:h-[440px]">
@@ -69,10 +71,10 @@ function ShadeScreenVisual() {
         <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 sm:bottom-6 sm:left-6 sm:right-6">
           <div className="rounded-xl border border-white/10 bg-[#0A1A0F]/70 px-4 py-3 backdrop-blur">
             <p className="text-sm font-semibold text-[#E8F5E9]">
-              Blackout screen system
+              {c.home.visual.title}
             </p>
             <p className="mt-0.5 text-sm text-[#7FA88C]">
-              Rack &amp; pinion drive &middot; IP65 &middot; S1 duty
+              {c.home.visual.sub}
             </p>
           </div>
           <GearIcon className="h-10 w-10 shrink-0 text-[#F59E0B]" />
@@ -86,16 +88,17 @@ function ShadeScreenVisual() {
 /* Stats — separate band below the hero                                */
 /* ------------------------------------------------------------------ */
 function StatsBar() {
+  const c = useCopy();
   return (
     <section className="border-y border-white/5 bg-[#0F2415]/40">
       <div className="mx-auto w-full max-w-[1400px] px-6 py-12">
         <div className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-4">
           {stats.map((s, i) => (
-            <Reveal key={s.label} delay={i * 70} className="text-center">
+            <Reveal key={i} delay={i * 70} className="text-center">
               <div className="text-3xl font-semibold tabular-nums text-[#E8F5E9]">
                 <CountUp end={s.value} suffix={s.suffix} />
               </div>
-              <div className="mt-2 text-sm text-[#7FA88C]">{s.label}</div>
+              <div className="mt-2 text-sm text-[#7FA88C]">{c.stats[i]?.label}</div>
             </Reveal>
           ))}
         </div>
@@ -108,7 +111,10 @@ function StatsBar() {
 /* Products — curated catalog cards with bespoke motifs                */
 /* ------------------------------------------------------------------ */
 function ProductShowcase() {
-  const featured = [products[0], products[1], products[2], products[4]];
+  const c = useCopy();
+  // Indices into the 6-item catalog: skip the fabric (3) and show 4 headline motors.
+  const featuredIdx = [0, 1, 2, 4];
+  const featured = featuredIdx.map((i) => products[i]);
   const kind: Record<string, "motor" | "rack" | "rollup" | "controller"> = {
     [products[0].name]: "motor",
     [products[1].name]: "rack",
@@ -121,12 +127,10 @@ function ProductShowcase() {
       <div className="mx-auto w-full max-w-[1400px] px-6">
         <Reveal>
           <h2 className="max-w-[22ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
-            Automation components built for greenhouse conditions
+            {c.home.products.h2}
           </h2>
           <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[#81C784]">
-            From blackout screen motors to full climate control &mdash; every
-            component is load-tested for high-humidity, high-temperature
-            greenhouse duty.
+            {c.home.products.intro}
           </p>
         </Reveal>
 
@@ -139,13 +143,13 @@ function ProductShowcase() {
               >
                 <ProductMotif kind={kind[p.name]} />
                 <h3 className="mt-5 text-lg font-semibold text-[#E8F5E9] transition-colors duration-200 group-hover:text-[#F59E0B]">
-                  {p.name}
+                  {c.productsPage.products[featuredIdx[i]]?.name}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#81C784]">
-                  {p.desc}
+                  {c.productsPage.products[featuredIdx[i]]?.desc}
                 </p>
                 <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#F59E0B]">
-                  View product <span aria-hidden>&rarr;</span>
+                  {c.home.products.viewProduct} <span aria-hidden>&rarr;</span>
                 </span>
               </Link>
             </Reveal>
@@ -157,7 +161,7 @@ function ProductShowcase() {
             href="/products"
             className="inline-flex min-h-11 items-center gap-2 py-3 text-[15px] font-semibold text-[#81C784] transition-colors duration-200 hover:text-[#F59E0B]"
           >
-            View the full catalog <span aria-hidden>&rarr;</span>
+            {c.home.products.viewAll} <span aria-hidden>&rarr;</span>
           </Link>
         </div>
       </div>
@@ -180,31 +184,26 @@ function ProductMotif({ kind }: { kind: "motor" | "rack" | "rollup" | "controlle
 /* Technology — benefit-led, no eyebrow, no emoji                      */
 /* ------------------------------------------------------------------ */
 function TechnologySection() {
-  const features = [
-    { icon: "gear", title: "Helical gearboxes", desc: "Quiet helical gears, 50,000-hour service life and IP65 sealed housings built for high-humidity greenhouse environments." },
-    { icon: "motor", title: "Smart motor control", desc: "RS485/MODBUS position feedback, soft start/stop and overload protection with auto-reset." },
-    { icon: "fabric", title: "Anti-mold certified fabrics", desc: "UV-stabilized polyester with aluminum lamination for 100% blackout; flame retardant M2/B1." },
-    { icon: "climate", title: "Multi-zone climate logic", desc: "Integrated temperature, humidity and PAR sensing with PID-controlled vent positioning." },
-  ];
+  const c = useCopy();
+  const icons = ["gear", "motor", "fabric", "climate"];
   return (
     <section className="border-y border-white/5 bg-[#0F2415]/30 py-20 md:py-28">
       <div className="mx-auto w-full max-w-[1400px] px-6">
         <Reveal>
           <h2 className="max-w-[24ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
-            Engineered to run for years in heat and humidity
+            {c.home.technology.h2}
           </h2>
           <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[#81C784]">
-            Every system is built and load-tested in our Changzhou facility
-            before it ships.
+            {c.home.technology.intro}
           </p>
         </Reveal>
 
         <div className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2">
-          {features.map((f, i) => (
-            <Reveal key={f.title} delay={i * 70} className="h-full">
+          {c.home.technology.features.map((f, i) => (
+            <Reveal key={i} delay={i * 70} className="h-full">
               <div className="flex h-full gap-5 rounded-2xl border border-white/10 bg-[#0F2415]/50 p-6">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F59E0B]/10 text-[#F59E0B]">
-                  <TechIcon kind={f.icon} className="h-6 w-6" />
+                  <TechIcon kind={icons[i] ?? "climate"} className="h-6 w-6" />
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-[#E8F5E9]">{f.title}</h3>
@@ -223,32 +222,25 @@ function TechnologySection() {
 /* Why choose us — no decorative 01/02 numbering                       */
 /* ------------------------------------------------------------------ */
 function WhyChooseUs() {
-  const reasons = [
-    { title: "Changzhou manufacturing hub", desc: "Located in the global greenhouse components capital, with direct access to the world's largest supply chain for greenhouse motors and accessories." },
-    { title: "500+ projects delivered", desc: "From North American cannabis facilities to Middle Eastern desert agriculture — our motors run in 30+ countries." },
-    { title: "7-day sample turnaround", desc: "In-house CNC machining and motor winding. Custom torque and speed configurations within 48-hour engineering review." },
-    { title: "Complete system supply", desc: "Motors, rack & pinion, cables, controllers and fabrics — one supplier, one warranty, one point of contact." },
-  ];
+  const c = useCopy();
   return (
     <section className="py-20 md:py-28">
       <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 gap-10 px-6 lg:grid-cols-2 lg:gap-16">
         <Reveal>
           <h2 className="max-w-[20ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
-            One supplier for motors, drives and controls
+            {c.home.why.h2}
           </h2>
           <p className="mt-4 max-w-[56ch] text-base leading-relaxed text-[#81C784]">
-            We don&apos;t just sell motors &mdash; we engineer complete shading
-            and drive solutions that integrate with any greenhouse management
-            system.
+            {c.home.why.intro}
           </p>
           <Link href="/contact" className="btn-glass btn-primary mt-8">
-            Talk to an engineer
+            {c.home.why.cta}
           </Link>
         </Reveal>
 
         <ul className="space-y-4">
-          {reasons.map((r, i) => (
-            <Reveal key={r.title} delay={i * 70}>
+          {c.home.why.reasons.map((r, i) => (
+            <Reveal key={i} delay={i * 70}>
               <li className="flex gap-4 rounded-2xl border border-white/10 bg-[#0F2415]/40 p-5">
                 <span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-[#F59E0B]" aria-hidden />
                 <div>
@@ -268,30 +260,21 @@ function WhyChooseUs() {
 /* Industries — sentence case, no capsule chips                        */
 /* ------------------------------------------------------------------ */
 function IndustriesSection() {
-  const industries = [
-    "Cannabis cultivation",
-    "Desert agriculture",
-    "Hydroponic farms",
-    "Research greenhouses",
-    "Vegetable production",
-    "Floriculture",
-    "Vertical farming",
-    "University research",
-  ];
+  const c = useCopy();
   return (
     <section className="border-t border-white/5 py-20 md:py-24">
       <div className="mx-auto w-full max-w-[1400px] px-6">
         <Reveal>
           <h2 className="max-w-[26ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
-            Trusted across commercial greenhouse sectors
+            {c.home.industries.h2}
           </h2>
         </Reveal>
         <ul className="mt-10 grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 lg:grid-cols-4">
-          {industries.map((c, i) => (
-            <Reveal key={c} delay={i * 40}>
+          {c.home.industries.items.map((item, i) => (
+            <Reveal key={i} delay={i * 40}>
               <li className="flex items-center gap-3 border-t border-white/10 pt-4 text-[15px] text-[#E8F5E9]">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F59E0B]" aria-hidden />
-                {c}
+                {item}
               </li>
             </Reveal>
           ))}
@@ -305,28 +288,28 @@ function IndustriesSection() {
 /* CTA                                                                 */
 /* ------------------------------------------------------------------ */
 function CTASection() {
+  const c = useCopy();
   return (
     <section className="border-t border-white/5 py-20 md:py-28">
       <div className="mx-auto w-full max-w-[820px] px-6 text-center">
         <Reveal>
           <h2 className="mx-auto max-w-[20ch] text-[clamp(1.75rem,3.6vw,2.75rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
-            Ready to automate your greenhouse?
+            {c.home.cta.h2}
           </h2>
           <p className="mx-auto mt-4 max-w-[52ch] text-base leading-relaxed text-[#81C784]">
-            Tell us your greenhouse dimensions and crop type. We&apos;ll deliver
-            a complete shading and drive proposal within 48 hours.
+            {c.home.cta.intro}
           </p>
           <div className="mt-9 flex justify-center">
             <Link href="/contact" className="btn-glass btn-primary">
-              Request engineering review
+              {c.home.cta.button}
             </Link>
           </div>
           <div className="mt-12 flex flex-col items-center justify-center gap-3 text-[15px] text-[#81C784] sm:flex-row sm:gap-8">
-            <span>Tel {companyInfo.phone}</span>
+            <span>{c.home.cta.tel} {companyInfo.phone}</span>
             <span className="hidden h-4 w-px bg-white/15 sm:block" aria-hidden />
-            <span>WhatsApp {companyInfo.whatsapp}</span>
+            <span>{c.home.cta.whatsapp} {companyInfo.whatsapp}</span>
             <span className="hidden h-4 w-px bg-white/15 sm:block" aria-hidden />
-            <span>GMT+8 (Beijing)</span>
+            <span>{c.home.cta.timezone}</span>
           </div>
         </Reveal>
       </div>

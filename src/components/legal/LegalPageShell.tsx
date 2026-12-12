@@ -4,11 +4,13 @@ type Props = {
   title: ReactNode;
   intro: string;
   updated: string;
+  /** Translated "Last updated" label. */
+  updatedLabel: string;
   children: ReactNode;
 };
 
 /** Shared shell for static legal pages: same hero + prose rhythm as the rest of the site. */
-export default function LegalPageShell({ title, intro, updated, children }: Props) {
+export default function LegalPageShell({ title, intro, updated, updatedLabel, children }: Props) {
   return (
     <main className="overflow-x-hidden w-full max-w-full relative z-10">
       <section className="min-h-[36vh] flex items-center border-b border-white/5">
@@ -17,7 +19,9 @@ export default function LegalPageShell({ title, intro, updated, children }: Prop
             {title}
           </h1>
           <p className="max-w-[62ch] text-base leading-relaxed text-[#81C784]">{intro}</p>
-          <p className="mt-6 text-sm text-[#7FA88C]">Last updated: {updated}</p>
+          <p className="mt-6 text-sm text-[#7FA88C]">
+            {updatedLabel}: {updated}
+          </p>
         </div>
       </section>
 
@@ -28,4 +32,50 @@ export default function LegalPageShell({ title, intro, updated, children }: Prop
       </section>
     </main>
   );
+}
+
+/** One paragraph/list-item of translated legal copy; at most one key is set. */
+export type LegalBlock = { h2?: string; h3?: string; p?: string; li?: string };
+
+type BlocksProps = {
+  blocks: LegalBlock[];
+  /** Values interpolated for {placeholders} in the translated copy. */
+  vars: Record<string, string>;
+};
+
+/**
+ * Render translated legal copy, grouping a run of `li` blocks into a single list.
+ * Placeholder tokens such as {address} are filled from `vars`.
+ */
+export function LegalBlocks({ blocks, vars }: BlocksProps) {
+  const fill = (s: string) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+
+  const nodes: ReactNode[] = [];
+  let list: string[] = [];
+
+  const flush = () => {
+    if (!list.length) return;
+    nodes.push(
+      <ul key={`ul-${nodes.length}`}>
+        {list.map((item, i) => (
+          <li key={i}>{fill(item)}</li>
+        ))}
+      </ul>
+    );
+    list = [];
+  };
+
+  blocks.forEach((b, i) => {
+    if (b.li !== undefined) {
+      list.push(b.li);
+      return;
+    }
+    flush();
+    if (b.h2 !== undefined) nodes.push(<h2 key={i}>{fill(b.h2)}</h2>);
+    else if (b.h3 !== undefined) nodes.push(<h3 key={i}>{fill(b.h3)}</h3>);
+    else if (b.p !== undefined) nodes.push(<p key={i}>{fill(b.p)}</p>);
+  });
+  flush();
+
+  return <>{nodes.map((n, i) => <div key={i}>{n}</div>)}</>;
 }
