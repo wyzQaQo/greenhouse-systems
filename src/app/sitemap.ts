@@ -3,6 +3,8 @@ import { navLinks } from "@/data/navigation";
 
 const BASE_URL = "https://100shade.com";
 
+const LOCALES = ["en", "de", "fr", "es", "ru", "ar", "ja", "ko"];
+
 const CORE: Array<{ path: string; priority: number; frequency: "weekly" | "monthly" | "yearly" }> = [
   { path: "", priority: 1.0, frequency: "weekly" },
   { path: "/products", priority: 0.9, frequency: "weekly" },
@@ -22,9 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     CORE.find((r) => (r.path === "" ? "/" : r.path) === path)?.priority ?? 0.5;
 
   const entries: MetadataRoute.Sitemap = [];
-  // 2026-12-12 GSC audit: non-en bodies are untranslated English; only /en
-  // URLs stay in the sitemap until those locales get real translations.
-  for (const locale of ["en"]) {
+  // Real per-locale translations are live, so publish every localized URL again.
+  for (const locale of LOCALES) {
     for (const path of paths) {
       entries.push({
         url: `${BASE_URL}/${locale}${path === "/" ? "" : path}`,

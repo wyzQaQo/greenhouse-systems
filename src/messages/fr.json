@@ -9,20 +9,681 @@
     "requestQuote": "Demander"
   },
   "footer": {
-    "navigation": "un",
-    "contact": "devis",
-    "certifications": "Navigation",
-    "rights": "Contact",
-    "privacy": "Certifications",
-    "terms": "Tous"
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "certifications": "Certifications",
+    "rights": "Tous droits réservés",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation"
   },
   "section": {
-    "catalog": "droits",
-    "about": "réservés",
-    "faq": "Confidentialité",
-    "getInTouch": "Conditions",
-    "faqOrdering": "Catalogue",
-    "explore": "produits",
-    "productLines": "À"
+    "catalog": "CATALOGUE PRODUITS",
+    "about": "À PROPOS DE VERDANT",
+    "faq": "QUESTIONS FRÉQUENTES",
+    "getInTouch": "CONTACTEZ-NOUS",
+    "faqOrdering": "QUESTIONS SUR LES COMMANDES",
+    "explore": "DÉCOUVREZ NOS SYSTÈMES",
+    "productLines": "NOS GAMMES DE PRODUITS"
+  },
+  "copy": {
+    "brand": {
+      "tagline": "Systèmes d’ombrage & d’entraînement pour serres professionnelles",
+      "footerBrandSub": "Automatisation",
+      "address": "N° 168, route Taihu Est, Changzhou, Jiangsu, China — Pôle mondial des composants pour serres",
+      "footerCertLine": "Moteurs certifiés CE & UL pour les projets de serres dans le monde entier.",
+      "certifications": [
+        "Certification CE",
+        "Moteurs homologués UL",
+        "ISO 9001:2015",
+        "Étanchéité IP65"
+      ]
+    },
+    "a11y": {
+      "language": "Langue",
+      "openMenu": "Ouvrir le menu",
+      "closeMenu": "Fermer le menu"
+    },
+    "stats": [
+      {
+        "label": "Années d’expérience"
+      },
+      {
+        "label": "Site de production"
+      },
+      {
+        "label": "Projets de serres"
+      },
+      {
+        "label": "Fiabilité des moteurs"
+      }
+    ],
+    "seo": {
+      "title": "VERDANT AUTOMATION | Fabricant de systèmes d’ombrage & d’entraînement pour serres professionnelles",
+      "description": "Moteurs d’écrans occultants, entraînements à pignon & crémaillère, moteurs d’enroulement de parois latérales et régulateurs climatiques de qualité industrielle pour serres. Certifications CE & UL. Plus de 500 projets de serres professionnelles. Fabricant basé à Changzhou.",
+      "keywords": [
+        "fabricant de systèmes d’ombrage pour serres",
+        "motoréducteur pour automatisation de serres",
+        "kits d’occultation pour serres",
+        "vente en gros de moteurs d’enroulement pour serres",
+        "moteur tubulaire interne 24V DC pour écran occultant de serre professionnelle",
+        "systèmes d’entraînement pour serres professionnelles",
+        "fournisseur de moteurs de ventilation pour serres",
+        "prix de gros des motoréducteurs pour serres"
+      ],
+      "ogTitle": "VERDANT AUTOMATION | Systèmes d’ombrage & d’entraînement pour serres professionnelles",
+      "ogDescription": "Motoréducteurs de précision, systèmes d’écrans occultants et automatisation de la régulation climatique pour les serres professionnelles de nouvelle génération. Certifications CE & UL.",
+      "titles": {
+        "home": "VERDANT AUTOMATION | Fabricant de systèmes d’ombrage & d’entraînement pour serres professionnelles",
+        "products": "Produits | VERDANT AUTOMATION",
+        "about": "À propos | VERDANT AUTOMATION",
+        "contact": "Contact | VERDANT AUTOMATION",
+        "privacy": "Politique de confidentialité | VERDANT AUTOMATION",
+        "terms": "Conditions d’utilisation | VERDANT AUTOMATION"
+      },
+      "descriptions": {
+        "products": "Moteurs, toiles occultantes, ensembles d’entraînement et régulateurs climatiques de qualité industrielle pour les projets de serres professionnelles dans le monde entier.",
+        "about": "Fabricant basé à Changzhou de systèmes d’ombrage et d’entraînement pour serres professionnelles : motoréducteurs, ensembles à pignon & crémaillère, toiles occultantes et régulateurs climatiques.",
+        "contact": "Demandez un devis pour vos systèmes d’ombrage et d’entraînement de serre. Caractéristiques techniques, prix et délais sous 24-48 heures.",
+        "privacy": "Comment VERDANT AUTOMATION collecte, utilise, conserve et protège les données personnelles transmises via 100shade.com, notamment les formulaires de demande, les e-mails et les données d’analyse.",
+        "terms": "Conditions régissant l’utilisation de 100shade.com et les modalités selon lesquelles VERDANT AUTOMATION fournit des devis, des produits et une assistance pour les systèmes d’ombrage et d’entraînement de serres professionnelles."
+      }
+    },
+    "schema": {
+      "orgDescription": "Fabricant de systèmes d’ombrage pour serres professionnelles, de moteurs d’écrans occultants, de motoréducteurs et de solutions d’automatisation climatique. Basé à Changzhou — pôle mondial de fabrication de composants pour serres.",
+      "faq": [
+        {
+          "question": "Quel type de moteur choisir pour un écran occultant de serre professionnelle ?",
+          "answer": "Pour les systèmes d’occultation totale des serres professionnelles, nous recommandons nos moteurs tubulaires internes 24V DC avec un couple de 60NM. Ces moteurs présentent un indice de protection IP65, des résistances chauffantes anticondensation et une communication MODBUS RS485 pour l’intégration aux régulateurs climatiques. Pour les installations plus grandes, dépassant 50 mètres, nos motoréducteurs triphasés de 200NM à pignon & crémaillère fournissent la puissance nécessaire en service continu S1."
+        },
+        {
+          "question": "Comment calculer le couple nécessaire pour mon moteur d’ombrage de serre ?",
+          "answer": "Le couple nécessaire dépend de la largeur de l’écran, de sa masse par mètre carré et du mécanisme d’entraînement. À titre indicatif, les écrans occultants de 200-300g/m2 installés dans une serre de 50m nécessitent généralement 50-80NM pour les systèmes à enroulement et 150-200NM pour les entraînements à pignon & crémaillère. Notre équipe d’ingénierie réalise des calculs détaillés selon les dimensions précises de votre serre — contactez-nous avec les caractéristiques de votre projet pour bénéficier d’une consultation gratuite."
+        },
+        {
+          "question": "Vos moteurs pour serres sont-ils certifiés pour les marchés nord-américain et européen ?",
+          "answer": "Oui. Tous les moteurs VERDANT bénéficient de la certification CE pour le marché européen et de l’homologation UL pour l’Amérique du Nord. Nos produits sont conformes aux directives RoHS et sont testés par TUV Rheinland. Chaque expédition comprend un dossier documentaire complet avec déclaration de conformité, rapports d’essais et certificats des matériaux."
+        },
+        {
+          "question": "Quel est le délai habituel pour les systèmes d’ombrage de serre ?",
+          "answer": "Les moteurs et systèmes d’écrans standard sont expédiés sous 15-25 jours. Les configurations de couple et de vitesse sur mesure nécessitent une étude technique sous 48 heures. Les commandes pour les grands projets de serres professionnelles sont expédiées en conteneurs complets FCL depuis Shanghai/Ningbo, avec un délai moyen de 25 jours de porte à porte vers la côte ouest des États-Unis. Nous proposons des conditions DDP pour les chargements en conteneur complet."
+        },
+        {
+          "question": "Les moteurs VERDANT peuvent-ils s’intégrer à mon régulateur climatique de serre existant ?",
+          "answer": "Oui. Nos moteurs prennent en charge le protocole MODBUS RS485, la commande analogique 0-10V et les entrées relais à contacts secs — ils sont compatibles avec les principaux régulateurs climatiques, notamment Priva, Hoogendoorn, Ridder et Argus. Pour les intégrations spécifiques, notre équipe d’ingénierie peut fournir la documentation du protocole et les schémas de câblage."
+        }
+      ]
+    },
+    "home": {
+      "hero": {
+        "h1a": "Systèmes intelligents",
+        "h1b": "d’ombrage &",
+        "h1c": "d’entraînement",
+        "sub": "Motoréducteurs de précision, systèmes d’écrans occultants et automatisation de la régulation climatique pour serres professionnelles.",
+        "ctaQuote": "Obtenir un devis",
+        "ctaProducts": "Découvrir les produits"
+      },
+      "visual": {
+        "title": "Système d’écran occultant",
+        "sub": "Entraînement à pignon & crémaillère · IP65 · Service S1"
+      },
+      "products": {
+        "h2": "Des composants d’automatisation conçus pour les conditions en serre",
+        "intro": "Des moteurs d’écrans occultants à la régulation climatique complète — chaque composant est testé en charge pour fonctionner dans les conditions de forte humidité et de température élevée des serres.",
+        "viewProduct": "Voir le produit",
+        "viewAll": "Voir le catalogue complet"
+      },
+      "technology": {
+        "h2": "Conçus pour fonctionner pendant des années dans la chaleur et l’humidité",
+        "intro": "Chaque système est fabriqué et testé en charge dans notre usine de Changzhou avant son expédition.",
+        "features": [
+          {
+            "title": "Réducteurs à engrenages hélicoïdaux",
+            "desc": "Engrenages hélicoïdaux silencieux, durée de vie de 50,000 heures et carters étanches IP65 conçus pour les environnements de serre très humides."
+          },
+          {
+            "title": "Commande intelligente des moteurs",
+            "desc": "Retour de position RS485/MODBUS, démarrage et arrêt progressifs et protection contre les surcharges avec réarmement automatique."
+          },
+          {
+            "title": "Toiles certifiées antimoisissures",
+            "desc": "Polyester stabilisé aux UV avec contrecollage d’aluminium pour une occultation de 100% ; classement de réaction au feu M2/B1."
+          },
+          {
+            "title": "Régulation climatique multizone",
+            "desc": "Mesure intégrée de la température, de l’humidité et du PAR avec positionnement des ouvrants par régulation PID."
+          }
+        ]
+      },
+      "why": {
+        "h2": "Un fournisseur unique pour les moteurs, les entraînements et les commandes",
+        "intro": "Au-delà des moteurs — nous concevons des solutions complètes d’ombrage et d’entraînement qui s’intègrent à tout système de gestion de serre.",
+        "cta": "Échanger avec un ingénieur",
+        "reasons": [
+          {
+            "title": "Pôle industriel de Changzhou",
+            "desc": "Implantés dans la capitale mondiale des composants pour serres, nous bénéficions d’un accès direct à la plus grande chaîne d’approvisionnement mondiale en moteurs et accessoires pour serres."
+          },
+          {
+            "title": "Plus de 500 projets livrés",
+            "desc": "Des sites de culture de cannabis en Amérique du Nord aux exploitations agricoles en milieu désertique au Moyen-Orient — nos moteurs fonctionnent dans plus de 30 pays."
+          },
+          {
+            "title": "Échantillons prêts sous 7 jours",
+            "desc": "Usinage CNC et bobinage des moteurs en interne. Configurations de couple et de vitesse sur mesure avec étude technique sous 48 heures."
+          },
+          {
+            "title": "Fourniture de systèmes complets",
+            "desc": "Moteurs, ensembles à pignon & crémaillère, câbles, régulateurs et toiles — un seul fournisseur, une seule garantie, un seul interlocuteur."
+          }
+        ]
+      },
+      "industries": {
+        "h2": "La confiance des professionnels de toutes les filières de culture sous serre",
+        "items": [
+          "Culture de cannabis",
+          "Agriculture en milieu désertique",
+          "Exploitations hydroponiques",
+          "Serres de recherche",
+          "Production maraîchère",
+          "Floriculture",
+          "Agriculture verticale",
+          "Recherche universitaire"
+        ]
+      },
+      "cta": {
+        "h2": "Prêt à automatiser votre serre ?",
+        "intro": "Indiquez-nous les dimensions de votre serre et le type de culture. Nous vous fournirons une proposition complète d’ombrage et d’entraînement sous 48 heures.",
+        "button": "Demander une étude technique",
+        "tel": "Tél.",
+        "whatsapp": "WhatsApp",
+        "timezone": "GMT+8 (Pékin)"
+      }
+    },
+    "productsPage": {
+      "h1a": "Composants",
+      "h1b": "d’automatisation",
+      "h1c": "pour serres",
+      "intro": "Moteurs, toiles, régulateurs et ensembles d’entraînement de qualité industrielle pour les projets de serres professionnelles dans le monde entier.",
+      "quoteButton": "Demander un devis",
+      "products": [
+        {
+          "name": "Moteur d’écran occultant 24V DC",
+          "tag": "IP65 | 60NM | Silencieux",
+          "desc": "Moteur tubulaire interne pour systèmes d’écrans occultants et thermiques. Occultation totale de 100%. Résistance chauffante anticondensation.",
+          "feat": [
+            {
+              "l": "Couple",
+              "v": "60NM"
+            },
+            {
+              "l": "Tension",
+              "v": "24V DC"
+            },
+            {
+              "l": "Vitesse",
+              "v": "3.5 RPM"
+            },
+            {
+              "l": "Indice de protection IP",
+              "v": "IP65"
+            }
+          ]
+        },
+        {
+          "name": "Motoréducteur triphasé 200NM",
+          "tag": "380V | 200NM | Industriel",
+          "desc": "Moteur renforcé d’entraînement à pignon & crémaillère pour les systèmes de ventilation et d’ombrage des grandes serres professionnelles.",
+          "feat": [
+            {
+              "l": "Couple",
+              "v": "200NM"
+            },
+            {
+              "l": "Puissance",
+              "v": "0.75kW"
+            },
+            {
+              "l": "Rapport de réduction",
+              "v": "1:800"
+            },
+            {
+              "l": "Service",
+              "v": "S1 continu"
+            }
+          ]
+        },
+        {
+          "name": "Moteur d’enroulement de paroi latérale",
+          "tag": "120NM | Fin de course | Silencieux",
+          "desc": "Moteur tubulaire avec interrupteurs de fin de course mécaniques intégrés pour les systèmes d’enroulement des parois latérales de serre.",
+          "feat": [
+            {
+              "l": "Couple",
+              "v": "120NM"
+            },
+            {
+              "l": "Vitesse",
+              "v": "12 RPM"
+            },
+            {
+              "l": "Niveau sonore",
+              "v": "<45dB"
+            },
+            {
+              "l": "Tube",
+              "v": "60mm"
+            }
+          ]
+        },
+        {
+          "name": "Toile d’écran occultant",
+          "tag": "OCCULTATION 100% | UV | IGNIFUGÉE",
+          "desc": "Toile polyester contrecollée d’aluminium. Classement de réaction au feu M2/B1 certifié. Traitement antimoisissures et stabilisation aux UV.",
+          "feat": [
+            {
+              "l": "Matériau",
+              "v": "PET+AL"
+            },
+            {
+              "l": "Occultation",
+              "v": "100%"
+            },
+            {
+              "l": "Classement au feu",
+              "v": "M2/B1"
+            },
+            {
+              "l": "Garantie",
+              "v": "10 ans"
+            }
+          ]
+        },
+        {
+          "name": "Régulateur climatique multizone",
+          "tag": "IoT | MODBUS | Infonuagique",
+          "desc": "Régulateur climatique intégré pour serres avec mesure de la température, de l’humidité, du CO2 et du rayonnement PAR. Régulation de position PID.",
+          "feat": [
+            {
+              "l": "Zones",
+              "v": "Jusqu’à 16"
+            },
+            {
+              "l": "Protocole",
+              "v": "RS485 MODBUS"
+            },
+            {
+              "l": "Capteurs",
+              "v": "Température+humidité relative+CO2"
+            },
+            {
+              "l": "Accès infonuagique",
+              "v": "Web + application"
+            }
+          ]
+        },
+        {
+          "name": "Ensemble à pignon & crémaillère",
+          "tag": "Galvanisé | Longueurs de 2M",
+          "desc": "Crémaillère en acier galvanisé à chaud et pignon assorti pour les systèmes d’entraînement des ouvrants et des écrans d’ombrage.",
+          "feat": [
+            {
+              "l": "Matériau",
+              "v": "Acier galvanisé"
+            },
+            {
+              "l": "Module",
+              "v": "M4"
+            },
+            {
+              "l": "Longueur",
+              "v": "2000mm"
+            },
+            {
+              "l": "Pignon",
+              "v": "20 dents"
+            }
+          ]
+        }
+      ]
+    },
+    "aboutPage": {
+      "h1a": "L’excellence",
+      "h1b": "de l’automatisation",
+      "h1c": "des serres",
+      "intro": "Basés à Changzhou — capitale mondiale des composants pour serres. Plus de 12 ans de fabrication de moteurs de précision pour les projets de serres professionnelles dans le monde entier.",
+      "tech": {
+        "h2a": "Site",
+        "h2b": "de production",
+        "h2c": " de Changzhou",
+        "intro": "Notre site de 30,000 mètres carrés assure l’intégralité de la production des moteurs en interne — du bobinage du fil de cuivre à l’assemblage final et aux essais en charge.",
+        "capabilities": [
+          "Usinage CNC",
+          "Ligne de bobinage des moteurs",
+          "Taillage des engrenages à la fraise-mère",
+          "Ligne d’assemblage",
+          "Banc d’essais en charge",
+          "Enceinte d’essais IP",
+          "Salle d’essais acoustiques",
+          "Laboratoire qualité"
+        ],
+        "factoryAlt": "Usine"
+      },
+      "solutions": {
+        "h2": "Un fournisseur unique pour tous vos systèmes",
+        "items": [
+          {
+            "title": "Moteurs & entraînements d’ombrage",
+            "desc": "Moteurs d’écrans occultants 24V DC, motoréducteurs triphasés de 200NM et ensembles à pignon & crémaillère. Indice de protection IP65 adapté aux environnements de serre."
+          },
+          {
+            "title": "Toiles & matériaux pour écrans",
+            "desc": "Toiles PET contrecollées d’aluminium offrant une occultation de 100%. Stabilisation aux UV, classement de réaction au feu M2/B1 certifié et traitement antimoisissures. Garantie de 10 ans."
+          },
+          {
+            "title": "Régulateurs climatiques & IoT",
+            "desc": "Automatisation multizone avec MODBUS RS485. Régulation PID des ouvrants. Tableau de bord infonuagique avec mesure de la température, de l’humidité, du CO2 et du rayonnement PAR."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Ombrage des serres",
+        "h2b": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Quelle est la différence entre un moteur d’écran occultant et un moteur d’enroulement standard ?",
+            "a": "Les moteurs d’écrans occultants nécessitent un couple plus élevé (60NM+) et un positionnement précis, car la toile est plus lourde (200-300g/m2 avec contrecollage d’aluminium) et doit assurer une étanchéité à la lumière de 100%. Nos moteurs d’occultation intègrent des interrupteurs de fin de course, un démarrage et un arrêt progressifs pour éviter les déchirures de la toile, ainsi qu’un retour d’information MODBUS en option pour l’intégration à un régulateur climatique. Les moteurs d’enroulement standard (60-120NM) sont conçus pour la ventilation latérale et les écrans d’ombrage plus légers."
+          },
+          {
+            "q": "Quelle est la durée de vie habituelle des motoréducteurs pour serres ?",
+            "a": "Les moteurs VERDANT sont conçus pour plus de 50,000 heures de fonctionnement — soit plus de 10 ans dans une serre professionnelle typique. Les principaux facteurs de longévité sont le carter étanche IP65, qui empêche la pénétration d’humidité, les engrenages hélicoïdaux, qui génèrent moins de frottements que les engrenages à vis sans fin, et la protection contre les surcharges thermiques avec réarmement automatique. Tous les moteurs sont soumis à 72 heures d’essais en charge continus avant expédition."
+          },
+          {
+            "q": "Vos systèmes sont-ils adaptés aux conditions des serres en milieu désertique ?",
+            "a": "Oui. Nos moteurs sont conçus pour fonctionner à une température ambiante comprise entre -20°C et +70°C. Pour les projets de serres en milieu désertique au Moyen-Orient, nous préconisons une graisse haute température, des gaines de câbles renforcées et stabilisées aux UV, ainsi que des boîtiers étanches à la poussière. Nos toiles occultantes comprennent une feuille d’aluminium contrecollée qui réfléchit plus de 95% du rayonnement solaire — un élément essentiel pour la régulation climatique en milieu désertique."
+          },
+          {
+            "q": "Proposez-vous une assistance à l’installation pour les projets de serres à l’étranger ?",
+            "a": "Chaque commande comprend des manuels d’installation complets, des schémas de câblage et des plans d’implantation CAD. Pour les grands projets professionnels de plus de 20 moteurs, nous pouvons organiser une assistance à la mise en service sur site par l’intermédiaire de notre réseau de partenaires. Une assistance vidéo à distance est disponible pour toutes les commandes. Notre équipe d’ingénierie parle anglais et peut guider votre équipe d’installation locale par appel vidéo pendant vos heures ouvrées."
+          },
+          {
+            "q": "Pourquoi Changzhou est-elle un emplacement privilégié pour la fabrication de composants pour serres ?",
+            "a": "Changzhou, dans la province de Jiangsu, est le plus grand pôle mondial de fabrication de moteurs, de réducteurs et de toiles d’écrans pour serres — il fournit plus de 70% des composants d’automatisation de serres à l’échelle mondiale. Notre implantation nous donne un accès direct aux installations de bobinage de moteurs, aux ateliers de taillage d’engrenages CNC et aux lignes d’enduction de toiles parmi les plus avancés au monde, avec des chaînes d’approvisionnement nettement plus courtes et des coûts inférieurs à ceux des fabricants européens."
+          }
+        ]
+      }
+    },
+    "contactPage": {
+      "thankH1a": "Merci",
+      "thankH1b": "à vous !",
+      "thankIntro": "Notre équipe d’ingénierie vous répondra sous 24 heures.",
+      "refPrefix": "RÉF. :",
+      "h1a": "Demandez un",
+      "h1b": "devis",
+      "intro": "Présentez-nous votre projet de serre. Nos ingénieurs vous communiqueront les caractéristiques techniques, les prix et les délais sous 24-48 heures.",
+      "form": {
+        "nameLabel": "Nom *",
+        "namePlaceholder": "Nom complet",
+        "emailLabel": "E-mail *",
+        "emailPlaceholder": "email@entreprise.com",
+        "companyLabel": "Entreprise",
+        "companyPlaceholder": "Nom de l’entreprise",
+        "phoneLabel": "Téléphone",
+        "phonePlaceholder": "+1 (555) 000-0000",
+        "messageLabel": "Détails du projet *",
+        "messagePlaceholder": "Dimensions de la serre, type de culture, zone climatique, besoins en automatisation...",
+        "submit": "Envoyer la demande"
+      },
+      "direct": "Contact direct",
+      "hq": "Siège de Changzhou",
+      "whatsappTitle": "Discussion WhatsApp",
+      "whatsappSub": "Réponse immédiate pendant les heures ouvrées",
+      "lines": {
+        "items": [
+          {
+            "title": "Moteurs d’ombrage",
+            "desc": "De 24V DC à 380V triphasé. De 60NM à 200NM. Étanchéité IP65 pour les environnements de serre très humides."
+          },
+          {
+            "title": "Composants d’entraînement",
+            "desc": "Ensembles à pignon & crémaillère, interrupteurs de fin de course, systèmes à câbles. Acier galvanisé, conception modulaire."
+          },
+          {
+            "title": "Régulation climatique",
+            "desc": "Régulateurs IoT multizones. MODBUS RS485. Tableau de bord infonuagique. Positionnement des ouvrants par régulation PID."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Commandes &",
+        "h2b": "expédition",
+        "items": [
+          {
+            "q": "Quelles informations dois-je fournir pour obtenir un devis de moteurs pour serre ?",
+            "a": "Pour obtenir un devis précis, veuillez indiquer les dimensions de la serre (longueur x largeur x hauteur sous chéneau), le nombre de travées, le type de culture, la zone climatique et la fonction recherchée (ombrage / ventilation / occultation). Si vous disposez d’un plan d’implantation de la serre, le joindre à votre demande aidera nos ingénieurs à recommander la configuration et le nombre de moteurs les mieux adaptés."
+          },
+          {
+            "q": "Sous quel délai puis-je recevoir les équipements pour mon projet de serre ?",
+            "a": "Les moteurs et toiles standard sont expédiés sous 15-25 jours. Les configurations de couple et de vitesse sur mesure nécessitent 3-5 jours supplémentaires d’étude technique. Les équipements des projets de serres en conteneur complet sont expédiés depuis Shanghai/Ningbo, avec un temps de transit moyen de 25 jours vers la côte ouest des États-Unis. Nous coordonnons les livraisons avec votre calendrier de construction pour que les composants arrivent avant le début de l’installation."
+          },
+          {
+            "q": "Quelle garantie couvre les moteurs VERDANT ?",
+            "a": "Tous les moteurs VERDANT bénéficient d’une garantie de 3 ans contre les défauts de fabrication. Les réducteurs sont conçus pour plus de 50,000 heures de fonctionnement. Les toiles d’écrans bénéficient d’une garantie de 10 ans contre la dégradation due aux UV. Nous maintenons un stock de pièces de rechange pour tous les modèles actuels et fournissons une assistance technique pendant toute la période de garantie par e-mail, WhatsApp et appel vidéo."
+          }
+        ]
+      }
+    },
+    "privacyPage": {
+      "titleA": "Politique de",
+      "titleB": "confidentialité",
+      "intro": "Cette politique explique quelles données personnelles nous collectons lorsque vous utilisez ce site ou nous contactez, les raisons de cette collecte et les choix dont vous disposez.",
+      "updated": "6 décembre 2026",
+      "blocks": [
+        {
+          "h2": "1. Qui sommes-nous ?"
+        },
+        {
+          "p": "Ce site est exploité par VERDANT AUTOMATION (« nous », « notre », « nos »), fabricant de systèmes d’ombrage et d’entraînement pour serres professionnelles. Notre siège est situé à l’adresse suivante : {address}. Pour toute question relative à la confidentialité, vous pouvez nous joindre à {email} ou au {phone}."
+        },
+        {
+          "h2": "2. Données que nous collectons"
+        },
+        {
+          "h3": "Données que vous nous fournissez"
+        },
+        {
+          "li": "Vos coordonnées, notamment votre nom, votre entreprise, votre adresse e-mail, votre numéro de téléphone et votre pays."
+        },
+        {
+          "li": "Les informations relatives à votre projet que vous nous transmettez, notamment les dimensions de la serre, les exigences concernant les produits, les quantités et les destinations de livraison."
+        },
+        {
+          "li": "Le contenu des messages que vous nous adressez via notre formulaire de contact, par e-mail, par téléphone ou au moyen d’applications de messagerie."
+        },
+        {
+          "h3": "Données collectées automatiquement"
+        },
+        {
+          "li": "Les données techniques, notamment l’adresse IP, le type de navigateur, le type d’appareil, le système d’exploitation, la page de provenance et les pages consultées."
+        },
+        {
+          "li": "Les statistiques d’utilisation agrégées collectées au moyen d’outils d’analyse (voir la section 5)."
+        },
+        {
+          "h2": "3. Utilisation des données"
+        },
+        {
+          "li": "Répondre aux demandes et préparer les devis, les spécifications techniques et les délais."
+        },
+        {
+          "li": "Traiter et exécuter les commandes, organiser l’expédition et assurer le service après-vente."
+        },
+        {
+          "li": "Améliorer notre site, nos produits et notre service client."
+        },
+        {
+          "li": "Vous adresser des communications commerciales lorsque vous en avez fait la demande ou lorsque la loi l’autorise."
+        },
+        {
+          "li": "Respecter nos obligations légales, fiscales et comptables et protéger nos intérêts commerciaux légitimes."
+        },
+        {
+          "h2": "4. Bases juridiques du traitement"
+        },
+        {
+          "p": "Lorsque des lois sur la protection des données telles que le GDPR s’appliquent, nous traitons les données personnelles sur les bases suivantes : votre consentement, par exemple lorsque vous soumettez une demande ou acceptez de recevoir des communications commerciales ; l’exécution d’un contrat ou de mesures précontractuelles prises à votre demande ; le respect de nos obligations légales ; et nos intérêts légitimes à exploiter et améliorer notre activité, après mise en balance avec vos droits."
+        },
+        {
+          "h2": "5. Cookies et analyse d’audience"
+        },
+        {
+          "p": "Ce site peut utiliser des cookies et des technologies similaires pour mémoriser vos préférences et mesurer la fréquentation au moyen de services d’analyse. Les données d’analyse sont utilisées sous forme agrégée pour comprendre comment les visiteurs utilisent le site. Vous pouvez bloquer ou supprimer les cookies dans les paramètres de votre navigateur ; certaines fonctionnalités pourraient alors ne pas fonctionner comme prévu."
+        },
+        {
+          "h2": "6. Partage des données"
+        },
+        {
+          "p": "Nous ne vendons pas les données personnelles. Nous pouvons les partager avec des prestataires qui nous aident à exploiter le site, à héberger les données, à fournir des analyses, à organiser la logistique ou à traiter les paiements, ainsi qu’avec des conseillers professionnels, des autorités ou des cocontractants lorsque la loi l’exige ou lorsque cela est nécessaire à l’exécution de votre commande. Ces destinataires sont tenus de protéger les données et de les utiliser uniquement aux fins que nous précisons."
+        },
+        {
+          "h2": "7. Transferts internationaux"
+        },
+        {
+          "p": "Nous exerçons notre activité à l’international ; vos données peuvent donc être conservées ou traitées dans d’autres pays que le vôtre, notamment en China, où notre entreprise est établie. Lorsque cela est requis, nous prenons des mesures visant à assurer que les transferts bénéficient de garanties appropriées."
+        },
+        {
+          "h2": "8. Conservation"
+        },
+        {
+          "p": "Nous conservons les données personnelles uniquement pendant la durée nécessaire aux finalités décrites ci-dessus, notamment pour satisfaire aux exigences contractuelles, légales, fiscales et comptables. Lorsqu’elles ne sont plus nécessaires, nous les supprimons ou les anonymisons."
+        },
+        {
+          "h2": "9. Vos droits"
+        },
+        {
+          "p": "Selon votre lieu de résidence, vous pouvez disposer d’un droit d’accès, de rectification, d’effacement, de limitation ou d’opposition au traitement de vos données personnelles, ainsi que du droit de retirer votre consentement et de demander une copie des données que vous avez fournies dans un format permettant leur portabilité. Pour exercer ces droits, contactez-nous à {email}. Vous pouvez également avoir le droit d’introduire une réclamation auprès de votre autorité locale de protection des données."
+        },
+        {
+          "h2": "10. Sécurité"
+        },
+        {
+          "p": "Nous mettons en œuvre des mesures techniques et organisationnelles raisonnables pour protéger les données personnelles contre tout accès non autorisé, toute perte ou toute utilisation abusive. Aucune méthode de transmission sur Internet n’étant totalement sécurisée, nous ne pouvons garantir une sécurité absolue."
+        },
+        {
+          "h2": "11. Enfants"
+        },
+        {
+          "p": "Ce site est destiné aux utilisateurs professionnels et ne s’adresse pas aux enfants. Nous ne collectons pas sciemment de données personnelles concernant des enfants."
+        },
+        {
+          "h2": "12. Modifications de cette politique"
+        },
+        {
+          "p": "Nous pouvons modifier cette politique de temps à autre. La date figurant en haut de cette page indique sa dernière révision, et la version en vigueur s’applique toujours à votre utilisation du site."
+        },
+        {
+          "h2": "13. Nous contacter"
+        },
+        {
+          "p": "Toute question concernant cette politique ou vos données personnelles peut être adressée à {email} ou par courrier à {address}."
+        }
+      ],
+      "updatedLabel": "Dernière mise à jour"
+    },
+    "termsPage": {
+      "titleA": "Conditions",
+      "titleB": "d’utilisation",
+      "intro": "Les présentes conditions régissent votre utilisation de ce site. Les ventes de produits sont régies par le devis et le contrat de vente convenus avec vous.",
+      "updated": "6 décembre 2026",
+      "blocks": [
+        {
+          "h2": "1. Acceptation des présentes conditions"
+        },
+        {
+          "p": "Ce site est exploité par VERDANT AUTOMATION (« nous », « notre », « nos »). En accédant à ce site ou en l’utilisant, vous acceptez les présentes conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser le site."
+        },
+        {
+          "h2": "2. Utilisation du site"
+        },
+        {
+          "p": "Vous pouvez utiliser ce site uniquement à des fins professionnelles licites. Il vous est interdit de tenter d’accéder sans autorisation au site ou à ses systèmes, de perturber son fonctionnement, d’en extraire automatiquement le contenu d’une manière imposant une charge déraisonnable à notre infrastructure, ou de l’utiliser pour diffuser des contenus illicites ou nuisibles."
+        },
+        {
+          "h2": "3. Informations sur les produits"
+        },
+        {
+          "p": "Les descriptions, images, spécifications et données de performance figurant sur ce site sont fournies à titre d’information générale et peuvent être mises à jour ou modifiées sans préavis. Elles ne constituent pas une offre ferme. Les spécifications applicables à votre commande sont celles indiquées dans le devis et le contrat de vente acceptés par les deux parties."
+        },
+        {
+          "h2": "4. Devis et commandes"
+        },
+        {
+          "li": "Les devis sont valables pendant la durée qui y est indiquée ou, à défaut, pendant 30 jours à compter de leur émission, sauf accord écrit contraire."
+        },
+        {
+          "li": "Une commande ne devient ferme qu’après notre confirmation écrite ou le début de son exécution."
+        },
+        {
+          "li": "Les délais sont estimatifs et peuvent être affectés par la capacité de production, la disponibilité des matériaux, les calendriers d’expédition et les événements échappant à notre contrôle raisonnable."
+        },
+        {
+          "li": "Les produits conçus sur mesure peuvent nécessiter une étude technique et une approbation écrite des spécifications avant leur mise en production."
+        },
+        {
+          "h2": "5. Prix et paiement"
+        },
+        {
+          "p": "Les prix, la devise, les modes de paiement et les échéanciers sont précisés dans le devis ou le contrat applicable. Sauf indication contraire, les prix s’entendent hors taxes, droits et frais de transport, à moins que ceux-ci ne soient expressément inclus."
+        },
+        {
+          "h2": "6. Expédition et livraison"
+        },
+        {
+          "p": "Les conditions de livraison, notamment les Incoterms, les ports et le transfert des risques, sont précisées dans le devis ou le contrat applicable. Les dates de livraison sont estimatives ; lorsqu’un retard résulte d’événements échappant à notre contrôle raisonnable, le délai de livraison est prolongé en conséquence."
+        },
+        {
+          "h2": "7. Garantie"
+        },
+        {
+          "p": "L’étendue de la garantie, sa durée et les modalités de réclamation sont celles indiquées dans la documentation du produit ou dans le contrat de vente du produit concerné. Les garanties ne couvrent pas les dommages résultant d’une installation incorrecte, d’une utilisation inappropriée, d’une modification non autorisée ou du non-respect des instructions d’utilisation et d’entretien fournies."
+        },
+        {
+          "h2": "8. Limitation de responsabilité"
+        },
+        {
+          "p": "Dans toute la mesure permise par le droit applicable, nous déclinons toute responsabilité pour les pertes indirectes, accessoires, spéciales ou consécutives, notamment les pertes de bénéfices, de production ou d’opportunités commerciales, résultant de l’utilisation de ce site ou des produits que nous fournissons. Aucune disposition des présentes conditions n’exclut une responsabilité dont l’exclusion serait interdite par la loi."
+        },
+        {
+          "h2": "9. Propriété intellectuelle"
+        },
+        {
+          "p": "L’ensemble du contenu de ce site, notamment les textes, images, éléments graphiques, mises en page, documents produits et marques, nous appartient ou nous est concédé sous licence et est protégé par les lois applicables en matière de propriété intellectuelle. Vous ne pouvez pas le reproduire, le distribuer ou en créer des œuvres dérivées sans notre autorisation écrite préalable, sauf dans le cadre d’une navigation normale et d’une consultation interne raisonnable à des fins professionnelles."
+        },
+        {
+          "h2": "10. Liens vers des sites tiers"
+        },
+        {
+          "p": "Ce site peut contenir des liens vers des sites tiers. Nous ne contrôlons pas ces sites et ne sommes pas responsables de leur contenu, de leurs produits, de leurs services ou de leurs pratiques en matière de confidentialité."
+        },
+        {
+          "h2": "11. Droit applicable et litiges"
+        },
+        {
+          "p": "Les présentes conditions sont régies par le droit applicable au lieu de notre établissement, sauf stipulation contraire dans un contrat de vente signé. Les litiges relatifs à une vente sont réglés conformément aux dispositions de règlement des litiges du contrat de vente applicable ; les litiges concernant uniquement l’utilisation de ce site peuvent être portés devant les tribunaux compétents du lieu de notre établissement."
+        },
+        {
+          "h2": "12. Modifications des présentes conditions"
+        },
+        {
+          "p": "Nous pouvons modifier les présentes conditions de temps à autre. La date figurant en haut de cette page indique leur dernière révision. En continuant à utiliser le site après une modification, vous acceptez les conditions mises à jour."
+        },
+        {
+          "h2": "13. Contact"
+        },
+        {
+          "p": "Toute question concernant les présentes conditions peut être adressée à {email} ou par courrier à {address}."
+        }
+      ],
+      "updatedLabel": "Dernière mise à jour"
+    }
   }
 }

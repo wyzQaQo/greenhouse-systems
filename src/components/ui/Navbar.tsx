@@ -6,6 +6,7 @@ import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { localesMeta } from "@/i18n/locales";
 import { companyInfo } from "@/data/navigation";
+import { useCopy } from "@/lib/use-copy";
 
 const NAV_ITEMS: { key: string; href: string }[] = [
   { key: "products", href: "/products" },
@@ -17,6 +18,7 @@ const NAV_ITEMS: { key: string; href: string }[] = [
 
 export default function Navbar({ locale: _locale }: { locale?: string }) {
   const t = useTranslations("nav");
+  const copy = useCopy();
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
@@ -50,7 +52,7 @@ export default function Navbar({ locale: _locale }: { locale?: string }) {
             <div className="text-white font-bold text-base tracking-tight">
               {companyInfo.shortName}
             </div>
-            <div className="text-[#7FA88C] text-sm">{companyInfo.tagline}</div>
+            <div className="text-[#7FA88C] text-sm">{copy.brand.tagline}</div>
           </div>
         </Link>
 
@@ -70,7 +72,7 @@ export default function Navbar({ locale: _locale }: { locale?: string }) {
         <div className="hidden lg:flex items-center gap-3">
           {/* Locale switcher */}
           <select
-            aria-label="Language"
+            aria-label={copy.a11y.language}
             value={locale}
             onChange={(e) => switchLocale(e.target.value)}
             className="bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-sm text-[#81C784] focus:border-[#F59E0B] focus:outline-none"
@@ -92,7 +94,7 @@ export default function Navbar({ locale: _locale }: { locale?: string }) {
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="lg:hidden p-2 min-h-11 min-w-11 flex flex-col items-center justify-center"
-          aria-label={mobileOpen ? "Close menu" : "Open menu"}
+          aria-label={mobileOpen ? copy.a11y.closeMenu : copy.a11y.openMenu}
           aria-expanded={mobileOpen}
         >
           <div className={`w-6 h-0.5 bg-white mb-1.5 transition-transform duration-200 ${mobileOpen ? "rotate-45 translate-y-1" : ""}`} />

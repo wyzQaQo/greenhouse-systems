@@ -2,15 +2,17 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { companyInfo, navLinks } from "@/data/navigation";
+import { useCopy } from "@/lib/use-copy";
 
 export default function Footer({ locale: _locale }: { locale?: string }) {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
+  const copy = useCopy();
 
-  const items = navLinks.map((l) => {
-    const key = l.label.toLowerCase();
-    return { href: l.href, label: nav.raw(key) || l.label };
-  });
+  const items = navLinks.map((l) => ({
+    href: l.href,
+    label: nav.raw(l.key) || l.key,
+  }));
 
   return (
     <footer className="border-t border-white/5 bg-[#0A1A0F] relative z-10">
@@ -23,11 +25,11 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
               </div>
               <div>
                 <div className="text-white font-bold text-base">{companyInfo.shortName}</div>
-                <div className="text-[#7FA88C] text-sm">Automation</div>
+                <div className="text-[#7FA88C] text-sm">{copy.brand.footerBrandSub}</div>
               </div>
             </div>
             <p className="text-sm text-[#81C784] leading-relaxed mb-4">
-              {companyInfo.tagline}. CE &amp; UL certified motors for global greenhouse projects.
+              {copy.brand.tagline}. {copy.brand.footerCertLine}
             </p>
           </div>
           <div>
@@ -45,16 +47,15 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
             <div className="space-y-2 text-sm text-[#81C784]">
               <p>T: {companyInfo.phone}</p>
               <p>E: {companyInfo.email}</p>
-              <p className="mt-2">{companyInfo.address}</p>
+              <p className="mt-2">{copy.brand.address}</p>
             </div>
           </div>
           <div>
             <h4 className="text-sm font-semibold text-[#E8F5E9] mb-4">{t("certifications")}</h4>
             <div className="space-y-1 text-sm text-[#81C784]">
-              <p>CE Certified</p>
-              <p>UL Listed Motors</p>
-              <p>ISO 9001:2015</p>
-              <p>IP65 Waterproof</p>
+              {copy.brand.certifications.map((cert) => (
+                <p key={cert}>{cert}</p>
+              ))}
             </div>
           </div>
         </div>

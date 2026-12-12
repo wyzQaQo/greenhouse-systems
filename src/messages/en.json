@@ -24,5 +24,666 @@
     "faqOrdering": "ORDERING FAQ",
     "explore": "EXPLORE OUR SYSTEMS",
     "productLines": "OUR PRODUCT LINES"
+  },
+  "copy": {
+    "brand": {
+      "tagline": "Commercial Greenhouse Shading & Drive Systems",
+      "footerBrandSub": "Automation",
+      "address": "No. 168, Taihu East Road, Changzhou, Jiangsu, China — Global Greenhouse Components Hub",
+      "footerCertLine": "CE & UL certified motors for global greenhouse projects.",
+      "certifications": [
+        "CE Certified",
+        "UL Listed Motors",
+        "ISO 9001:2015",
+        "IP65 Waterproof"
+      ]
+    },
+    "a11y": {
+      "language": "Language",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "stats": [
+      {
+        "label": "Years Experience"
+      },
+      {
+        "label": "Production Facility"
+      },
+      {
+        "label": "Greenhouse Projects"
+      },
+      {
+        "label": "Motor Reliability"
+      }
+    ],
+    "seo": {
+      "title": "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems Manufacturer",
+      "description": "Industrial-grade greenhouse blackout screen motors, rack & pinion drives, roll-up sidewall motors, and climate controllers. CE & UL certified. 500+ commercial greenhouse projects. Changzhou-based manufacturer.",
+      "keywords": [
+        "greenhouse shading system manufacturer",
+        "automated greenhouse gear motor",
+        "light deprivation greenhouse kits",
+        "greenhouse roll up motor wholesale",
+        "24V DC internal blackout screen motor for commercial greenhouse",
+        "commercial greenhouse drive systems",
+        "greenhouse ventilation motor supplier",
+        "greenhouse gear motor wholesale price"
+      ],
+      "ogTitle": "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems",
+      "ogDescription": "Precision-engineered gear motors, blackout screen systems, and climate control automation for next-generation commercial greenhouses. CE & UL certified.",
+      "titles": {
+        "home": "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems Manufacturer",
+        "products": "Products | VERDANT AUTOMATION",
+        "about": "About | VERDANT AUTOMATION",
+        "contact": "Contact | VERDANT AUTOMATION",
+        "privacy": "Privacy Policy | VERDANT AUTOMATION",
+        "terms": "Terms of Service | VERDANT AUTOMATION"
+      },
+      "descriptions": {
+        "products": "Industrial-grade motors, blackout screen fabrics, drive assemblies and climate controllers for commercial greenhouse projects worldwide.",
+        "about": "Changzhou-based manufacturer of commercial greenhouse shading and drive systems: gear motors, rack & pinion assemblies, blackout fabrics and climate controllers.",
+        "contact": "Request a quotation for greenhouse shading and drive systems. Specifications, pricing and lead time within 24-48 hours.",
+        "privacy": "How VERDANT AUTOMATION collects, uses, stores and protects personal information submitted through 100shade.com, including inquiry forms, email and analytics data.",
+        "terms": "Terms governing use of 100shade.com and the basis on which VERDANT AUTOMATION provides quotations, products and support for commercial greenhouse shading and drive systems."
+      }
+    },
+    "schema": {
+      "orgDescription": "Manufacturer of commercial greenhouse shading systems, blackout screen motors, gear motors, and climate automation solutions. Based in Changzhou — the global greenhouse components manufacturing hub.",
+      "faq": [
+        {
+          "question": "What type of motor do I need for a commercial greenhouse blackout screen?",
+          "answer": "For commercial greenhouse blackout (light deprivation) systems, we recommend our 24V DC internal tubular motors with 60NM torque. These motors feature IP65 waterproof rating, anti-condensation heating elements, and MODBUS RS485 communication for integration with climate controllers. For larger installations (over 50 meters), our 3-phase 200NM rack & pinion gear motors provide the necessary power with continuous S1 duty rating."
+        },
+        {
+          "question": "How do I calculate the torque requirement for my greenhouse shading motor?",
+          "answer": "Torque requirement depends on screen width, weight per square meter, and the drive mechanism. As a general guideline: blackout screens (200-300g/m2) in a 50m greenhouse typically require 50-80NM for roll-up systems and 150-200NM for rack & pinion drives. Our engineering team performs detailed calculations based on your specific greenhouse dimensions — contact us with your project specifications for a free consultation."
+        },
+        {
+          "question": "Are your greenhouse motors certified for North American and European markets?",
+          "answer": "Yes. All VERDANT motors carry CE certification for the European market and UL listing for North America. Our products comply with RoHS directives and are tested by TUV Rheinland. We provide full documentation packages including Declaration of Conformity, test reports, and material certifications with every shipment."
+        },
+        {
+          "question": "What is the typical lead time for greenhouse shading systems?",
+          "answer": "Standard motors and screen systems ship within 15-25 days. Custom torque/speed configurations require 48-hour engineering review. Large project orders for commercial greenhouse facilities ship FCL from Shanghai/Ningbo with average 25-day door-to-door to US West Coast. We offer DDP terms for full container loads."
+        },
+        {
+          "question": "Can VERDANT motors integrate with my existing greenhouse climate controller?",
+          "answer": "Yes. Our motors support MODBUS RS485 protocol, 0-10V analog control, and dry contact relay inputs — compatible with major climate controllers including Priva, Hoogendoorn, Ridder, and Argus. For custom integrations, our engineering team can provide protocol documentation and wiring diagrams."
+        }
+      ]
+    },
+    "home": {
+      "hero": {
+        "h1a": "Intelligent",
+        "h1b": "shading & drive",
+        "h1c": "systems",
+        "sub": "Precision gear motors, blackout screen systems and climate control automation for commercial greenhouses.",
+        "ctaQuote": "Get a quote",
+        "ctaProducts": "Explore products"
+      },
+      "visual": {
+        "title": "Blackout screen system",
+        "sub": "Rack & pinion drive · IP65 · S1 duty"
+      },
+      "products": {
+        "h2": "Automation components built for greenhouse conditions",
+        "intro": "From blackout screen motors to full climate control — every component is load-tested for high-humidity, high-temperature greenhouse duty.",
+        "viewProduct": "View product",
+        "viewAll": "View the full catalog"
+      },
+      "technology": {
+        "h2": "Engineered to run for years in heat and humidity",
+        "intro": "Every system is built and load-tested in our Changzhou facility before it ships.",
+        "features": [
+          {
+            "title": "Helical gearboxes",
+            "desc": "Quiet helical gears, 50,000-hour service life and IP65 sealed housings built for high-humidity greenhouse environments."
+          },
+          {
+            "title": "Smart motor control",
+            "desc": "RS485/MODBUS position feedback, soft start/stop and overload protection with auto-reset."
+          },
+          {
+            "title": "Anti-mold certified fabrics",
+            "desc": "UV-stabilized polyester with aluminum lamination for 100% blackout; flame retardant M2/B1."
+          },
+          {
+            "title": "Multi-zone climate logic",
+            "desc": "Integrated temperature, humidity and PAR sensing with PID-controlled vent positioning."
+          }
+        ]
+      },
+      "why": {
+        "h2": "One supplier for motors, drives and controls",
+        "intro": "We don't just sell motors — we engineer complete shading and drive solutions that integrate with any greenhouse management system.",
+        "cta": "Talk to an engineer",
+        "reasons": [
+          {
+            "title": "Changzhou manufacturing hub",
+            "desc": "Located in the global greenhouse components capital, with direct access to the world's largest supply chain for greenhouse motors and accessories."
+          },
+          {
+            "title": "500+ projects delivered",
+            "desc": "From North American cannabis facilities to Middle Eastern desert agriculture — our motors run in 30+ countries."
+          },
+          {
+            "title": "7-day sample turnaround",
+            "desc": "In-house CNC machining and motor winding. Custom torque and speed configurations within 48-hour engineering review."
+          },
+          {
+            "title": "Complete system supply",
+            "desc": "Motors, rack & pinion, cables, controllers and fabrics — one supplier, one warranty, one point of contact."
+          }
+        ]
+      },
+      "industries": {
+        "h2": "Trusted across commercial greenhouse sectors",
+        "items": [
+          "Cannabis cultivation",
+          "Desert agriculture",
+          "Hydroponic farms",
+          "Research greenhouses",
+          "Vegetable production",
+          "Floriculture",
+          "Vertical farming",
+          "University research"
+        ]
+      },
+      "cta": {
+        "h2": "Ready to automate your greenhouse?",
+        "intro": "Tell us your greenhouse dimensions and crop type. We'll deliver a complete shading and drive proposal within 48 hours.",
+        "button": "Request engineering review",
+        "tel": "Tel",
+        "whatsapp": "WhatsApp",
+        "timezone": "GMT+8 (Beijing)"
+      }
+    },
+    "productsPage": {
+      "h1a": "Greenhouse",
+      "h1b": "Automation",
+      "h1c": "Components",
+      "intro": "Industrial-grade motors, fabrics, controllers, and drive assemblies for commercial greenhouse projects worldwide.",
+      "quoteButton": "Request quote",
+      "products": [
+        {
+          "name": "24V DC Blackout Screen Motor",
+          "tag": "IP65 | 60NM | Silent",
+          "desc": "Internal tubular motor for blackout/energy screen systems. 100% light deprivation capability. Anti-condensation heating element.",
+          "feat": [
+            {
+              "l": "Torque",
+              "v": "60NM"
+            },
+            {
+              "l": "Voltage",
+              "v": "24V DC"
+            },
+            {
+              "l": "Speed",
+              "v": "3.5 RPM"
+            },
+            {
+              "l": "IP Rating",
+              "v": "IP65"
+            }
+          ]
+        },
+        {
+          "name": "3-Phase Gear Motor 200NM",
+          "tag": "380V | 200NM | Industrial",
+          "desc": "Heavy-duty rack & pinion drive motor for large commercial greenhouse ventilation and shading systems.",
+          "feat": [
+            {
+              "l": "Torque",
+              "v": "200NM"
+            },
+            {
+              "l": "Power",
+              "v": "0.75kW"
+            },
+            {
+              "l": "Ratio",
+              "v": "1:800"
+            },
+            {
+              "l": "Duty",
+              "v": "S1 Continuous"
+            }
+          ]
+        },
+        {
+          "name": "Roll-Up Sidewall Motor",
+          "tag": "120NM | Limit Switch | Quiet",
+          "desc": "Tubular motor with integrated mechanical limit switches for greenhouse sidewall roll-up systems.",
+          "feat": [
+            {
+              "l": "Torque",
+              "v": "120NM"
+            },
+            {
+              "l": "Speed",
+              "v": "12 RPM"
+            },
+            {
+              "l": "Noise",
+              "v": "<45dB"
+            },
+            {
+              "l": "Tube",
+              "v": "60mm"
+            }
+          ]
+        },
+        {
+          "name": "Blackout Screen Fabric",
+          "tag": "100% BLACKOUT | UV | FR",
+          "desc": "Aluminum-laminated polyester fabric. Fire retardant M2/B1 certified. Anti-mold and UV stabilized.",
+          "feat": [
+            {
+              "l": "Material",
+              "v": "PET+AL"
+            },
+            {
+              "l": "Blackout",
+              "v": "100%"
+            },
+            {
+              "l": "FR Rating",
+              "v": "M2/B1"
+            },
+            {
+              "l": "Warranty",
+              "v": "10 Years"
+            }
+          ]
+        },
+        {
+          "name": "Multi-Zone Climate Controller",
+          "tag": "IoT | MODBUS | Cloud",
+          "desc": "Integrated greenhouse climate controller with temperature, humidity, CO2, and PAR light sensing. PID position control.",
+          "feat": [
+            {
+              "l": "Zones",
+              "v": "Up to 16"
+            },
+            {
+              "l": "Protocol",
+              "v": "RS485 MODBUS"
+            },
+            {
+              "l": "Sensors",
+              "v": "Temp+RH+CO2"
+            },
+            {
+              "l": "Cloud",
+              "v": "Web + App"
+            }
+          ]
+        },
+        {
+          "name": "Rack & Pinion Assembly",
+          "tag": "Galvanized | 2M Lengths",
+          "desc": "Hot-dip galvanized steel rack and matching pinion gear for vent and shading drive systems.",
+          "feat": [
+            {
+              "l": "Material",
+              "v": "Galvanized Steel"
+            },
+            {
+              "l": "Module",
+              "v": "M4"
+            },
+            {
+              "l": "Length",
+              "v": "2000mm"
+            },
+            {
+              "l": "Pinion",
+              "v": "20 teeth"
+            }
+          ]
+        }
+      ]
+    },
+    "aboutPage": {
+      "h1a": "Greenhouse",
+      "h1b": "Automation",
+      "h1c": "Excellence",
+      "intro": "Based in Changzhou — the global greenhouse components capital. 12+ years of precision motor manufacturing for commercial greenhouse projects worldwide.",
+      "tech": {
+        "h2a": "Changzhou",
+        "h2b": "Production",
+        "h2c": " Base",
+        "intro": "Our 30,000 sqm facility houses complete in-house motor production — from copper wire winding to final assembly and load testing.",
+        "capabilities": [
+          "CNC Machining",
+          "Motor Winding Line",
+          "Gear Hobbing",
+          "Assembly Line",
+          "Load Test Bench",
+          "IP Test Chamber",
+          "Noise Test Room",
+          "Quality Lab"
+        ],
+        "factoryAlt": "Factory"
+      },
+      "solutions": {
+        "h2": "One supplier for every system",
+        "items": [
+          {
+            "title": "Shading Motors & Drives",
+            "desc": "24V DC blackout screen motors, 3-phase 200NM gear motors, and rack & pinion assemblies. IP65 rated for greenhouse environments."
+          },
+          {
+            "title": "Screen Fabrics & Materials",
+            "desc": "100% blackout aluminum-laminated PET fabrics. UV-stabilized, flame retardant M2/B1 certified, anti-mold. 10-year warranty."
+          },
+          {
+            "title": "Climate Controllers & IoT",
+            "desc": "Multi-zone automation with MODBUS RS485. PID vent control. Cloud dashboard with temp, humidity, CO2, and PAR light sensing."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Greenhouse Shading",
+        "h2b": "Questions",
+        "items": [
+          {
+            "q": "What is the difference between a blackout screen motor and a standard roll-up motor?",
+            "a": "Blackout screen motors require higher torque (60NM+) and precise positioning control because the screen fabric is heavier (200-300g/m2 with aluminum lamination) and must achieve 100% light seal. Our blackout motors feature integrated limit switches, soft-start/stop to prevent fabric tearing, and optional MODBUS feedback for climate controller integration. Standard roll-up motors (60-120NM) are designed for sidewall ventilation and lighter shade screens."
+          },
+          {
+            "q": "How long do greenhouse gear motors typically last?",
+            "a": "VERDANT motors are rated for 50,000+ hours of operation — equivalent to 10+ years in a typical commercial greenhouse. Key longevity factors include: IP65 sealed housing (prevents humidity ingress), helical gear design (lower friction than worm gears), and thermal overload protection with auto-reset. All motors undergo 72-hour continuous load testing before shipment."
+          },
+          {
+            "q": "Can your systems handle desert greenhouse conditions?",
+            "a": "Yes. Our motors are rated for -20°C to +70°C ambient operation. For Middle Eastern desert greenhouse projects, we specify high-temperature grease, enhanced UV-stabilized cable sheathing, and dust-sealed enclosures. Our blackout fabrics include aluminum foil lamination that reflects 95%+ of solar radiation — critical for desert climate control."
+          },
+          {
+            "q": "Do you provide installation support for overseas greenhouse projects?",
+            "a": "We provide complete installation manuals, wiring diagrams, and CAD layout drawings with every order. For large commercial projects (20+ motors), we can arrange on-site commissioning support through our partner network. Remote video support is available for all orders. Our engineering team speaks English and can guide your local installation crew through video call during your business hours."
+          },
+          {
+            "q": "What makes Changzhou the right manufacturing location for greenhouse components?",
+            "a": "Changzhou (Jiangsu province) is the world's largest manufacturing cluster for greenhouse motors, gearboxes, and screen fabrics — supplying over 70% of global greenhouse automation components. Our location gives us direct access to the most advanced motor winding facilities, CNC gear hobbing shops, and fabric coating lines in the world, with significantly shorter supply chains and lower costs than European manufacturers."
+          }
+        ]
+      }
+    },
+    "contactPage": {
+      "thankH1a": "Thank",
+      "thankH1b": "you!",
+      "thankIntro": "Our engineering team will respond within 24 hours.",
+      "refPrefix": "REF:",
+      "h1a": "Request a",
+      "h1b": "quote",
+      "intro": "Tell us about your greenhouse project. Our engineers will provide specifications, pricing, and lead time within 24-48 hours.",
+      "form": {
+        "nameLabel": "Name *",
+        "namePlaceholder": "Full name",
+        "emailLabel": "Email *",
+        "emailPlaceholder": "email@company.com",
+        "companyLabel": "Company",
+        "companyPlaceholder": "Company name",
+        "phoneLabel": "Phone",
+        "phonePlaceholder": "+1 (555) 000-0000",
+        "messageLabel": "Project details *",
+        "messagePlaceholder": "Greenhouse dimensions, crop type, climate zone, required automation scope...",
+        "submit": "Submit inquiry"
+      },
+      "direct": "Direct contact",
+      "hq": "Changzhou HQ",
+      "whatsappTitle": "WhatsApp chat",
+      "whatsappSub": "Instant response during business hours",
+      "lines": {
+        "items": [
+          {
+            "title": "Shading motors",
+            "desc": "24V DC to 380V 3-phase. 60NM to 200NM. IP65 sealed for high-humidity greenhouse environments."
+          },
+          {
+            "title": "Drive components",
+            "desc": "Rack & pinion assemblies, limit switches, cable systems. Galvanized steel, modular design."
+          },
+          {
+            "title": "Climate control",
+            "desc": "Multi-zone IoT controllers. MODBUS RS485. Cloud dashboard. PID vent positioning."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Ordering &",
+        "h2b": "shipping",
+        "items": [
+          {
+            "q": "What information do I need to provide for a greenhouse motor quote?",
+            "a": "For an accurate quotation, please provide: greenhouse dimensions (length x width x gutter height), number of spans, crop type, climate zone, and the specific function (shading / ventilation / blackout). If you have a greenhouse layout drawing, attaching it will help our engineers recommend the optimal motor configuration and quantity."
+          },
+          {
+            "q": "How quickly can I receive a shipment for my greenhouse project?",
+            "a": "Standard motors and fabrics ship within 15-25 days. Custom torque/speed configurations add 3-5 days for engineering review. Full-container greenhouse projects ship from Shanghai/Ningbo with 25-day average transit to US West Coast. We coordinate with your construction timeline to ensure components arrive before installation begins."
+          },
+          {
+            "q": "What warranty do VERDANT motors include?",
+            "a": "All VERDANT motors carry a 3-year warranty against manufacturing defects. Gearboxes are rated for 50,000+ hours. Screen fabrics carry a 10-year UV degradation warranty. We maintain spare parts inventory for all current models and provide technical support throughout the warranty period via email, WhatsApp, and video call."
+          }
+        ]
+      }
+    },
+    "privacyPage": {
+      "titleA": "Privacy",
+      "titleB": "Policy",
+      "intro": "This policy explains what personal information we collect when you use this website or contact us, why we collect it, and the choices you have.",
+      "updated": "December 6, 2026",
+      "blocks": [
+        {
+          "h2": "1. Who we are"
+        },
+        {
+          "p": "This website is operated by VERDANT AUTOMATION (“we”, “us”, “our”), a manufacturer of commercial greenhouse shading and drive systems. Our registered place of business is {address}. You can reach us about privacy matters at {email} or {phone}."
+        },
+        {
+          "h2": "2. Information we collect"
+        },
+        {
+          "h3": "Information you provide"
+        },
+        {
+          "li": "Contact details such as your name, company, email address, phone number and country."
+        },
+        {
+          "li": "Project information you send us, such as greenhouse dimensions, product requirements, quantities and delivery destinations."
+        },
+        {
+          "li": "The content of messages you send through our contact form, email, phone or messaging apps."
+        },
+        {
+          "h3": "Information collected automatically"
+        },
+        {
+          "li": "Technical data such as IP address, browser type, device type, operating system, referring page and pages visited."
+        },
+        {
+          "li": "Aggregated usage statistics collected through analytics tools (see Section 5)."
+        },
+        {
+          "h2": "3. How we use information"
+        },
+        {
+          "li": "To respond to inquiries and prepare quotations, specifications and lead times."
+        },
+        {
+          "li": "To process and fulfil orders, arrange shipping and provide after-sales support."
+        },
+        {
+          "li": "To improve our website, products and customer service."
+        },
+        {
+          "li": "To send commercial communications where you have asked for them or where permitted by law."
+        },
+        {
+          "li": "To comply with legal, tax and accounting obligations and to protect our legitimate business interests."
+        },
+        {
+          "h2": "4. Legal bases for processing"
+        },
+        {
+          "p": "Where data protection laws such as the GDPR apply, we process personal information on the following bases: your consent (for example, when you submit an inquiry or opt in to marketing); performance of a contract or steps taken at your request before entering a contract; compliance with legal obligations; and our legitimate interests in operating and improving our business, balanced against your rights."
+        },
+        {
+          "h2": "5. Cookies and analytics"
+        },
+        {
+          "p": "This website may use cookies and similar technologies to remember preferences and to measure traffic through analytics services. Analytics data is used in aggregate to understand how visitors use the site. You can block or delete cookies in your browser settings; some features may not work as intended if you do."
+        },
+        {
+          "h2": "6. Sharing information"
+        },
+        {
+          "p": "We do not sell personal information. We may share it with service providers that help us operate the website, host data, provide analytics, arrange logistics or process payments, and with professional advisers, authorities or counterparties where required by law or necessary to fulfil your order. These recipients are expected to protect the information and use it only for the purposes we specify."
+        },
+        {
+          "h2": "7. International transfers"
+        },
+        {
+          "p": "We operate internationally, so your information may be stored or processed in countries other than your own, including China, where our business is based. Where required, we take steps designed to ensure that transfers are protected by appropriate safeguards."
+        },
+        {
+          "h2": "8. Retention"
+        },
+        {
+          "p": "We keep personal information only for as long as needed for the purposes described above, including to satisfy contractual, legal, tax and accounting requirements. When it is no longer needed, we delete or anonymise it."
+        },
+        {
+          "h2": "9. Your rights"
+        },
+        {
+          "p": "Depending on where you live, you may have the right to access, correct, delete, restrict or object to the processing of your personal information, to withdraw consent, and to request a portable copy of the data you provided. To exercise any of these rights, contact us at {email}. You may also have the right to complain to your local data protection authority."
+        },
+        {
+          "h2": "10. Security"
+        },
+        {
+          "p": "We use reasonable technical and organisational measures to protect personal information against unauthorised access, loss or misuse. No method of transmission over the internet is completely secure, so we cannot guarantee absolute security."
+        },
+        {
+          "h2": "11. Children"
+        },
+        {
+          "p": "This website is intended for business users and is not directed at children. We do not knowingly collect personal information from children."
+        },
+        {
+          "h2": "12. Changes to this policy"
+        },
+        {
+          "p": "We may update this policy from time to time. The date at the top of this page shows when it was last revised, and the current version always applies to your use of the website."
+        },
+        {
+          "h2": "13. Contact us"
+        },
+        {
+          "p": "Questions about this policy or your personal information can be sent to {email} or by post to {address}."
+        }
+      ],
+      "updatedLabel": "Last updated"
+    },
+    "termsPage": {
+      "titleA": "Terms of",
+      "titleB": "Service",
+      "intro": "These terms govern your use of this website. Sales of products are governed by the quotation and sales contract agreed with you.",
+      "updated": "December 6, 2026",
+      "blocks": [
+        {
+          "h2": "1. Agreement to these terms"
+        },
+        {
+          "p": "This website is operated by VERDANT AUTOMATION (“we”, “us”, “our”). By accessing or using this website, you agree to these terms. If you do not agree, please do not use the website."
+        },
+        {
+          "h2": "2. Use of the website"
+        },
+        {
+          "p": "You may use this website for lawful business purposes only. You must not attempt to gain unauthorised access to the site or its systems, interfere with its operation, scrape it in a way that places an unreasonable load on our infrastructure, or use it to distribute unlawful or harmful content."
+        },
+        {
+          "h2": "3. Product information"
+        },
+        {
+          "p": "Descriptions, images, specifications and performance figures on this website are provided for general information and may be updated or changed without notice. They do not constitute a binding offer. The specifications that apply to your order are those stated in the quotation and sales contract accepted by both parties."
+        },
+        {
+          "h2": "4. Quotations and orders"
+        },
+        {
+          "li": "Quotations are valid for the period stated in them, or otherwise for 30 days from issue unless agreed otherwise in writing."
+        },
+        {
+          "li": "An order becomes binding only when we confirm it in writing or begin fulfilment."
+        },
+        {
+          "li": "Lead times are estimates and may be affected by production capacity, material availability, shipping schedules and events outside our reasonable control."
+        },
+        {
+          "li": "Custom-engineered products may require technical review and written approval of specifications before production."
+        },
+        {
+          "h2": "5. Prices and payment"
+        },
+        {
+          "p": "Prices, currency, payment methods and payment schedules are set out in the applicable quotation or contract. Unless stated otherwise, prices exclude taxes, duties and freight unless expressly included."
+        },
+        {
+          "h2": "6. Shipping and delivery"
+        },
+        {
+          "p": "Delivery terms, including Incoterms, ports and risk transfer, are stated in the applicable quotation or contract. Delivery dates are estimates; where a delay is caused by events outside our reasonable control, the delivery period is extended accordingly."
+        },
+        {
+          "h2": "7. Warranty"
+        },
+        {
+          "p": "Warranty coverage, duration and claim procedures are those stated in the product documentation or the sales contract for the relevant product. Warranties do not cover damage caused by improper installation, misuse, unauthorised modification, or failure to follow the supplied operating and maintenance instructions."
+        },
+        {
+          "h2": "8. Limitation of liability"
+        },
+        {
+          "p": "To the maximum extent permitted by applicable law, we are not liable for indirect, incidental, special or consequential losses, including loss of profit, loss of production or loss of business opportunity, arising from the use of this website or from products supplied by us. Nothing in these terms excludes liability that cannot lawfully be excluded."
+        },
+        {
+          "h2": "9. Intellectual property"
+        },
+        {
+          "p": "All content on this website, including text, images, graphics, layouts, product documentation and trademarks, is owned by or licensed to us and is protected by applicable intellectual property laws. You may not reproduce, distribute or create derivative works from it without our prior written permission, except for normal browsing and reasonable internal business reference."
+        },
+        {
+          "h2": "10. Third-party links"
+        },
+        {
+          "p": "This website may contain links to third-party websites. We do not control those sites and are not responsible for their content, products, services or privacy practices."
+        },
+        {
+          "h2": "11. Governing law and disputes"
+        },
+        {
+          "p": "These terms are governed by the laws applicable at our place of business, unless a signed sales contract states otherwise. Disputes relating to a sale are resolved in accordance with the dispute-resolution provisions of the applicable sales contract; disputes relating solely to use of this website may be brought before the competent courts at our place of business."
+        },
+        {
+          "h2": "12. Changes to these terms"
+        },
+        {
+          "p": "We may update these terms from time to time. The date at the top of this page shows when they were last revised. Continued use of the website after a change means you accept the updated terms."
+        },
+        {
+          "h2": "13. Contact"
+        },
+        {
+          "p": "Questions about these terms can be sent to {email} or by post to {address}."
+        }
+      ],
+      "updatedLabel": "Last updated"
+    }
   }
 }

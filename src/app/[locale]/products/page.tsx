@@ -1,32 +1,37 @@
-/** Products now come from @/data/products to keep page and sitemap in sync. */
+"use client";
 import { Link } from "@/i18n/navigation";
-import { products } from "@/data/products";
+import { productImages } from "@/data/products";
+import { useCopy } from "@/lib/use-copy";
 
 export default function ProductsPage() {
+  const copy = useCopy();
+  const products = copy.productsPage.products;
+
   return (
     <main className="overflow-x-hidden w-full max-w-full relative z-10">
       <section className="min-h-[40vh] flex items-center border-b border-white/5">
         <div className="max-w-[1400px] mx-auto px-6 pt-36 pb-16 w-full">
           <h1 className="max-w-[20ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.02] tracking-[-0.03em] mb-5">
-            Greenhouse <span className="text-[#F59E0B]">Automation</span> Components
+            {copy.productsPage.h1a}{" "}
+            <span className="text-[#F59E0B]">{copy.productsPage.h1b}</span>{" "}
+            {copy.productsPage.h1c}
           </h1>
           <p className="max-w-[58ch] text-base leading-relaxed text-[#81C784]">
-            Industrial-grade motors, fabrics, controllers, and drive assemblies
-            for commercial greenhouse projects worldwide.
+            {copy.productsPage.intro}
           </p>
         </div>
       </section>
       <section className="py-16 md:py-24">
         <div className="max-w-[1400px] mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {products.map((p) => (
+            {products.map((p, idx) => (
               <article
-                key={p.name}
+                key={idx}
                 className="glass-card group !p-0 overflow-hidden flex flex-col"
               >
                 <div className="relative h-52 overflow-hidden">
                   <img
-                    src={p.img}
+                    src={productImages[idx]}
                     alt={p.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
@@ -43,8 +48,8 @@ export default function ProductsPage() {
                     {p.desc}
                   </p>
                   <dl className="mt-4 grid grid-cols-2 gap-2">
-                    {p.feat.map((f) => (
-                      <div key={f.l} className="rounded-lg bg-white/5 px-3 py-2">
+                    {p.feat.map((f, i) => (
+                      <div key={i} className="rounded-lg bg-white/5 px-3 py-2">
                         <dt className="text-[13px] text-[#7FA88C]">{f.l}</dt>
                         <dd className="text-[13px] font-bold tabular-nums text-[#E8F5E9]">
                           {f.v}
@@ -56,7 +61,7 @@ export default function ProductsPage() {
                     href="/contact"
                     className="btn-glass btn-primary mt-5 w-full justify-center text-center"
                   >
-                    Request quote
+                    {copy.productsPage.quoteButton}
                   </Link>
                 </div>
               </article>

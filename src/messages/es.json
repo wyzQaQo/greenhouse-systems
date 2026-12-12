@@ -9,20 +9,681 @@
     "requestQuote": "Solicitar"
   },
   "footer": {
-    "navigation": "presupuesto",
-    "contact": "Navegación",
-    "certifications": "Contacto",
-    "rights": "Certificaciones",
-    "privacy": "Todos",
-    "terms": "los"
+    "navigation": "Navegación",
+    "contact": "Contacto",
+    "certifications": "Certificaciones",
+    "rights": "Todos los derechos reservados",
+    "privacy": "Privacidad",
+    "terms": "Condiciones"
   },
   "section": {
-    "catalog": "derechos",
-    "about": "reservados",
-    "faq": "Privacidad",
-    "getInTouch": "Términos",
-    "faqOrdering": "Catálogo",
-    "explore": "de",
-    "productLines": "productos"
+    "catalog": "CATÁLOGO DE PRODUCTOS",
+    "about": "ACERCA DE VERDANT",
+    "faq": "PREGUNTAS FRECUENTES",
+    "getInTouch": "CONTACTE CON NOSOTROS",
+    "faqOrdering": "PREGUNTAS FRECUENTES SOBRE PEDIDOS",
+    "explore": "EXPLORE NUESTROS SISTEMAS",
+    "productLines": "NUESTRAS LÍNEAS DE PRODUCTOS"
+  },
+  "copy": {
+    "brand": {
+      "tagline": "Sistemas de sombreo & accionamiento para invernaderos comerciales",
+      "footerBrandSub": "Automatización",
+      "address": "N.º 168, carretera Taihu Este, Changzhou, Jiangsu, China — Centro mundial de componentes para invernaderos",
+      "footerCertLine": "Motores con certificación CE & UL para proyectos de invernaderos en todo el mundo.",
+      "certifications": [
+        "Certificación CE",
+        "Motores homologados por UL",
+        "ISO 9001:2015",
+        "Protección contra el agua IP65"
+      ]
+    },
+    "a11y": {
+      "language": "Idioma",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú"
+    },
+    "stats": [
+      {
+        "label": "Años de experiencia"
+      },
+      {
+        "label": "Instalaciones de producción"
+      },
+      {
+        "label": "Proyectos de invernaderos"
+      },
+      {
+        "label": "Fiabilidad de los motores"
+      }
+    ],
+    "seo": {
+      "title": "VERDANT AUTOMATION | Fabricante de sistemas de sombreo & accionamiento para invernaderos comerciales",
+      "description": "Motores industriales para pantallas de oscurecimiento de invernaderos, accionamientos de cremallera & piñón, motores para enrollado lateral y controladores climáticos. Certificación CE & UL. Más de 500 proyectos de invernaderos comerciales. Fabricante con sede en Changzhou.",
+      "keywords": [
+        "fabricante de sistemas de sombreo para invernaderos",
+        "motorreductor para automatización de invernaderos",
+        "kits de privación de luz para invernaderos",
+        "venta al por mayor de motores de enrollado para invernaderos",
+        "motor tubular interno de 24V DC para pantallas de oscurecimiento de invernaderos comerciales",
+        "sistemas de accionamiento para invernaderos comerciales",
+        "proveedor de motores de ventilación para invernaderos",
+        "precio mayorista de motorreductores para invernaderos"
+      ],
+      "ogTitle": "VERDANT AUTOMATION | Sistemas de sombreo & accionamiento para invernaderos comerciales",
+      "ogDescription": "Motorreductores de precisión, sistemas de pantallas de oscurecimiento y automatización del control climático para invernaderos comerciales de última generación. Certificación CE & UL.",
+      "titles": {
+        "home": "VERDANT AUTOMATION | Fabricante de sistemas de sombreo & accionamiento para invernaderos comerciales",
+        "products": "Productos | VERDANT AUTOMATION",
+        "about": "Quiénes somos | VERDANT AUTOMATION",
+        "contact": "Contacto | VERDANT AUTOMATION",
+        "privacy": "Política de privacidad | VERDANT AUTOMATION",
+        "terms": "Condiciones del servicio | VERDANT AUTOMATION"
+      },
+      "descriptions": {
+        "products": "Motores, tejidos para pantallas de oscurecimiento, conjuntos de accionamiento y controladores climáticos de calidad industrial para proyectos de invernaderos comerciales en todo el mundo.",
+        "about": "Fabricante con sede en Changzhou de sistemas de sombreo y accionamiento para invernaderos comerciales: motorreductores, conjuntos de cremallera & piñón, tejidos de oscurecimiento y controladores climáticos.",
+        "contact": "Solicite un presupuesto para sistemas de sombreo y accionamiento de invernaderos. Reciba especificaciones, precios y plazos de entrega en 24-48 horas.",
+        "privacy": "Cómo VERDANT AUTOMATION recopila, utiliza, almacena y protege la información personal enviada a través de 100shade.com, incluidos los formularios de consulta, el correo electrónico y los datos analíticos.",
+        "terms": "Condiciones que rigen el uso de 100shade.com y las bases conforme a las cuales VERDANT AUTOMATION proporciona presupuestos, productos y asistencia para sistemas de sombreo y accionamiento de invernaderos comerciales."
+      }
+    },
+    "schema": {
+      "orgDescription": "Fabricante de sistemas de sombreo para invernaderos comerciales, motores para pantallas de oscurecimiento, motorreductores y soluciones de automatización climática. Con sede en Changzhou — el centro mundial de fabricación de componentes para invernaderos.",
+      "faq": [
+        {
+          "question": "¿Qué tipo de motor necesito para una pantalla de oscurecimiento de un invernadero comercial?",
+          "answer": "Para los sistemas de oscurecimiento (privación de luz) de invernaderos comerciales, recomendamos nuestros motores tubulares internos de 24V DC con un par de 60NM. Estos motores cuentan con protección contra el agua IP65, resistencias calefactoras anticondensación y comunicación MODBUS RS485 para su integración con controladores climáticos. Para instalaciones de mayor tamaño (más de 50 metros), nuestros motorreductores trifásicos de 200NM para accionamientos de cremallera & piñón proporcionan la potencia necesaria con régimen de servicio continuo S1."
+        },
+        {
+          "question": "¿Cómo calculo el par necesario para el motor de sombreo de mi invernadero?",
+          "answer": "El par necesario depende de la anchura de la pantalla, el peso por metro cuadrado y el mecanismo de accionamiento. Como orientación general: las pantallas de oscurecimiento (200-300g/m2) de un invernadero de 50m suelen requerir 50-80NM para sistemas de enrollado y 150-200NM para accionamientos de cremallera & piñón. Nuestro equipo de ingeniería realiza cálculos detallados en función de las dimensiones específicas de su invernadero — contáctenos con las especificaciones de su proyecto para recibir asesoramiento gratuito."
+        },
+        {
+          "question": "¿Sus motores para invernaderos están certificados para los mercados norteamericano y europeo?",
+          "answer": "Sí. Todos los motores VERDANT cuentan con certificación CE para el mercado europeo y homologación UL para Norteamérica. Nuestros productos cumplen las directivas RoHS y han sido ensayados por TUV Rheinland. Con cada envío proporcionamos un expediente documental completo que incluye la declaración de conformidad, los informes de ensayo y los certificados de materiales."
+        },
+        {
+          "question": "¿Cuál es el plazo de entrega habitual de los sistemas de sombreo para invernaderos?",
+          "answer": "Los motores y sistemas de pantallas estándar se expiden en un plazo de 15-25 días. Las configuraciones de par y velocidad a medida requieren una revisión técnica de 48 horas. Los pedidos de gran volumen para instalaciones de invernaderos comerciales se envían en modalidad FCL desde Shanghai/Ningbo, con un plazo medio de entrega puerta a puerta de 25 días hasta la costa oeste de Estados Unidos. Ofrecemos condiciones DDP para cargas de contenedor completo."
+        },
+        {
+          "question": "¿Los motores VERDANT pueden integrarse con el controlador climático que ya tengo en mi invernadero?",
+          "answer": "Sí. Nuestros motores admiten el protocolo MODBUS RS485, control analógico de 0-10V y entradas de relé de contacto seco — compatibles con los principales controladores climáticos, incluidos Priva, Hoogendoorn, Ridder y Argus. Para integraciones a medida, nuestro equipo de ingeniería puede proporcionar documentación del protocolo y esquemas de cableado."
+        }
+      ]
+    },
+    "home": {
+      "hero": {
+        "h1a": "Sistemas inteligentes",
+        "h1b": "de sombreo &",
+        "h1c": "accionamiento",
+        "sub": "Motorreductores de precisión, sistemas de pantallas de oscurecimiento y automatización del control climático para invernaderos comerciales.",
+        "ctaQuote": "Solicitar presupuesto",
+        "ctaProducts": "Explorar productos"
+      },
+      "visual": {
+        "title": "Sistema de pantallas de oscurecimiento",
+        "sub": "Accionamiento de cremallera & piñón · IP65 · Servicio S1"
+      },
+      "products": {
+        "h2": "Componentes de automatización diseñados para las condiciones del invernadero",
+        "intro": "Desde motores para pantallas de oscurecimiento hasta el control climático integral — cada componente se somete a pruebas de carga para trabajar en invernaderos con alta humedad y altas temperaturas.",
+        "viewProduct": "Ver producto",
+        "viewAll": "Ver el catálogo completo"
+      },
+      "technology": {
+        "h2": "Diseñados para funcionar durante años con calor y humedad",
+        "intro": "Todos los sistemas se fabrican y se someten a pruebas de carga en nuestras instalaciones de Changzhou antes de su envío.",
+        "features": [
+          {
+            "title": "Reductores de engranajes helicoidales",
+            "desc": "Engranajes helicoidales silenciosos, vida útil de 50,000 horas y carcasas selladas IP65 diseñadas para entornos de invernadero con alta humedad."
+          },
+          {
+            "title": "Control inteligente del motor",
+            "desc": "Realimentación de posición RS485/MODBUS, arranque y parada suaves y protección contra sobrecargas con rearme automático."
+          },
+          {
+            "title": "Tejidos con certificación antimoho",
+            "desc": "Poliéster estabilizado frente a los rayos UV con laminado de aluminio para un oscurecimiento del 100%; clasificación ignífuga M2/B1."
+          },
+          {
+            "title": "Lógica de control climático multizona",
+            "desc": "Medición integrada de temperatura, humedad y PAR con posicionamiento de ventanas de ventilación mediante control PID."
+          }
+        ]
+      },
+      "why": {
+        "h2": "Un único proveedor de motores, accionamientos y controles",
+        "intro": "Además de vender motores, diseñamos soluciones completas de sombreo y accionamiento — integrables con cualquier sistema de gestión de invernaderos.",
+        "cta": "Hablar con un ingeniero",
+        "reasons": [
+          {
+            "title": "Centro de fabricación en Changzhou",
+            "desc": "Ubicados en la capital mundial de los componentes para invernaderos, con acceso directo a la mayor cadena de suministro del mundo de motores y accesorios para invernaderos."
+          },
+          {
+            "title": "Más de 500 proyectos entregados",
+            "desc": "Desde instalaciones de cultivo de cannabis en Norteamérica hasta proyectos agrícolas en los desiertos de Oriente Medio — nuestros motores funcionan en más de 30 países."
+          },
+          {
+            "title": "Muestras listas en 7 días",
+            "desc": "Mecanizado CNC y bobinado de motores en nuestras propias instalaciones. Configuraciones de par y velocidad a medida con revisión técnica en un plazo de 48 horas."
+          },
+          {
+            "title": "Suministro integral de sistemas",
+            "desc": "Motores, cremallera & piñón, cables, controladores y tejidos — un único proveedor, una única garantía y un único interlocutor."
+          }
+        ]
+      },
+      "industries": {
+        "h2": "La confianza de los distintos sectores de invernaderos comerciales",
+        "items": [
+          "Cultivo de cannabis",
+          "Agricultura en zonas desérticas",
+          "Explotaciones hidropónicas",
+          "Invernaderos de investigación",
+          "Producción de hortalizas",
+          "Floricultura",
+          "Agricultura vertical",
+          "Investigación universitaria"
+        ]
+      },
+      "cta": {
+        "h2": "¿Quiere automatizar su invernadero?",
+        "intro": "Indíquenos las dimensiones de su invernadero y el tipo de cultivo. Le enviaremos una propuesta completa de sombreo y accionamiento en un plazo de 48 horas.",
+        "button": "Solicitar revisión técnica",
+        "tel": "Tel.",
+        "whatsapp": "WhatsApp",
+        "timezone": "GMT+8 (Pekín)"
+      }
+    },
+    "productsPage": {
+      "h1a": "Componentes",
+      "h1b": "de automatización",
+      "h1c": "para invernaderos",
+      "intro": "Motores, tejidos, controladores y conjuntos de accionamiento de calidad industrial para proyectos de invernaderos comerciales en todo el mundo.",
+      "quoteButton": "Solicitar presupuesto",
+      "products": [
+        {
+          "name": "Motor de 24V DC para pantallas de oscurecimiento",
+          "tag": "IP65 | 60NM | Silencioso",
+          "desc": "Motor tubular interno para sistemas de pantallas de oscurecimiento y ahorro energético. Capacidad de exclusión de luz del 100%. Resistencia calefactora anticondensación.",
+          "feat": [
+            {
+              "l": "Par",
+              "v": "60NM"
+            },
+            {
+              "l": "Tensión",
+              "v": "24V DC"
+            },
+            {
+              "l": "Velocidad",
+              "v": "3.5 RPM"
+            },
+            {
+              "l": "Grado de protección IP",
+              "v": "IP65"
+            }
+          ]
+        },
+        {
+          "name": "Motorreductor trifásico de 200NM",
+          "tag": "380V | 200NM | Industrial",
+          "desc": "Motor de accionamiento de cremallera & piñón para servicio pesado en sistemas de ventilación y sombreo de grandes invernaderos comerciales.",
+          "feat": [
+            {
+              "l": "Par",
+              "v": "200NM"
+            },
+            {
+              "l": "Potencia",
+              "v": "0.75kW"
+            },
+            {
+              "l": "Relación de reducción",
+              "v": "1:800"
+            },
+            {
+              "l": "Servicio",
+              "v": "S1 continuo"
+            }
+          ]
+        },
+        {
+          "name": "Motor para enrollado lateral",
+          "tag": "120NM | Final de carrera | Silencioso",
+          "desc": "Motor tubular con finales de carrera mecánicos integrados para sistemas de enrollado lateral de invernaderos.",
+          "feat": [
+            {
+              "l": "Par",
+              "v": "120NM"
+            },
+            {
+              "l": "Velocidad",
+              "v": "12 RPM"
+            },
+            {
+              "l": "Ruido",
+              "v": "<45dB"
+            },
+            {
+              "l": "Tubo",
+              "v": "60mm"
+            }
+          ]
+        },
+        {
+          "name": "Tejido para pantallas de oscurecimiento",
+          "tag": "100% OSCURECIMIENTO | UV | IGNÍFUGO",
+          "desc": "Tejido de poliéster laminado con aluminio. Certificación ignífuga M2/B1. Antimoho y estabilizado frente a los rayos UV.",
+          "feat": [
+            {
+              "l": "Material",
+              "v": "PET+AL"
+            },
+            {
+              "l": "Oscurecimiento",
+              "v": "100%"
+            },
+            {
+              "l": "Clasificación ignífuga",
+              "v": "M2/B1"
+            },
+            {
+              "l": "Garantía",
+              "v": "10 años"
+            }
+          ]
+        },
+        {
+          "name": "Controlador climático multizona",
+          "tag": "IoT | MODBUS | Nube",
+          "desc": "Controlador climático integral para invernaderos con medición de temperatura, humedad, CO2 y radiación PAR. Control de posición PID.",
+          "feat": [
+            {
+              "l": "Zonas",
+              "v": "Hasta 16"
+            },
+            {
+              "l": "Protocolo",
+              "v": "RS485 MODBUS"
+            },
+            {
+              "l": "Sensores",
+              "v": "Temperatura+humedad relativa+CO2"
+            },
+            {
+              "l": "Nube",
+              "v": "Web + Aplicación"
+            }
+          ]
+        },
+        {
+          "name": "Conjunto de cremallera & piñón",
+          "tag": "Galvanizado | Tramos de 2M",
+          "desc": "Cremallera de acero galvanizado en caliente y piñón compatible para sistemas de accionamiento de ventilación y sombreo.",
+          "feat": [
+            {
+              "l": "Material",
+              "v": "Acero galvanizado"
+            },
+            {
+              "l": "Módulo",
+              "v": "M4"
+            },
+            {
+              "l": "Longitud",
+              "v": "2000mm"
+            },
+            {
+              "l": "Piñón",
+              "v": "20 dientes"
+            }
+          ]
+        }
+      ]
+    },
+    "aboutPage": {
+      "h1a": "Excelencia",
+      "h1b": "en automatización",
+      "h1c": "de invernaderos",
+      "intro": "Con sede en Changzhou — la capital mundial de los componentes para invernaderos. Más de 12 años fabricando motores de precisión para proyectos de invernaderos comerciales en todo el mundo.",
+      "tech": {
+        "h2a": "Changzhou",
+        "h2b": "Centro",
+        "h2c": " de producción",
+        "intro": "Nuestras instalaciones de 30,000 metros cuadrados albergan todo el proceso de producción de motores — desde el bobinado de hilo de cobre hasta el montaje final y las pruebas de carga.",
+        "capabilities": [
+          "Mecanizado CNC",
+          "Línea de bobinado de motores",
+          "Tallado de engranajes por fresa madre",
+          "Línea de montaje",
+          "Banco de pruebas de carga",
+          "Cámara de ensayos IP",
+          "Sala de ensayos acústicos",
+          "Laboratorio de calidad"
+        ],
+        "factoryAlt": "Fábrica"
+      },
+      "solutions": {
+        "h2": "Un único proveedor para todos los sistemas",
+        "items": [
+          {
+            "title": "Motores & accionamientos de sombreo",
+            "desc": "Motores de 24V DC para pantallas de oscurecimiento, motorreductores trifásicos de 200NM y conjuntos de cremallera & piñón. Grado de protección IP65 para entornos de invernadero."
+          },
+          {
+            "title": "Tejidos & materiales para pantallas",
+            "desc": "Tejidos de PET laminados con aluminio para un oscurecimiento del 100%. Estabilizados frente a los rayos UV, con certificación ignífuga M2/B1 y tratamiento antimoho. Garantía de 10 años."
+          },
+          {
+            "title": "Controladores climáticos & IoT",
+            "desc": "Automatización multizona con MODBUS RS485. Control PID de ventilación. Panel de control en la nube con medición de temperatura, humedad, CO2 y radiación PAR."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Sombreo de invernaderos",
+        "h2b": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Qué diferencia hay entre un motor para pantallas de oscurecimiento y un motor de enrollado estándar?",
+            "a": "Los motores para pantallas de oscurecimiento requieren un mayor par (60NM+) y un control preciso de la posición, ya que el tejido de la pantalla es más pesado (200-300g/m2 con laminado de aluminio) y debe garantizar una estanqueidad a la luz del 100%. Nuestros motores de oscurecimiento incorporan finales de carrera, arranque y parada suaves para evitar desgarros del tejido y realimentación MODBUS opcional para su integración con el controlador climático. Los motores de enrollado estándar (60-120NM) están diseñados para la ventilación lateral y las pantallas de sombreo más ligeras."
+          },
+          {
+            "q": "¿Cuánto suelen durar los motorreductores para invernaderos?",
+            "a": "Los motores VERDANT están diseñados para más de 50,000 horas de funcionamiento — equivalentes a más de 10 años en un invernadero comercial típico. Los factores clave de su durabilidad son: carcasa sellada IP65 (evita la entrada de humedad), engranajes helicoidales (menor fricción que los reductores de tornillo sin fin) y protección térmica contra sobrecargas con rearme automático. Todos los motores se someten a pruebas de carga continua durante 72 horas antes del envío."
+          },
+          {
+            "q": "¿Sus sistemas pueden funcionar en las condiciones de los invernaderos desérticos?",
+            "a": "Sí. Nuestros motores están diseñados para funcionar a temperaturas ambiente de -20°C a +70°C. Para proyectos de invernaderos en los desiertos de Oriente Medio, especificamos grasa para altas temperaturas, cubiertas de cable reforzadas y estabilizadas frente a los rayos UV y carcasas estancas al polvo. Nuestros tejidos de oscurecimiento incorporan un laminado de lámina de aluminio que refleja más del 95% de la radiación solar — fundamental para el control climático en zonas desérticas."
+          },
+          {
+            "q": "¿Ofrecen asistencia de instalación para proyectos de invernaderos en el extranjero?",
+            "a": "Con cada pedido proporcionamos manuales completos de instalación, esquemas de cableado y planos de distribución CAD. Para grandes proyectos comerciales (más de 20 motores), podemos organizar asistencia presencial para la puesta en marcha a través de nuestra red de colaboradores. Todos los pedidos cuentan con asistencia remota por vídeo. Nuestro equipo de ingeniería habla inglés y puede guiar a su equipo local de instalación mediante videollamada durante su horario laboral."
+          },
+          {
+            "q": "¿Por qué Changzhou es una ubicación idónea para fabricar componentes de invernaderos?",
+            "a": "Changzhou (provincia de Jiangsu) es la mayor concentración industrial del mundo de motores, reductores y tejidos para pantallas de invernaderos — suministra más del 70% de los componentes de automatización de invernaderos a nivel mundial. Nuestra ubicación nos permite acceder directamente a las instalaciones de bobinado de motores, los talleres de tallado de engranajes por fresa madre CNC y las líneas de recubrimiento de tejidos más avanzados del mundo, con cadenas de suministro considerablemente más cortas y costes inferiores a los de los fabricantes europeos."
+          }
+        ]
+      }
+    },
+    "contactPage": {
+      "thankH1a": "¡Muchas",
+      "thankH1b": "gracias!",
+      "thankIntro": "Nuestro equipo de ingeniería responderá en un plazo de 24 horas.",
+      "refPrefix": "REF:",
+      "h1a": "Solicite un",
+      "h1b": "presupuesto",
+      "intro": "Cuéntenos su proyecto de invernadero. Nuestros ingenieros le facilitarán especificaciones, precios y plazos de entrega en un plazo de 24-48 horas.",
+      "form": {
+        "nameLabel": "Nombre *",
+        "namePlaceholder": "Nombre completo",
+        "emailLabel": "Correo electrónico *",
+        "emailPlaceholder": "correo@empresa.com",
+        "companyLabel": "Empresa",
+        "companyPlaceholder": "Nombre de la empresa",
+        "phoneLabel": "Teléfono",
+        "phonePlaceholder": "+1 (555) 000-0000",
+        "messageLabel": "Detalles del proyecto *",
+        "messagePlaceholder": "Dimensiones del invernadero, tipo de cultivo, zona climática, alcance de la automatización requerida...",
+        "submit": "Enviar consulta"
+      },
+      "direct": "Contacto directo",
+      "hq": "Sede central en Changzhou",
+      "whatsappTitle": "Chat por WhatsApp",
+      "whatsappSub": "Respuesta inmediata en horario laboral",
+      "lines": {
+        "items": [
+          {
+            "title": "Motores de sombreo",
+            "desc": "De 24V DC a 380V trifásicos. De 60NM a 200NM. Sellado IP65 para entornos de invernadero con alta humedad."
+          },
+          {
+            "title": "Componentes de accionamiento",
+            "desc": "Conjuntos de cremallera & piñón, finales de carrera y sistemas de cables. Acero galvanizado y diseño modular."
+          },
+          {
+            "title": "Control climático",
+            "desc": "Controladores IoT multizona. MODBUS RS485. Panel de control en la nube. Posicionamiento de ventanas de ventilación mediante PID."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Pedidos &",
+        "h2b": "envíos",
+        "items": [
+          {
+            "q": "¿Qué información debo facilitar para obtener un presupuesto de motores para invernaderos?",
+            "a": "Para elaborar un presupuesto preciso, indique: dimensiones del invernadero (longitud x anchura x altura del canalón), número de naves, tipo de cultivo, zona climática y función específica (sombreo / ventilación / oscurecimiento). Si dispone de un plano de distribución del invernadero, adjuntarlo ayudará a nuestros ingenieros a recomendar la configuración y la cantidad óptimas de motores."
+          },
+          {
+            "q": "¿En cuánto tiempo puedo recibir un envío para mi proyecto de invernadero?",
+            "a": "Los motores y tejidos estándar se expiden en un plazo de 15-25 días. Las configuraciones de par y velocidad a medida requieren entre 3-5 días adicionales para la revisión técnica. Los envíos de contenedor completo para proyectos de invernaderos salen de Shanghai/Ningbo, con un tiempo medio de tránsito de 25 días hasta la costa oeste de Estados Unidos. Nos coordinamos con su calendario de construcción para garantizar que los componentes lleguen antes del inicio de la instalación."
+          },
+          {
+            "q": "¿Qué garantía incluyen los motores VERDANT?",
+            "a": "Todos los motores VERDANT incluyen una garantía de 3 años contra defectos de fabricación. Los reductores están diseñados para más de 50,000 horas de funcionamiento. Los tejidos para pantallas cuentan con una garantía de 10 años contra la degradación por rayos UV. Mantenemos existencias de repuestos para todos los modelos actuales y proporcionamos asistencia técnica durante todo el período de garantía por correo electrónico, WhatsApp y videollamada."
+          }
+        ]
+      }
+    },
+    "privacyPage": {
+      "titleA": "Política de",
+      "titleB": "privacidad",
+      "intro": "Esta política explica qué información personal recopilamos cuando utiliza este sitio web o se pone en contacto con nosotros, por qué la recopilamos y qué opciones tiene a su disposición.",
+      "updated": "6 de diciembre de 2026",
+      "blocks": [
+        {
+          "h2": "1. Quiénes somos"
+        },
+        {
+          "p": "Este sitio web está gestionado por VERDANT AUTOMATION («nosotros», «nos», «nuestro»), fabricante de sistemas de sombreo y accionamiento para invernaderos comerciales. Nuestro domicilio social se encuentra en {address}. Puede ponerse en contacto con nosotros para cuestiones de privacidad en {email} o en {phone}."
+        },
+        {
+          "h2": "2. Información que recopilamos"
+        },
+        {
+          "h3": "Información que usted proporciona"
+        },
+        {
+          "li": "Datos de contacto, como su nombre, empresa, dirección de correo electrónico, número de teléfono y país."
+        },
+        {
+          "li": "Información sobre los proyectos que nos envía, como dimensiones del invernadero, requisitos de los productos, cantidades y destinos de entrega."
+        },
+        {
+          "li": "El contenido de los mensajes que envía a través de nuestro formulario de contacto, correo electrónico, teléfono o aplicaciones de mensajería."
+        },
+        {
+          "h3": "Información recopilada automáticamente"
+        },
+        {
+          "li": "Datos técnicos, como la dirección IP, el tipo de navegador, el tipo de dispositivo, el sistema operativo, la página de procedencia y las páginas visitadas."
+        },
+        {
+          "li": "Estadísticas de uso agregadas recopiladas mediante herramientas de análisis (véase el apartado 5)."
+        },
+        {
+          "h2": "3. Cómo utilizamos la información"
+        },
+        {
+          "li": "Para responder a consultas y preparar presupuestos, especificaciones y plazos de entrega."
+        },
+        {
+          "li": "Para tramitar y atender pedidos, organizar envíos y proporcionar asistencia posventa."
+        },
+        {
+          "li": "Para mejorar nuestro sitio web, nuestros productos y la atención al cliente."
+        },
+        {
+          "li": "Para enviar comunicaciones comerciales cuando usted las haya solicitado o cuando la ley lo permita."
+        },
+        {
+          "li": "Para cumplir obligaciones legales, fiscales y contables y proteger nuestros intereses empresariales legítimos."
+        },
+        {
+          "h2": "4. Bases jurídicas del tratamiento"
+        },
+        {
+          "p": "Cuando resulten aplicables leyes de protección de datos como el GDPR, tratamos la información personal sobre las siguientes bases: su consentimiento (por ejemplo, cuando envía una consulta o acepta recibir comunicaciones comerciales); la ejecución de un contrato o la aplicación de medidas precontractuales a petición suya; el cumplimiento de obligaciones legales; y nuestros intereses legítimos en el funcionamiento y la mejora de nuestra actividad, previa ponderación con sus derechos."
+        },
+        {
+          "h2": "5. Cookies y análisis"
+        },
+        {
+          "p": "Este sitio web puede utilizar cookies y tecnologías similares para recordar preferencias y medir el tráfico mediante servicios de análisis. Los datos analíticos se utilizan de forma agregada para comprender cómo usan el sitio los visitantes. Puede bloquear o eliminar las cookies en la configuración de su navegador; en ese caso, es posible que algunas funciones no se ejecuten según lo previsto."
+        },
+        {
+          "h2": "6. Comunicación de información"
+        },
+        {
+          "p": "No vendemos información personal. Podemos compartirla con proveedores de servicios que nos ayudan a gestionar el sitio web, alojar datos, proporcionar análisis, organizar la logística o procesar pagos, así como con asesores profesionales, autoridades o contrapartes cuando lo exija la ley o sea necesario para atender su pedido. Se exige a estos destinatarios que protejan la información y la utilicen únicamente para los fines que especifiquemos."
+        },
+        {
+          "h2": "7. Transferencias internacionales"
+        },
+        {
+          "p": "Operamos a escala internacional, por lo que su información puede almacenarse o tratarse en países distintos del suyo, incluida China, donde se encuentra nuestra empresa. Cuando sea obligatorio, adoptamos medidas destinadas a garantizar que las transferencias estén protegidas mediante garantías adecuadas."
+        },
+        {
+          "h2": "8. Conservación"
+        },
+        {
+          "p": "Conservamos la información personal únicamente durante el tiempo necesario para los fines descritos anteriormente, incluido el cumplimiento de requisitos contractuales, legales, fiscales y contables. Cuando deja de ser necesaria, la eliminamos o anonimizamos."
+        },
+        {
+          "h2": "9. Sus derechos"
+        },
+        {
+          "p": "En función de su lugar de residencia, puede tener derecho a acceder a su información personal, rectificarla, suprimirla, limitar su tratamiento u oponerse a él, retirar su consentimiento y solicitar una copia de los datos que haya facilitado en un formato que permita su portabilidad. Para ejercer cualquiera de estos derechos, póngase en contacto con nosotros en {email}. También puede tener derecho a presentar una reclamación ante la autoridad de protección de datos de su país o región."
+        },
+        {
+          "h2": "10. Seguridad"
+        },
+        {
+          "p": "Aplicamos medidas técnicas y organizativas razonables para proteger la información personal frente al acceso no autorizado, la pérdida o el uso indebido. Ningún método de transmisión por internet es completamente seguro, por lo que no podemos garantizar una seguridad absoluta."
+        },
+        {
+          "h2": "11. Menores"
+        },
+        {
+          "p": "Este sitio web está destinado a usuarios profesionales y no está dirigido a menores. No recopilamos deliberadamente información personal de menores."
+        },
+        {
+          "h2": "12. Cambios en esta política"
+        },
+        {
+          "p": "Podemos actualizar esta política periódicamente. La fecha que aparece en la parte superior de esta página indica cuándo se revisó por última vez, y la versión vigente se aplica en todo momento al uso que haga del sitio web."
+        },
+        {
+          "h2": "13. Contacto"
+        },
+        {
+          "p": "Puede enviar sus preguntas sobre esta política o sobre su información personal a {email} o por correo postal a {address}."
+        }
+      ],
+      "updatedLabel": "Última actualización"
+    },
+    "termsPage": {
+      "titleA": "Condiciones del",
+      "titleB": "servicio",
+      "intro": "Estas condiciones rigen el uso de este sitio web. Las ventas de productos se rigen por el presupuesto y el contrato de compraventa acordados con usted.",
+      "updated": "6 de diciembre de 2026",
+      "blocks": [
+        {
+          "h2": "1. Aceptación de estas condiciones"
+        },
+        {
+          "p": "Este sitio web está gestionado por VERDANT AUTOMATION («nosotros», «nos», «nuestro»). Al acceder a este sitio web o utilizarlo, acepta estas condiciones. Si no está de acuerdo, no utilice el sitio web."
+        },
+        {
+          "h2": "2. Uso del sitio web"
+        },
+        {
+          "p": "Solo puede utilizar este sitio web para fines empresariales lícitos. No debe intentar acceder sin autorización al sitio o a sus sistemas, interferir en su funcionamiento, extraer datos de forma automatizada de manera que genere una carga desproporcionada en nuestra infraestructura ni utilizarlo para distribuir contenido ilícito o perjudicial."
+        },
+        {
+          "h2": "3. Información sobre los productos"
+        },
+        {
+          "p": "Las descripciones, imágenes, especificaciones y cifras de rendimiento de este sitio web se proporcionan con fines informativos generales y pueden actualizarse o modificarse sin previo aviso. No constituyen una oferta vinculante. Las especificaciones aplicables a su pedido son las indicadas en el presupuesto y en el contrato de compraventa aceptados por ambas partes."
+        },
+        {
+          "h2": "4. Presupuestos y pedidos"
+        },
+        {
+          "li": "Los presupuestos son válidos durante el período que se indique en ellos o, en su defecto, durante 30 días desde su emisión, salvo que se acuerde otra cosa por escrito."
+        },
+        {
+          "li": "Un pedido solo adquiere carácter vinculante cuando lo confirmamos por escrito o comenzamos su ejecución."
+        },
+        {
+          "li": "Los plazos de entrega son estimaciones y pueden verse afectados por la capacidad de producción, la disponibilidad de materiales, los calendarios de transporte y los acontecimientos ajenos a nuestro control razonable."
+        },
+        {
+          "li": "Los productos diseñados a medida pueden requerir una revisión técnica y la aprobación por escrito de las especificaciones antes de su fabricación."
+        },
+        {
+          "h2": "5. Precios y pago"
+        },
+        {
+          "p": "Los precios, la moneda, las formas de pago y los calendarios de pago se establecen en el presupuesto o contrato aplicable. Salvo indicación en contrario, los precios no incluyen impuestos, aranceles ni gastos de transporte, a menos que se incluyan expresamente."
+        },
+        {
+          "h2": "6. Envío y entrega"
+        },
+        {
+          "p": "Las condiciones de entrega, incluidos los Incoterms, los puertos y la transmisión del riesgo, se establecen en el presupuesto o contrato aplicable. Las fechas de entrega son estimaciones; cuando un retraso se deba a acontecimientos ajenos a nuestro control razonable, el plazo de entrega se ampliará en consecuencia."
+        },
+        {
+          "h2": "7. Garantía"
+        },
+        {
+          "p": "La cobertura, la duración y los procedimientos de reclamación de la garantía son los establecidos en la documentación del producto o en el contrato de compraventa del producto correspondiente. Las garantías no cubren los daños causados por una instalación incorrecta, un uso indebido, modificaciones no autorizadas o el incumplimiento de las instrucciones de funcionamiento y mantenimiento suministradas."
+        },
+        {
+          "h2": "8. Limitación de responsabilidad"
+        },
+        {
+          "p": "En la máxima medida permitida por la legislación aplicable, no seremos responsables de pérdidas indirectas, incidentales, especiales o consecuenciales, incluidos el lucro cesante, la pérdida de producción o la pérdida de oportunidades comerciales, derivadas del uso de este sitio web o de los productos que suministramos. Ninguna disposición de estas condiciones excluye responsabilidades cuya exclusión no esté permitida por la ley."
+        },
+        {
+          "h2": "9. Propiedad intelectual"
+        },
+        {
+          "p": "Todo el contenido de este sitio web, incluidos los textos, las imágenes, los gráficos, los diseños, la documentación de los productos y las marcas comerciales, es de nuestra propiedad o se utiliza bajo licencia y está protegido por las leyes de propiedad intelectual aplicables. No puede reproducirlo, distribuirlo ni crear obras derivadas sin nuestra autorización previa por escrito, salvo para la navegación habitual y una consulta interna razonable con fines empresariales."
+        },
+        {
+          "h2": "10. Enlaces a terceros"
+        },
+        {
+          "p": "Este sitio web puede contener enlaces a sitios web de terceros. No controlamos esos sitios ni somos responsables de su contenido, productos, servicios o prácticas de privacidad."
+        },
+        {
+          "h2": "11. Legislación aplicable y controversias"
+        },
+        {
+          "p": "Estas condiciones se rigen por las leyes aplicables en el lugar de nuestro domicilio social, salvo que un contrato de compraventa firmado disponga otra cosa. Las controversias relativas a una venta se resolverán de conformidad con las disposiciones de resolución de controversias del contrato de compraventa aplicable; las controversias relativas exclusivamente al uso de este sitio web podrán someterse a los tribunales competentes del lugar de nuestro domicilio social."
+        },
+        {
+          "h2": "12. Cambios en estas condiciones"
+        },
+        {
+          "p": "Podemos actualizar estas condiciones periódicamente. La fecha que aparece en la parte superior de esta página indica cuándo se revisaron por última vez. Si continúa utilizando el sitio web después de una modificación, se entenderá que acepta las condiciones actualizadas."
+        },
+        {
+          "h2": "13. Contacto"
+        },
+        {
+          "p": "Puede enviar sus preguntas sobre estas condiciones a {email} o por correo postal a {address}."
+        }
+      ],
+      "updatedLabel": "Última actualización"
+    }
   }
 }

@@ -9,20 +9,681 @@
     "requestQuote": "Anfrage"
   },
   "footer": {
-    "navigation": "stellen",
-    "contact": "Navigation",
-    "certifications": "Kontakt",
-    "rights": "Zertifizierungen",
-    "privacy": "Alle",
-    "terms": "Rechte"
+    "navigation": "Navigation",
+    "contact": "Kontakt",
+    "certifications": "Zertifizierungen",
+    "rights": "Alle Rechte vorbehalten",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen"
   },
   "section": {
-    "catalog": "vorbehalten",
-    "about": "Datenschutz",
-    "faq": "AGB",
-    "getInTouch": "Produktkatalog",
-    "faqOrdering": "Über",
-    "explore": "uns",
-    "productLines": "FAQ"
+    "catalog": "PRODUKTKATALOG",
+    "about": "ÜBER VERDANT",
+    "faq": "HÄUFIGE FRAGEN",
+    "getInTouch": "KONTAKT AUFNEHMEN",
+    "faqOrdering": "FRAGEN ZUR BESTELLUNG",
+    "explore": "ENTDECKEN SIE UNSERE SYSTEME",
+    "productLines": "UNSERE PRODUKTLINIEN"
+  },
+  "copy": {
+    "brand": {
+      "tagline": "Beschattungs- & Antriebssysteme für Erwerbsgewächshäuser",
+      "footerBrandSub": "Automatisierung",
+      "address": "Nr. 168, Taihu East Road, Changzhou, Jiangsu, China — Globales Zentrum für Gewächshauskomponenten",
+      "footerCertLine": "CE- & UL-zertifizierte Motoren für Gewächshausprojekte weltweit.",
+      "certifications": [
+        "CE-zertifiziert",
+        "UL-gelistete Motoren",
+        "ISO 9001:2015",
+        "IP65-wassergeschützt"
+      ]
+    },
+    "a11y": {
+      "language": "Sprache",
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen"
+    },
+    "stats": [
+      {
+        "label": "Jahre Erfahrung"
+      },
+      {
+        "label": "Produktionsfläche"
+      },
+      {
+        "label": "Gewächshausprojekte"
+      },
+      {
+        "label": "Motorzuverlässigkeit"
+      }
+    ],
+    "seo": {
+      "title": "VERDANT AUTOMATION | Hersteller von Beschattungs- & Antriebssystemen für Erwerbsgewächshäuser",
+      "description": "Industrielle Motoren für Gewächshaus-Verdunkelungsschirme, Antriebe mit Zahnstange & Ritzel, Seitenwand-Aufrollmotoren und Klimacomputer. CE- & UL-zertifiziert. 500+ Projekte im Erwerbsgartenbau. Hersteller mit Sitz in Changzhou.",
+      "keywords": [
+        "Hersteller von Gewächshaus-Beschattungssystemen",
+        "Getriebemotor für automatisierte Gewächshäuser",
+        "Verdunkelungssystem-Bausätze für Gewächshäuser",
+        "Gewächshaus-Aufrollmotor Großhandel",
+        "24V DC Rohrmotor für innenliegende Verdunkelungsschirme in Erwerbsgewächshäusern",
+        "Antriebssysteme für Erwerbsgewächshäuser",
+        "Lieferant von Gewächshaus-Lüftungsmotoren",
+        "Gewächshaus-Getriebemotor Großhandelspreis"
+      ],
+      "ogTitle": "VERDANT AUTOMATION | Beschattungs- & Antriebssysteme für Erwerbsgewächshäuser",
+      "ogDescription": "Präzisionsgetriebemotoren, Verdunkelungsschirmsysteme und automatisierte Klimaregelung für Erwerbsgewächshäuser der nächsten Generation. CE- & UL-zertifiziert.",
+      "titles": {
+        "home": "VERDANT AUTOMATION | Hersteller von Beschattungs- & Antriebssystemen für Erwerbsgewächshäuser",
+        "products": "Produkte | VERDANT AUTOMATION",
+        "about": "Über uns | VERDANT AUTOMATION",
+        "contact": "Kontakt | VERDANT AUTOMATION",
+        "privacy": "Datenschutzerklärung | VERDANT AUTOMATION",
+        "terms": "Nutzungsbedingungen | VERDANT AUTOMATION"
+      },
+      "descriptions": {
+        "products": "Industrielle Motoren, Verdunkelungsgewebe, Antriebsbaugruppen und Klimacomputer für Erwerbsgewächshausprojekte weltweit.",
+        "about": "Hersteller von Beschattungs- und Antriebssystemen für Erwerbsgewächshäuser mit Sitz in Changzhou: Getriebemotoren, Zahnstangen-Ritzel-Baugruppen, Verdunkelungsgewebe und Klimacomputer.",
+        "contact": "Fordern Sie ein Angebot für Beschattungs- und Antriebssysteme für Gewächshäuser an. Technische Daten, Preise und Lieferzeiten innerhalb von 24-48 Stunden.",
+        "privacy": "Wie VERDANT AUTOMATION personenbezogene Daten erhebt, verwendet, speichert und schützt, die über 100shade.com übermittelt werden, einschließlich Anfrageformularen, E-Mails und Analysedaten.",
+        "terms": "Bedingungen für die Nutzung von 100shade.com und die Grundlagen, auf denen VERDANT AUTOMATION Angebote, Produkte und Support für Beschattungs- und Antriebssysteme für Erwerbsgewächshäuser bereitstellt."
+      }
+    },
+    "schema": {
+      "orgDescription": "Hersteller von Beschattungssystemen, Verdunkelungsschirmmotoren, Getriebemotoren und Lösungen zur Klimaautomatisierung für Erwerbsgewächshäuser. Mit Sitz in Changzhou — dem globalen Produktionszentrum für Gewächshauskomponenten.",
+      "faq": [
+        {
+          "question": "Welchen Motortyp benötige ich für einen Verdunkelungsschirm im Erwerbsgewächshaus?",
+          "answer": "Für Verdunkelungssysteme zur gezielten Lichtunterdrückung in Erwerbsgewächshäusern empfehlen wir unsere innenliegenden 24V DC Rohrmotoren mit 60NM Drehmoment. Diese Motoren verfügen über die Schutzart IP65, Antikondensationsheizungen und MODBUS RS485-Kommunikation zur Anbindung an Klimacomputer. Für größere Anlagen über 50 Meter liefern unsere 3-Phasen-Getriebemotoren mit 200NM für Antriebe mit Zahnstange & Ritzel die erforderliche Leistung im S1-Dauerbetrieb."
+        },
+        {
+          "question": "Wie berechne ich das erforderliche Drehmoment für meinen Gewächshaus-Beschattungsmotor?",
+          "answer": "Das erforderliche Drehmoment hängt von der Schirmbreite, dem Flächengewicht und dem Antriebsmechanismus ab. Als allgemeiner Richtwert gilt: Verdunkelungsschirme mit 200-300g/m2 in einem 50m langen Gewächshaus benötigen üblicherweise 50-80NM bei Aufrollsystemen und 150-200NM bei Antrieben mit Zahnstange & Ritzel. Unser Entwicklungsteam führt detaillierte Berechnungen anhand Ihrer konkreten Gewächshausabmessungen durch — kontaktieren Sie uns mit Ihren Projektdaten für eine kostenlose Beratung."
+        },
+        {
+          "question": "Sind Ihre Gewächshausmotoren für den nordamerikanischen und europäischen Markt zertifiziert?",
+          "answer": "Ja. Alle VERDANT Motoren verfügen über eine CE-Zertifizierung für den europäischen Markt und eine UL-Listung für Nordamerika. Unsere Produkte entsprechen den RoHS-Richtlinien und werden von TUV Rheinland geprüft. Mit jeder Lieferung erhalten Sie vollständige Dokumentationsunterlagen einschließlich Konformitätserklärung, Prüfberichten und Materialzertifikaten."
+        },
+        {
+          "question": "Wie lang ist die übliche Lieferzeit für Gewächshaus-Beschattungssysteme?",
+          "answer": "Standardmotoren und Schirmsysteme werden innerhalb von 15-25 Tagen versandt. Kundenspezifische Drehmoment- und Drehzahlkonfigurationen erfordern eine technische Prüfung innerhalb von 48 Stunden. Große Projektaufträge für Erwerbsgewächshausanlagen werden als FCL ab Shanghai/Ningbo versandt; die durchschnittliche Haus-zu-Haus-Lieferzeit an die US-Westküste beträgt 25 Tage. Für volle Containerladungen bieten wir DDP-Lieferbedingungen an."
+        },
+        {
+          "question": "Lassen sich VERDANT Motoren in meinen vorhandenen Gewächshaus-Klimacomputer integrieren?",
+          "answer": "Ja. Unsere Motoren unterstützen das MODBUS RS485-Protokoll, analoge 0-10V-Ansteuerung und potenzialfreie Relaiseingänge — kompatibel mit führenden Klimacomputern von Priva, Hoogendoorn, Ridder und Argus. Für individuelle Integrationen stellt unser Entwicklungsteam Protokolldokumentationen und Schaltpläne bereit."
+        }
+      ]
+    },
+    "home": {
+      "hero": {
+        "h1a": "Intelligente",
+        "h1b": "Beschattungs- & Antriebs-",
+        "h1c": "systeme",
+        "sub": "Präzisionsgetriebemotoren, Verdunkelungsschirmsysteme und automatisierte Klimaregelung für Erwerbsgewächshäuser.",
+        "ctaQuote": "Angebot anfordern",
+        "ctaProducts": "Produkte entdecken"
+      },
+      "visual": {
+        "title": "Verdunkelungsschirmsystem",
+        "sub": "Antrieb mit Zahnstange & Ritzel · IP65 · S1-Dauerbetrieb"
+      },
+      "products": {
+        "h2": "Automatisierungskomponenten für den Gewächshauseinsatz",
+        "intro": "Von Verdunkelungsschirmmotoren bis zur vollständigen Klimaregelung — jede Komponente wird unter Last für den Gewächshausbetrieb bei hoher Luftfeuchtigkeit und Temperatur geprüft.",
+        "viewProduct": "Produkt ansehen",
+        "viewAll": "Gesamten Katalog ansehen"
+      },
+      "technology": {
+        "h2": "Für jahrelangen Betrieb bei Hitze und Feuchtigkeit entwickelt",
+        "intro": "Jedes System wird vor dem Versand in unserem Werk in Changzhou gefertigt und unter Last geprüft.",
+        "features": [
+          {
+            "title": "Schrägverzahnte Getriebe",
+            "desc": "Leise Schrägverzahnung, 50,000 Stunden Lebensdauer und nach IP65 abgedichtete Gehäuse für Gewächshausumgebungen mit hoher Luftfeuchtigkeit."
+          },
+          {
+            "title": "Intelligente Motorsteuerung",
+            "desc": "RS485/MODBUS-Positionsrückmeldung, Sanftanlauf und Sanftstopp sowie Überlastschutz mit automatischer Rückstellung."
+          },
+          {
+            "title": "Zertifiziert schimmelbeständige Gewebe",
+            "desc": "UV-stabilisiertes Polyester mit Aluminiumkaschierung für 100% Verdunkelung; schwer entflammbar gemäß M2/B1."
+          },
+          {
+            "title": "Mehrzonen-Klimaregelung",
+            "desc": "Integrierte Temperatur-, Feuchte- und PAR-Sensorik mit PID-geregelter Positionierung der Lüftungsklappen."
+          }
+        ]
+      },
+      "why": {
+        "h2": "Ein Lieferant für Motoren, Antriebe und Steuerungen",
+        "intro": "Wir liefern mehr als Motoren — wir entwickeln vollständige Beschattungs- und Antriebslösungen, die sich in jedes Gewächshaus-Managementsystem integrieren lassen.",
+        "cta": "Mit einem Ingenieur sprechen",
+        "reasons": [
+          {
+            "title": "Produktionszentrum Changzhou",
+            "desc": "Am weltweit führenden Standort für Gewächshauskomponenten haben wir direkten Zugang zur weltweit größten Lieferkette für Gewächshausmotoren und Zubehör."
+          },
+          {
+            "title": "500+ realisierte Projekte",
+            "desc": "Von nordamerikanischen Cannabisanlagen bis zur Wüstenlandwirtschaft im Nahen Osten — unsere Motoren sind in 30+ Ländern im Einsatz."
+          },
+          {
+            "title": "Musterbereitstellung innerhalb von 7 Tagen",
+            "desc": "Eigene CNC-Bearbeitung und Motorwicklung. Kundenspezifische Drehmoment- und Drehzahlkonfigurationen mit technischer Prüfung innerhalb von 48 Stunden."
+          },
+          {
+            "title": "Komplette Systemlieferung",
+            "desc": "Motoren, Zahnstange & Ritzel, Kabel, Steuerungen und Gewebe — ein Lieferant, eine Garantie, ein Ansprechpartner."
+          }
+        ]
+      },
+      "industries": {
+        "h2": "Bewährt in vielfältigen Bereichen des Erwerbsgartenbaus",
+        "items": [
+          "Cannabisanbau",
+          "Wüstenlandwirtschaft",
+          "Hydroponische Betriebe",
+          "Forschungsgewächshäuser",
+          "Gemüsebau",
+          "Zierpflanzenbau",
+          "Vertikale Landwirtschaft",
+          "Universitäre Forschung"
+        ]
+      },
+      "cta": {
+        "h2": "Bereit für die Automatisierung Ihres Gewächshauses?",
+        "intro": "Teilen Sie uns Ihre Gewächshausabmessungen und Kulturart mit. Innerhalb von 48 Stunden erstellen wir ein vollständiges Konzept für Beschattung und Antrieb.",
+        "button": "Technische Prüfung anfordern",
+        "tel": "Tel.",
+        "whatsapp": "WhatsApp",
+        "timezone": "GMT+8 (Peking)"
+      }
+    },
+    "productsPage": {
+      "h1a": "Gewächshaus-",
+      "h1b": "Automatisierungs-",
+      "h1c": "komponenten",
+      "intro": "Industrielle Motoren, Gewebe, Steuerungen und Antriebsbaugruppen für Erwerbsgewächshausprojekte weltweit.",
+      "quoteButton": "Angebot anfordern",
+      "products": [
+        {
+          "name": "24V DC Verdunkelungsschirmmotor",
+          "tag": "IP65 | 60NM | Leise",
+          "desc": "Innenliegender Rohrmotor für Verdunkelungs- und Energieschirmsysteme. Ermöglicht 100% Lichtausschluss. Mit Antikondensationsheizung.",
+          "feat": [
+            {
+              "l": "Drehmoment",
+              "v": "60NM"
+            },
+            {
+              "l": "Spannung",
+              "v": "24V DC"
+            },
+            {
+              "l": "Drehzahl",
+              "v": "3.5 RPM"
+            },
+            {
+              "l": "IP-Schutzart",
+              "v": "IP65"
+            }
+          ]
+        },
+        {
+          "name": "3-Phasen-Getriebemotor 200NM",
+          "tag": "380V | 200NM | Industrieausführung",
+          "desc": "Hochbelastbarer Antriebsmotor für Zahnstange & Ritzel in großen Lüftungs- und Beschattungssystemen für Erwerbsgewächshäuser.",
+          "feat": [
+            {
+              "l": "Drehmoment",
+              "v": "200NM"
+            },
+            {
+              "l": "Leistung",
+              "v": "0.75kW"
+            },
+            {
+              "l": "Übersetzung",
+              "v": "1:800"
+            },
+            {
+              "l": "Betriebsart",
+              "v": "S1 Dauerbetrieb"
+            }
+          ]
+        },
+        {
+          "name": "Seitenwand-Aufrollmotor",
+          "tag": "120NM | Endschalter | Leise",
+          "desc": "Rohrmotor mit integrierten mechanischen Endschaltern für Seitenwand-Aufrollsysteme in Gewächshäusern.",
+          "feat": [
+            {
+              "l": "Drehmoment",
+              "v": "120NM"
+            },
+            {
+              "l": "Drehzahl",
+              "v": "12 RPM"
+            },
+            {
+              "l": "Geräuschpegel",
+              "v": "<45dB"
+            },
+            {
+              "l": "Rohrdurchmesser",
+              "v": "60mm"
+            }
+          ]
+        },
+        {
+          "name": "Verdunkelungsgewebe",
+          "tag": "100% VERDUNKELUNG | UV | Schwer entflammbar",
+          "desc": "Aluminiumkaschiertes Polyestergewebe. Als schwer entflammbar gemäß M2/B1 zertifiziert. Schimmelbeständig und UV-stabilisiert.",
+          "feat": [
+            {
+              "l": "Material",
+              "v": "PET+AL"
+            },
+            {
+              "l": "Verdunkelung",
+              "v": "100%"
+            },
+            {
+              "l": "Brandverhalten",
+              "v": "M2/B1"
+            },
+            {
+              "l": "Garantie",
+              "v": "10 Jahre"
+            }
+          ]
+        },
+        {
+          "name": "Mehrzonen-Klimacomputer",
+          "tag": "IoT | MODBUS | Cloud",
+          "desc": "Integrierter Gewächshaus-Klimacomputer mit Temperatur-, Feuchte-, CO2- und PAR-Lichtsensorik. PID-Positionsregelung.",
+          "feat": [
+            {
+              "l": "Zonen",
+              "v": "Bis zu 16"
+            },
+            {
+              "l": "Protokoll",
+              "v": "RS485 MODBUS"
+            },
+            {
+              "l": "Sensoren",
+              "v": "Temperatur+rel. Feuchte+CO2"
+            },
+            {
+              "l": "Cloud",
+              "v": "Web + App"
+            }
+          ]
+        },
+        {
+          "name": "Zahnstange & Ritzel als Baugruppe",
+          "tag": "Verzinkt | 2M Längen",
+          "desc": "Feuerverzinkte Stahlzahnstange mit passendem Ritzel für Lüftungs- und Beschattungsantriebe.",
+          "feat": [
+            {
+              "l": "Material",
+              "v": "Verzinkter Stahl"
+            },
+            {
+              "l": "Modul",
+              "v": "M4"
+            },
+            {
+              "l": "Länge",
+              "v": "2000mm"
+            },
+            {
+              "l": "Ritzel",
+              "v": "20 Zähne"
+            }
+          ]
+        }
+      ]
+    },
+    "aboutPage": {
+      "h1a": "Gewächshaus-",
+      "h1b": "Automatisierung",
+      "h1c": "auf höchstem Niveau",
+      "intro": "Mit Sitz in Changzhou — dem weltweit führenden Zentrum für Gewächshauskomponenten. 12+ Jahre Erfahrung in der Fertigung von Präzisionsmotoren für Erwerbsgewächshausprojekte weltweit.",
+      "tech": {
+        "h2a": "Changzhou",
+        "h2b": "Produktions",
+        "h2c": "standort",
+        "intro": "Unser Werk mit 30,000 m2 Fläche umfasst die gesamte Motorenfertigung im eigenen Haus — von der Kupferdrahtwicklung bis zur Endmontage und Lastprüfung.",
+        "capabilities": [
+          "CNC-Bearbeitung",
+          "Motorwickellinie",
+          "Zahnrad-Wälzfräsen",
+          "Montagelinie",
+          "Lastprüfstand",
+          "IP-Prüfkammer",
+          "Geräuschprüfraum",
+          "Qualitätslabor"
+        ],
+        "factoryAlt": "Werk"
+      },
+      "solutions": {
+        "h2": "Ein Lieferant für jedes System",
+        "items": [
+          {
+            "title": "Beschattungsmotoren & Antriebe",
+            "desc": "24V DC Verdunkelungsschirmmotoren, 3-Phasen-Getriebemotoren mit 200NM und Baugruppen mit Zahnstange & Ritzel. Schutzart IP65 für Gewächshausumgebungen."
+          },
+          {
+            "title": "Schirmgewebe & Materialien",
+            "desc": "Aluminiumkaschierte PET-Gewebe für 100% Verdunkelung. UV-stabilisiert, als schwer entflammbar gemäß M2/B1 zertifiziert und schimmelbeständig. 10 Jahre Garantie."
+          },
+          {
+            "title": "Klimacomputer & IoT",
+            "desc": "Mehrzonen-Automatisierung mit MODBUS RS485. PID-Lüftungsregelung. Cloud-Dashboard mit Temperatur-, Feuchte-, CO2- und PAR-Lichtsensorik."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Gewächshausbeschattung",
+        "h2b": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Was unterscheidet einen Verdunkelungsschirmmotor von einem Standard-Aufrollmotor?",
+            "a": "Verdunkelungsschirmmotoren benötigen ein höheres Drehmoment (60NM+) und eine präzise Positionsregelung, da das Schirmgewebe schwerer ist (200-300g/m2 mit Aluminiumkaschierung) und 100% Lichtabschluss gewährleisten muss. Unsere Verdunkelungsmotoren verfügen über integrierte Endschalter, Sanftanlauf und Sanftstopp zum Schutz vor Geweberissen sowie eine optionale MODBUS-Rückmeldung zur Anbindung an Klimacomputer. Standard-Aufrollmotoren (60-120NM) sind für die Seitenwandlüftung und leichtere Beschattungsschirme ausgelegt."
+          },
+          {
+            "q": "Wie lange halten Gewächshaus-Getriebemotoren üblicherweise?",
+            "a": "VERDANT Motoren sind für 50,000+ Betriebsstunden ausgelegt — das entspricht 10+ Jahren in einem typischen Erwerbsgewächshaus. Entscheidende Faktoren für die Langlebigkeit sind das nach IP65 abgedichtete Gehäuse zum Schutz vor eindringender Feuchtigkeit, die Schrägverzahnung mit geringerer Reibung als bei Schneckengetrieben und der thermische Überlastschutz mit automatischer Rückstellung. Alle Motoren werden vor dem Versand einer 72-stündigen Dauerlastprüfung unterzogen."
+          },
+          {
+            "q": "Sind Ihre Systeme für Gewächshäuser unter Wüstenbedingungen geeignet?",
+            "a": "Ja. Unsere Motoren sind für den Betrieb bei Umgebungstemperaturen von -20°C bis +70°C ausgelegt. Für Gewächshausprojekte in den Wüstenregionen des Nahen Ostens setzen wir Hochtemperaturfett, besonders UV-beständige Kabelummantelungen und staubdichte Gehäuse ein. Unsere Verdunkelungsgewebe sind mit Aluminiumfolie kaschiert und reflektieren 95%+ der Sonnenstrahlung — entscheidend für die Klimaregelung unter Wüstenbedingungen."
+          },
+          {
+            "q": "Bieten Sie Installationsunterstützung für Gewächshausprojekte im Ausland an?",
+            "a": "Mit jeder Bestellung liefern wir vollständige Installationsanleitungen, Schaltpläne und CAD-Layoutzeichnungen. Bei großen gewerblichen Projekten (20+ Motoren) können wir über unser Partnernetzwerk Unterstützung bei der Inbetriebnahme vor Ort organisieren. Für alle Bestellungen ist technische Unterstützung per Video verfügbar. Unser Entwicklungsteam spricht Englisch und kann Ihr örtliches Montageteam während Ihrer Geschäftszeiten per Videoanruf anleiten."
+          },
+          {
+            "q": "Warum ist Changzhou ein geeigneter Produktionsstandort für Gewächshauskomponenten?",
+            "a": "Changzhou in der Provinz Jiangsu ist der weltweit größte Produktionscluster für Gewächshausmotoren, Getriebe und Schirmgewebe — von hier stammen über 70% der weltweiten Gewächshaus-Automatisierungskomponenten. Unser Standort bietet uns direkten Zugang zu den weltweit modernsten Motorwickelanlagen, CNC-Wälzfräsbetrieben und Gewebebeschichtungsanlagen, mit deutlich kürzeren Lieferketten und niedrigeren Kosten als bei europäischen Herstellern."
+          }
+        ]
+      }
+    },
+    "contactPage": {
+      "thankH1a": "Vielen",
+      "thankH1b": "Dank!",
+      "thankIntro": "Unser Entwicklungsteam antwortet innerhalb von 24 Stunden.",
+      "refPrefix": "REFERENZ:",
+      "h1a": "Angebot",
+      "h1b": "anfordern",
+      "intro": "Erzählen Sie uns von Ihrem Gewächshausprojekt. Unsere Ingenieure übermitteln Ihnen innerhalb von 24-48 Stunden technische Daten, Preise und Lieferzeiten.",
+      "form": {
+        "nameLabel": "Name *",
+        "namePlaceholder": "Vollständiger Name",
+        "emailLabel": "E-Mail *",
+        "emailPlaceholder": "email@unternehmen.com",
+        "companyLabel": "Unternehmen",
+        "companyPlaceholder": "Unternehmensname",
+        "phoneLabel": "Telefon",
+        "phonePlaceholder": "+1 (555) 000-0000",
+        "messageLabel": "Projektdetails *",
+        "messagePlaceholder": "Gewächshausabmessungen, Kulturart, Klimazone, gewünschter Automatisierungsumfang...",
+        "submit": "Anfrage senden"
+      },
+      "direct": "Direkter Kontakt",
+      "hq": "Hauptsitz Changzhou",
+      "whatsappTitle": "WhatsApp-Chat",
+      "whatsappSub": "Sofortige Antwort während der Geschäftszeiten",
+      "lines": {
+        "items": [
+          {
+            "title": "Beschattungsmotoren",
+            "desc": "24V DC bis 380V 3-Phasen. 60NM bis 200NM. Nach IP65 abgedichtet für Gewächshausumgebungen mit hoher Luftfeuchtigkeit."
+          },
+          {
+            "title": "Antriebskomponenten",
+            "desc": "Baugruppen mit Zahnstange & Ritzel, Endschalter und Seilzugsysteme. Verzinkter Stahl, modularer Aufbau."
+          },
+          {
+            "title": "Klimaregelung",
+            "desc": "Mehrzonen-IoT-Steuerungen. MODBUS RS485. Cloud-Dashboard. PID-Positionierung der Lüftungsklappen."
+          }
+        ]
+      },
+      "faq": {
+        "h2a": "Bestellung &",
+        "h2b": "Versand",
+        "items": [
+          {
+            "q": "Welche Angaben benötigen Sie für ein Angebot über Gewächshausmotoren?",
+            "a": "Für ein präzises Angebot benötigen wir folgende Angaben: Gewächshausabmessungen (Länge x Breite x Rinnenhöhe), Anzahl der Gewächshausschiffe, Kulturart, Klimazone und die gewünschte Funktion (Beschattung / Lüftung / Verdunkelung). Falls Sie eine Gewächshaus-Layoutzeichnung haben, hilft diese unseren Ingenieuren dabei, die optimale Motorkonfiguration und Stückzahl zu empfehlen."
+          },
+          {
+            "q": "Wie schnell kann ich eine Lieferung für mein Gewächshausprojekt erhalten?",
+            "a": "Standardmotoren und Gewebe werden innerhalb von 15-25 Tagen versandt. Kundenspezifische Drehmoment- und Drehzahlkonfigurationen erfordern zusätzlich 3-5 Tage für die technische Prüfung. Gewächshausprojekte mit vollen Containerladungen werden ab Shanghai/Ningbo versandt; die durchschnittliche Transportzeit an die US-Westküste beträgt 25 Tage. Wir stimmen uns mit Ihrem Bauzeitplan ab, damit die Komponenten vor Montagebeginn eintreffen."
+          },
+          {
+            "q": "Welche Garantie gilt für VERDANT Motoren?",
+            "a": "Für alle VERDANT Motoren gilt eine Garantie von 3 Jahren auf Herstellungsfehler. Die Getriebe sind für 50,000+ Stunden ausgelegt. Für Schirmgewebe gilt eine Garantie von 10 Jahren gegen UV-bedingte Materialschädigung. Wir halten Ersatzteile für alle aktuellen Modelle auf Lager und bieten während der gesamten Garantiezeit technischen Support per E-Mail, WhatsApp und Videoanruf."
+          }
+        ]
+      }
+    },
+    "privacyPage": {
+      "titleA": "Datenschutz",
+      "titleB": "erklärung",
+      "intro": "Diese Erklärung erläutert, welche personenbezogenen Daten wir erheben, wenn Sie diese Website nutzen oder uns kontaktieren, zu welchen Zwecken wir sie erheben und welche Wahlmöglichkeiten Sie haben.",
+      "updated": "6. Dezember 2026",
+      "blocks": [
+        {
+          "h2": "1. Wer wir sind"
+        },
+        {
+          "p": "Diese Website wird von VERDANT AUTOMATION („wir“, „uns“, „unser“), einem Hersteller von Beschattungs- und Antriebssystemen für Erwerbsgewächshäuser, betrieben. Unser eingetragener Geschäftssitz befindet sich unter folgender Anschrift: {address}. Bei Fragen zum Datenschutz erreichen Sie uns unter {email} oder {phone}."
+        },
+        {
+          "h2": "2. Welche Daten wir erheben"
+        },
+        {
+          "h3": "Daten, die Sie bereitstellen"
+        },
+        {
+          "li": "Kontaktdaten wie Ihr Name, Ihr Unternehmen, Ihre E-Mail-Adresse, Ihre Telefonnummer und Ihr Land."
+        },
+        {
+          "li": "Projektinformationen, die Sie uns übermitteln, etwa Gewächshausabmessungen, Produktanforderungen, Mengen und Lieferziele."
+        },
+        {
+          "li": "Inhalte von Nachrichten, die Sie uns über unser Kontaktformular, per E-Mail, telefonisch oder über Messenger-Apps übermitteln."
+        },
+        {
+          "h3": "Automatisch erhobene Daten"
+        },
+        {
+          "li": "Technische Daten wie IP-Adresse, Browsertyp, Gerätetyp, Betriebssystem, verweisende Seite und besuchte Seiten."
+        },
+        {
+          "li": "Zusammengefasste Nutzungsstatistiken, die mithilfe von Analysetools erhoben werden (siehe Abschnitt 5)."
+        },
+        {
+          "h2": "3. Wie wir Daten verwenden"
+        },
+        {
+          "li": "Zur Beantwortung von Anfragen und zur Erstellung von Angeboten, technischen Spezifikationen und Lieferzeitangaben."
+        },
+        {
+          "li": "Zur Bearbeitung und Erfüllung von Bestellungen, zur Organisation des Versands und zur Bereitstellung von Kundendienst nach dem Kauf."
+        },
+        {
+          "li": "Zur Verbesserung unserer Website, unserer Produkte und unseres Kundenservice."
+        },
+        {
+          "li": "Zur Zusendung geschäftlicher Mitteilungen, wenn Sie diese angefordert haben oder dies gesetzlich zulässig ist."
+        },
+        {
+          "li": "Zur Erfüllung gesetzlicher, steuerlicher und buchhalterischer Pflichten sowie zur Wahrung unserer berechtigten geschäftlichen Interessen."
+        },
+        {
+          "h2": "4. Rechtsgrundlagen der Verarbeitung"
+        },
+        {
+          "p": "Soweit Datenschutzvorschriften wie die GDPR anwendbar sind, verarbeiten wir personenbezogene Daten auf folgenden Grundlagen: Ihrer Einwilligung, beispielsweise wenn Sie eine Anfrage übermitteln oder dem Erhalt von Werbung zustimmen; der Erfüllung eines Vertrags oder der Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage; der Erfüllung rechtlicher Verpflichtungen; sowie unseren berechtigten Interessen am Betrieb und an der Verbesserung unseres Unternehmens, unter Abwägung mit Ihren Rechten."
+        },
+        {
+          "h2": "5. Cookies und Analyse"
+        },
+        {
+          "p": "Diese Website kann Cookies und ähnliche Technologien verwenden, um Einstellungen zu speichern und mithilfe von Analysediensten den Websiteverkehr zu messen. Analysedaten werden in zusammengefasster Form verwendet, um zu verstehen, wie Besucher die Website nutzen. Sie können Cookies in Ihren Browsereinstellungen blockieren oder löschen; dadurch funktionieren einige Funktionen möglicherweise nicht wie vorgesehen."
+        },
+        {
+          "h2": "6. Weitergabe von Daten"
+        },
+        {
+          "p": "Wir verkaufen keine personenbezogenen Daten. Wir können Daten an Dienstleister weitergeben, die uns beim Betrieb der Website, beim Hosting von Daten, bei Analysen, bei der Logistik oder bei der Zahlungsabwicklung unterstützen, sowie an professionelle Berater, Behörden oder Vertragspartner, soweit dies gesetzlich vorgeschrieben oder zur Erfüllung Ihrer Bestellung erforderlich ist. Diese Empfänger sind gehalten, die Daten zu schützen und ausschließlich für die von uns festgelegten Zwecke zu verwenden."
+        },
+        {
+          "h2": "7. Internationale Datenübermittlungen"
+        },
+        {
+          "p": "Wir sind international tätig. Daher können Ihre Daten in anderen Ländern als Ihrem eigenen gespeichert oder verarbeitet werden, einschließlich China, wo unser Unternehmen seinen Sitz hat. Soweit erforderlich, treffen wir Maßnahmen, um Datenübermittlungen durch geeignete Garantien abzusichern."
+        },
+        {
+          "h2": "8. Speicherdauer"
+        },
+        {
+          "p": "Wir speichern personenbezogene Daten nur so lange, wie dies für die oben beschriebenen Zwecke erforderlich ist, einschließlich der Erfüllung vertraglicher, gesetzlicher, steuerlicher und buchhalterischer Anforderungen. Sobald die Daten nicht mehr benötigt werden, löschen oder anonymisieren wir sie."
+        },
+        {
+          "h2": "9. Ihre Rechte"
+        },
+        {
+          "p": "Je nach Ihrem Wohnsitz haben Sie möglicherweise das Recht auf Auskunft, Berichtigung und Löschung Ihrer personenbezogenen Daten, auf Einschränkung der Verarbeitung oder Widerspruch gegen die Verarbeitung, auf Widerruf Ihrer Einwilligung sowie auf Erhalt einer übertragbaren Kopie der von Ihnen bereitgestellten Daten. Zur Ausübung dieser Rechte kontaktieren Sie uns unter {email}. Sie haben möglicherweise auch das Recht, sich bei Ihrer zuständigen Datenschutzaufsichtsbehörde zu beschweren."
+        },
+        {
+          "h2": "10. Sicherheit"
+        },
+        {
+          "p": "Wir setzen angemessene technische und organisatorische Maßnahmen ein, um personenbezogene Daten vor unbefugtem Zugriff, Verlust oder Missbrauch zu schützen. Keine Methode der Datenübertragung über das Internet ist vollständig sicher; daher können wir keine absolute Sicherheit garantieren."
+        },
+        {
+          "h2": "11. Kinder"
+        },
+        {
+          "p": "Diese Website richtet sich an geschäftliche Nutzer und ist nicht für Kinder bestimmt. Wir erheben wissentlich keine personenbezogenen Daten von Kindern."
+        },
+        {
+          "h2": "12. Änderungen dieser Erklärung"
+        },
+        {
+          "p": "Wir können diese Erklärung von Zeit zu Zeit aktualisieren. Das Datum am Anfang dieser Seite zeigt an, wann sie zuletzt überarbeitet wurde. Für Ihre Nutzung der Website gilt stets die aktuelle Fassung."
+        },
+        {
+          "h2": "13. Kontakt"
+        },
+        {
+          "p": "Fragen zu dieser Erklärung oder zu Ihren personenbezogenen Daten können Sie an {email} oder per Post an {address} richten."
+        }
+      ],
+      "updatedLabel": "Zuletzt aktualisiert"
+    },
+    "termsPage": {
+      "titleA": "Nutzungs",
+      "titleB": "bedingungen",
+      "intro": "Diese Bedingungen regeln Ihre Nutzung dieser Website. Für den Verkauf von Produkten gelten das mit Ihnen vereinbarte Angebot und der Kaufvertrag.",
+      "updated": "6. Dezember 2026",
+      "blocks": [
+        {
+          "h2": "1. Zustimmung zu diesen Bedingungen"
+        },
+        {
+          "p": "Diese Website wird von VERDANT AUTOMATION („wir“, „uns“, „unser“) betrieben. Durch den Zugriff auf diese Website oder deren Nutzung stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie die Website bitte nicht."
+        },
+        {
+          "h2": "2. Nutzung der Website"
+        },
+        {
+          "p": "Sie dürfen diese Website ausschließlich für rechtmäßige geschäftliche Zwecke nutzen. Es ist untersagt, sich unbefugten Zugang zur Website oder ihren Systemen zu verschaffen, ihren Betrieb zu beeinträchtigen, Daten automatisiert so auszulesen, dass unsere Infrastruktur unangemessen belastet wird, oder die Website zur Verbreitung rechtswidriger oder schädlicher Inhalte zu nutzen."
+        },
+        {
+          "h2": "3. Produktinformationen"
+        },
+        {
+          "p": "Beschreibungen, Abbildungen, technische Daten und Leistungsangaben auf dieser Website dienen der allgemeinen Information und können ohne vorherige Ankündigung aktualisiert oder geändert werden. Sie stellen kein verbindliches Angebot dar. Für Ihre Bestellung gelten die technischen Spezifikationen, die im von beiden Parteien angenommenen Angebot und Kaufvertrag aufgeführt sind."
+        },
+        {
+          "h2": "4. Angebote und Bestellungen"
+        },
+        {
+          "li": "Angebote gelten für den darin angegebenen Zeitraum oder andernfalls für 30 Tage ab Ausstellung, sofern nicht schriftlich etwas anderes vereinbart wurde."
+        },
+        {
+          "li": "Eine Bestellung wird erst verbindlich, wenn wir sie schriftlich bestätigen oder mit ihrer Erfüllung beginnen."
+        },
+        {
+          "li": "Lieferzeiten sind Schätzungen und können durch Produktionskapazitäten, Materialverfügbarkeit, Versandpläne und Ereignisse außerhalb unseres zumutbaren Einflussbereichs beeinflusst werden."
+        },
+        {
+          "li": "Kundenspezifisch entwickelte Produkte können vor Produktionsbeginn eine technische Prüfung und die schriftliche Freigabe der Spezifikationen erfordern."
+        },
+        {
+          "h2": "5. Preise und Zahlung"
+        },
+        {
+          "p": "Preise, Währung, Zahlungsarten und Zahlungsfristen sind im jeweiligen Angebot oder Vertrag festgelegt. Sofern nicht anders angegeben, verstehen sich die Preise zuzüglich Steuern, Zöllen und Frachtkosten, es sei denn, diese sind ausdrücklich enthalten."
+        },
+        {
+          "h2": "6. Versand und Lieferung"
+        },
+        {
+          "p": "Lieferbedingungen einschließlich Incoterms, Häfen und Gefahrübergang sind im jeweiligen Angebot oder Vertrag festgelegt. Liefertermine sind Schätzungen; wird eine Verzögerung durch Ereignisse außerhalb unseres zumutbaren Einflussbereichs verursacht, verlängert sich die Lieferfrist entsprechend."
+        },
+        {
+          "h2": "7. Garantie"
+        },
+        {
+          "p": "Umfang und Dauer der Garantie sowie das Verfahren zur Geltendmachung von Garantieansprüchen richten sich nach der Produktdokumentation oder dem Kaufvertrag für das jeweilige Produkt. Die Garantie deckt keine Schäden ab, die durch unsachgemäße Installation, missbräuchliche Verwendung, nicht autorisierte Änderungen oder die Nichtbeachtung der mitgelieferten Betriebs- und Wartungsanweisungen entstehen."
+        },
+        {
+          "h2": "8. Haftungsbeschränkung"
+        },
+        {
+          "p": "Soweit nach geltendem Recht zulässig, haften wir nicht für mittelbare Schäden, beiläufig entstandene Schäden, besondere Schäden oder Folgeschäden, einschließlich entgangenen Gewinns, Produktionsausfällen oder entgangener Geschäftsmöglichkeiten, die aus der Nutzung dieser Website oder aus von uns gelieferten Produkten entstehen. Diese Bedingungen schließen keine Haftung aus, deren Ausschluss gesetzlich unzulässig ist."
+        },
+        {
+          "h2": "9. Geistiges Eigentum"
+        },
+        {
+          "p": "Alle Inhalte dieser Website, einschließlich Texte, Bilder, Grafiken, Layouts, Produktdokumentationen und Marken, stehen in unserem Eigentum oder sind an uns lizenziert und durch die geltenden Gesetze zum Schutz geistigen Eigentums geschützt. Ohne unsere vorherige schriftliche Genehmigung dürfen Sie diese Inhalte weder vervielfältigen noch verbreiten oder daraus abgeleitete Werke erstellen. Ausgenommen sind die übliche Ansicht im Browser und eine angemessene interne geschäftliche Nutzung als Referenz."
+        },
+        {
+          "h2": "10. Links zu Websites Dritter"
+        },
+        {
+          "p": "Diese Website kann Links zu Websites Dritter enthalten. Wir haben keine Kontrolle über diese Websites und sind nicht für deren Inhalte, Produkte, Dienstleistungen oder Datenschutzpraktiken verantwortlich."
+        },
+        {
+          "h2": "11. Anwendbares Recht und Streitigkeiten"
+        },
+        {
+          "p": "Diese Bedingungen unterliegen dem an unserem Geschäftssitz geltenden Recht, sofern ein unterzeichneter Kaufvertrag nichts anderes bestimmt. Streitigkeiten im Zusammenhang mit einem Verkauf werden gemäß den Streitbeilegungsbestimmungen des jeweiligen Kaufvertrags beigelegt; Streitigkeiten, die ausschließlich die Nutzung dieser Website betreffen, können vor den zuständigen Gerichten an unserem Geschäftssitz geltend gemacht werden."
+        },
+        {
+          "h2": "12. Änderungen dieser Bedingungen"
+        },
+        {
+          "p": "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Das Datum am Anfang dieser Seite zeigt an, wann sie zuletzt überarbeitet wurden. Wenn Sie die Website nach einer Änderung weiter nutzen, erklären Sie sich mit den aktualisierten Bedingungen einverstanden."
+        },
+        {
+          "h2": "13. Kontakt"
+        },
+        {
+          "p": "Fragen zu diesen Bedingungen können Sie an {email} oder per Post an {address} richten."
+        }
+      ],
+      "updatedLabel": "Zuletzt aktualisiert"
+    }
   }
 }
