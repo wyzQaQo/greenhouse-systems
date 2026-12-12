@@ -11,7 +11,7 @@ export const companyInfo = {
   shortName: "VERDANT",
   tagline: "Commercial Greenhouse Shading & Drive Systems",
   phone: "+86-519-8888-0000",
-  email: "inquiry@verdant-automation.com",
+  email: "sales@100shade.com",
   whatsapp: "+86-139-0000-0000",
   address: "No. 168, Taihu East Road, Changzhou, Jiangsu, China — Global Greenhouse Components Hub",
 };
