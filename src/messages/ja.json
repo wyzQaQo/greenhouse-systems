@@ -14,7 +14,8 @@
     "certifications": "認証",
     "rights": "無断転載を禁じます",
     "privacy": "プライバシーポリシー",
-    "terms": "利用規約"
+    "terms": "利用規約",
+    "imageCredits": "画像クレジット"
   },
   "section": {
     "catalog": "製品カタログ",
@@ -366,7 +367,7 @@
           "騒音試験室",
           "品質試験室"
         ],
-        "factoryAlt": "工場"
+        "factoryAlt": "遮光ネットの下にある商業用温室の生産施設"
       },
       "solutions": {
         "h2": "あらゆるシステムを一括供給",

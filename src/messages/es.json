@@ -14,7 +14,8 @@
     "certifications": "Certificaciones",
     "rights": "Todos los derechos reservados",
     "privacy": "Privacidad",
-    "terms": "Condiciones"
+    "terms": "Condiciones",
+    "imageCredits": "Créditos de imagen"
   },
   "section": {
     "catalog": "CATÁLOGO DE PRODUCTOS",
@@ -366,7 +367,7 @@
           "Sala de ensayos acústicos",
           "Laboratorio de calidad"
         ],
-        "factoryAlt": "Fábrica"
+        "factoryAlt": "Instalación de producción de invernadero comercial bajo una malla de sombreo"
       },
       "solutions": {
         "h2": "Un único proveedor para todos los sistemas",

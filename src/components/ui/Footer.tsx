@@ -66,6 +66,7 @@ export default function Footer({ locale: _locale }: { locale?: string }) {
           <div className="flex gap-6">
             <Link href="/privacy" className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200">{t("privacy")}</Link>
             <Link href="/terms" className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200">{t("terms")}</Link>
+            <a href="/images/products/ATTRIBUTION.txt" target="_blank" rel="noopener noreferrer" className="text-sm text-[#7FA88C] hover:text-[#81C784] transition-colors duration-200">{t("imageCredits")}</a>
           </div>
         </div>
       </div>

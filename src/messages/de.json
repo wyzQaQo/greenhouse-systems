@@ -14,7 +14,8 @@
     "certifications": "Zertifizierungen",
     "rights": "Alle Rechte vorbehalten",
     "privacy": "Datenschutz",
-    "terms": "Nutzungsbedingungen"
+    "terms": "Nutzungsbedingungen",
+    "imageCredits": "Bildnachweise"
   },
   "section": {
     "catalog": "PRODUKTKATALOG",
@@ -366,7 +367,7 @@
           "Geräuschprüfraum",
           "Qualitätslabor"
         ],
-        "factoryAlt": "Werk"
+        "factoryAlt": "Kommerzielle Gewächshaus-Produktionsanlage unter einem Sonnenschutznetz"
       },
       "solutions": {
         "h2": "Ein Lieferant für jedes System",

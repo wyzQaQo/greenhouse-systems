@@ -60,8 +60,10 @@ export default function AboutPage() {
             </div>
             <div className="glass-panel overflow-hidden">
               <img
-                src="https://picsum.photos/seed/greenhouse-factory/800/600"
+                src="/images/products/about-greenhouse-facility.webp"
                 alt={a.tech.factoryAlt}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-[400px] object-cover opacity-80"
               />
             </div>
