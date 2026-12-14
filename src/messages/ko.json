@@ -14,7 +14,8 @@
     "certifications": "인증",
     "rights": "모든 권리 보유",
     "privacy": "개인정보 처리방침",
-    "terms": "이용약관"
+    "terms": "이용약관",
+    "imageCredits": "이미지 출처"
   },
   "section": {
     "catalog": "제품 카탈로그",
@@ -366,7 +367,7 @@
           "소음 시험실",
           "품질 시험실"
         ],
-        "factoryAlt": "공장"
+        "factoryAlt": "차광망 아래의 상업용 온실 생산 시설"
       },
       "solutions": {
         "h2": "모든 시스템을 하나의 공급업체에서",

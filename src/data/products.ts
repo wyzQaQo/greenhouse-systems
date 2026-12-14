@@ -19,7 +19,7 @@ export const products: GreenhouseProduct[] = [
       { l: "Speed", v: "3.5 RPM" },
       { l: "IP Rating", v: "IP65" },
     ],
-    img: "https://picsum.photos/seed/motor-bk/800/600",
+    img: "/images/products/p1-blackout-screen-motor.webp",
   },
   {
     name: "3-Phase Gear Motor 200NM",
@@ -31,7 +31,7 @@ export const products: GreenhouseProduct[] = [
       { l: "Ratio", v: "1:800" },
       { l: "Duty", v: "S1 Continuous" },
     ],
-    img: "https://picsum.photos/seed/motor-3ph/800/600",
+    img: "/images/products/p2-gear-motor-3phase.webp",
   },
   {
     name: "Roll-Up Sidewall Motor",
@@ -43,7 +43,7 @@ export const products: GreenhouseProduct[] = [
       { l: "Noise", v: "<45dB" },
       { l: "Tube", v: "60mm" },
     ],
-    img: "https://picsum.photos/seed/motor-roll/800/600",
+    img: "/images/products/p3-rollup-sidewall-motor.webp",
   },
   {
     name: "Blackout Screen Fabric",
@@ -55,7 +55,7 @@ export const products: GreenhouseProduct[] = [
       { l: "FR Rating", v: "M2/B1" },
       { l: "Warranty", v: "10 Years" },
     ],
-    img: "https://picsum.photos/seed/fabric-bk/800/600",
+    img: "/images/products/p4-blackout-screen-fabric.webp",
   },
   {
     name: "Multi-Zone Climate Controller",
@@ -67,7 +67,7 @@ export const products: GreenhouseProduct[] = [
       { l: "Sensors", v: "Temp+RH+CO2" },
       { l: "Cloud", v: "Web + App" },
     ],
-    img: "https://picsum.photos/seed/controller-iot/800/600",
+    img: "/images/products/p5-climate-controller.webp",
   },
   {
     name: "Rack & Pinion Assembly",
@@ -79,16 +79,26 @@ export const products: GreenhouseProduct[] = [
       { l: "Length", v: "2000mm" },
       { l: "Pinion", v: "20 teeth" },
     ],
-    img: "https://picsum.photos/seed/rack-pinion/800/600",
+    img: "/images/products/p6-rack-pinion-assembly.webp",
   },
 ];
 
 /** Product imagery, in the same order as the catalog. */
 export const productImages: string[] = [
-  "https://picsum.photos/seed/motor-bk/800/600",
-  "https://picsum.photos/seed/motor-3ph/800/600",
-  "https://picsum.photos/seed/motor-roll/800/600",
-  "https://picsum.photos/seed/fabric-bk/800/600",
-  "https://picsum.photos/seed/controller-iot/800/600",
-  "https://picsum.photos/seed/rack-pinion/800/600",
+  "/images/products/p1-blackout-screen-motor.webp",
+  "/images/products/p2-gear-motor-3phase.webp",
+  "/images/products/p3-rollup-sidewall-motor.webp",
+  "/images/products/p4-blackout-screen-fabric.webp",
+  "/images/products/p5-climate-controller.webp",
+  "/images/products/p6-rack-pinion-assembly.webp",
+];
+
+/** Descriptive alt text for each product image, same order as `productImages`. */
+export const productImageAlts: string[] = [
+  "Electric gear motor with reduction gear used for blackout screen drives",
+  "Industrial gearbox with spur gears for greenhouse drive systems",
+  "Tubular screen motor with integrated limit switch",
+  "Agricultural shade net fabric used for greenhouse shading and blackout systems",
+  "Commercial greenhouse growing zone under insect screen",
+  "Rack and pinion drive mechanism",
 ];

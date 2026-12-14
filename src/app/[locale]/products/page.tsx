@@ -1,6 +1,6 @@
 "use client";
 import { Link } from "@/i18n/navigation";
-import { productImages } from "@/data/products";
+import { productImages, productImageAlts } from "@/data/products";
 import { useCopy } from "@/lib/use-copy";
 
 export default function ProductsPage() {
@@ -32,7 +32,9 @@ export default function ProductsPage() {
                 <div className="relative h-52 overflow-hidden">
                   <img
                     src={productImages[idx]}
-                    alt={p.name}
+                    alt={productImageAlts[idx] ?? p.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0F2415] to-transparent" />

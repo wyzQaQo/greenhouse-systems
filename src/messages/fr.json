@@ -14,7 +14,8 @@
     "certifications": "Certifications",
     "rights": "Tous droits réservés",
     "privacy": "Confidentialité",
-    "terms": "Conditions d’utilisation"
+    "terms": "Conditions d’utilisation",
+    "imageCredits": "Crédits photo"
   },
   "section": {
     "catalog": "CATALOGUE PRODUITS",
@@ -366,7 +367,7 @@
           "Salle d’essais acoustiques",
           "Laboratoire qualité"
         ],
-        "factoryAlt": "Usine"
+        "factoryAlt": "Site de production en serre commerciale sous un filet d'ombrage"
       },
       "solutions": {
         "h2": "Un fournisseur unique pour tous vos systèmes",
