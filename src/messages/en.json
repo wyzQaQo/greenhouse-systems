@@ -59,8 +59,8 @@
       }
     ],
     "seo": {
-      "title": "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems Manufacturer",
-      "description": "Industrial-grade greenhouse blackout screen motors, rack & pinion drives, roll-up sidewall motors, and climate controllers. CE & UL certified. 500+ commercial greenhouse projects. Changzhou-based manufacturer.",
+      "title": "Greenhouse Automation System | Commercial Shading & Drive | VERDANT AUTOMATION",
+      "description": "Greenhouse automation system: blackout screen motors, rack & pinion drives, gear motors and climate controllers for commercial greenhouse shading. CE & UL certified, IP65, 60-200NM.",
       "keywords": [
         "greenhouse shading system manufacturer",
         "automated greenhouse gear motor",
@@ -69,20 +69,25 @@
         "24V DC internal blackout screen motor for commercial greenhouse",
         "commercial greenhouse drive systems",
         "greenhouse ventilation motor supplier",
-        "greenhouse gear motor wholesale price"
+        "greenhouse gear motor wholesale price",
+        "greenhouse shade cloth",
+        "shade cloth for greenhouse",
+        "greenhouse automation system",
+        "blackout screen motor",
+        "rack and pinion greenhouse"
       ],
-      "ogTitle": "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems",
-      "ogDescription": "Precision-engineered gear motors, blackout screen systems, and climate control automation for next-generation commercial greenhouses. CE & UL certified.",
+      "ogTitle": "Greenhouse Automation System | Shading & Drive | VERDANT AUTOMATION",
+      "ogDescription": "Automated greenhouse shading and drive systems: blackout screen motors, gear motors, rack & pinion drives and climate controllers. IP65, 60-200NM.",
       "titles": {
-        "home": "VERDANT AUTOMATION | Commercial Greenhouse Shading & Drive Systems Manufacturer",
-        "products": "Products | VERDANT AUTOMATION",
+        "home": "Greenhouse Automation System | Commercial Shading & Drive | VERDANT AUTOMATION",
+        "products": "Greenhouse Shade Cloth & Drive Systems | VERDANT AUTOMATION",
         "about": "About | VERDANT AUTOMATION",
         "contact": "Contact | VERDANT AUTOMATION",
         "privacy": "Privacy Policy | VERDANT AUTOMATION",
         "terms": "Terms of Service | VERDANT AUTOMATION"
       },
       "descriptions": {
-        "products": "Industrial-grade motors, blackout screen fabrics, drive assemblies and climate controllers for commercial greenhouse projects worldwide.",
+        "products": "Greenhouse shade cloth, blackout screen motors, gear motors and rack & pinion drives — automated shading and drive systems for commercial greenhouses. IP65, 60-200NM.",
         "about": "Changzhou-based manufacturer of commercial greenhouse shading and drive systems: gear motors, rack & pinion assemblies, blackout fabrics and climate controllers.",
         "contact": "Request a quotation for greenhouse shading and drive systems. Specifications, pricing and lead time within 24-48 hours.",
         "privacy": "How VERDANT AUTOMATION collects, uses, stores and protects personal information submitted through 100shade.com, including inquiry forms, email and analytics data.",
@@ -119,7 +124,7 @@
         "h1a": "Intelligent",
         "h1b": "shading & drive",
         "h1c": "systems",
-        "sub": "Precision gear motors, blackout screen systems and climate control automation for commercial greenhouses.",
+        "sub": "Automated greenhouse shading and drive systems: gear motors, blackout screen motors, rack & pinion drives and climate controllers for commercial greenhouses.",
         "ctaQuote": "Get a quote",
         "ctaProducts": "Explore products"
       },
@@ -204,7 +209,7 @@
       "h1a": "Greenhouse",
       "h1b": "Automation",
       "h1c": "Components",
-      "intro": "Industrial-grade motors, fabrics, controllers, and drive assemblies for commercial greenhouse projects worldwide.",
+      "intro": "Greenhouse shade cloth and automated drive systems: blackout screen motors, gear motors, rack & pinion drives and climate controllers for commercial greenhouses.",
       "quoteButton": "Request quote",
       "products": [
         {
@@ -345,7 +350,48 @@
             }
           ]
         }
-      ]
+      ],
+      "specTable": {
+        "h2": "Greenhouse Shade & Drive Selection by Torque, Voltage and IP",
+        "intro": "Match the drive system to your greenhouse span and screen weight. All figures are manufacturer-published specifications.",
+        "cols": [
+          "Product",
+          "Torque",
+          "Voltage",
+          "IP Rating",
+          "Best For"
+        ],
+        "rows": [
+          {
+            "product": "24V DC Blackout Screen Motor",
+            "torque": "60NM",
+            "voltage": "24V DC",
+            "ip": "IP65",
+            "bestFor": "Blackout & light-deprivation screens up to 50m span"
+          },
+          {
+            "product": "3-Phase Gear Motor 200NM",
+            "torque": "200NM",
+            "voltage": "380V 3-phase",
+            "ip": "IP65",
+            "bestFor": "Large rack & pinion ventilation and shading drives"
+          },
+          {
+            "product": "Roll-Up Sidewall Motor",
+            "torque": "120NM",
+            "voltage": "24V DC",
+            "ip": "IP65",
+            "bestFor": "Sidewall roll-up vents and lighter shade screens"
+          },
+          {
+            "product": "Rack & Pinion Assembly",
+            "torque": "—",
+            "voltage": "—",
+            "ip": "Galvanized steel",
+            "bestFor": "Linear drive for vents and screens (M4, 2000mm)"
+          }
+        ]
+      }
     },
     "aboutPage": {
       "h1a": "Greenhouse",

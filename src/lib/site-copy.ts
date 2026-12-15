@@ -9,10 +9,15 @@ type CopyCarrier = { copy?: SiteCopy };
 /** Recursively fill any key missing from `locale` with the English value. */
 function withFallback(locale: unknown): SiteCopy {
   function merge(base: unknown, over: unknown): unknown {
-    if (typeof base === "string") return typeof over === "string" ? over : base;
-    if (Array.isArray(base) && Array.isArray(over) && base.length === over.length) {
-      return base.map((b, i) => merge(b, over[i]));
+    if (Array.isArray(base)) {
+      // A locale that lacks this array (or has a different length) falls back
+      // to the English array wholesale. Never partially merge a missing array
+      // key into a plain object, which would break `.map` at render time.
+      return Array.isArray(over) && over.length === base.length
+        ? base.map((b, i) => merge(b, over[i]))
+        : base;
     }
+    if (typeof base === "string") return typeof over === "string" ? over : base;
     if (typeof base === "object" && base !== null) {
       const out: Record<string, unknown> = {};
       for (const [k, bv] of Object.entries(base as Record<string, unknown>)) {
