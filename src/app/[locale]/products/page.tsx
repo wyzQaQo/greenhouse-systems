@@ -71,6 +71,40 @@ export default function ProductsPage() {
           </div>
         </div>
       </section>
+      <section className="py-16 md:py-24 border-t border-white/5">
+        <div className="max-w-[1400px] mx-auto px-6">
+          <h2 className="max-w-[24ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
+            {copy.productsPage.specTable.h2}
+          </h2>
+          <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[#81C784]">
+            {copy.productsPage.specTable.intro}
+          </p>
+          <div className="mt-8 overflow-x-auto rounded-2xl border border-white/10">
+            <table className="w-full text-left text-sm">
+              <thead>
+                <tr className="border-b border-white/10 bg-[#0F2415]/40">
+                  {copy.productsPage.specTable.cols.map((c, i) => (
+                    <th key={i} className="px-4 py-3 font-semibold text-[#E8F5E9]">
+                      {c}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {copy.productsPage.specTable.rows.map((r, i) => (
+                  <tr key={i} className="border-b border-white/5 last:border-0">
+                    <td className="px-4 py-3 font-medium text-[#F59E0B]">{r.product}</td>
+                    <td className="px-4 py-3 text-[#E8F5E9]">{r.torque}</td>
+                    <td className="px-4 py-3 text-[#E8F5E9]">{r.voltage}</td>
+                    <td className="px-4 py-3 text-[#E8F5E9]">{r.ip}</td>
+                    <td className="px-4 py-3 text-[#81C784]">{r.bestFor}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
