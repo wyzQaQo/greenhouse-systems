@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import { baseMetadata, pageSeo } from "@/lib/i18n-meta";
 import { getCopyForLocale } from "@/lib/site-copy";
 import { SITE_URL } from "@/data/seo";
-import { productImages } from "@/data/products";
+import { resolveLocalizedProducts } from "@/data/products";
 import {
   buildProductSchema,
   buildBreadcrumbSchema,
@@ -33,10 +33,8 @@ export default async function SectionLayout({ children, params }: Props) {
   const locale = hasLocale(routing.locales, raw) ? (raw as Locale) : null;
   if (!locale) notFound();
   const [copy, messages] = await Promise.all([getCopyForLocale(locale), getMessages()]);
-  const products = copy.productsPage.products;
+  const products = resolveLocalizedProducts(copy);
 
-  // ItemList of Product schemas — one entry per catalog card, image paths are
-  // the licensed real photos published by PR#4 (absolute URLs).
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -47,8 +45,10 @@ export default async function SectionLayout({ children, params }: Props) {
       item: buildProductSchema({
         name: p.name,
         description: p.desc,
-        image: `${SITE_URL}${productImages[i] ?? ""}`,
-        category: "Greenhouse Shading & Drive Systems",
+        image: `${SITE_URL}${p.img}`,
+        url: `${SITE_URL}/${locale}/products/${p.slug}`,
+        sku: p.slug.toUpperCase(),
+        category: "Commercial Greenhouse Shading & Drive Systems",
         brand: { name: "VERDANT AUTOMATION" },
         manufacturer: { name: "VERDANT AUTOMATION" },
         offers: {
@@ -60,8 +60,6 @@ export default async function SectionLayout({ children, params }: Props) {
     })),
   };
 
-  // The parent label comes from the localized navigation tree so non-English
-  // products pages never carry an English "Home" in their schema.
   const homeLabel =
     (messages as { nav?: { home?: string } }).nav?.home ?? copy.seo.titles.home;
 
@@ -72,8 +70,14 @@ export default async function SectionLayout({ children, params }: Props) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: renderJSONLD(itemList) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: renderJSONLD(breadcrumb) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: renderJSONLD(itemList) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: renderJSONLD(breadcrumb) }}
+      />
       {children}
     </>
   );

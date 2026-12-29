@@ -28,6 +28,8 @@ export interface ProductSchemaItem {
   name: string;
   description: string;
   image: string;
+  url?: string;
+  sku?: string;
   category: string;
   brand: { name: string };
   manufacturer: { name: string };
@@ -38,7 +40,6 @@ export interface ProductSchemaItem {
   };
 }
 
-// Organization Schema
 export function buildOrganizationSchema(org: OrganizationSchema) {
   return {
     "@context": "https://schema.org",
@@ -52,7 +53,7 @@ export function buildOrganizationSchema(org: OrganizationSchema) {
       telephone: org.telephone,
       contactType: "sales",
       email: org.email,
-      availableLanguage: ["English", "Chinese"],
+      availableLanguage: ["English", "German", "Dutch", "Spanish", "French"],
     },
     address: {
       "@type": "PostalAddress",
@@ -62,7 +63,6 @@ export function buildOrganizationSchema(org: OrganizationSchema) {
   };
 }
 
-// WebSite Schema with SearchAction
 export function buildWebSiteSchema(url: string, name: string, searchUrlTemplate: string) {
   return {
     "@context": "https://schema.org",
@@ -80,7 +80,6 @@ export function buildWebSiteSchema(url: string, name: string, searchUrlTemplate:
   };
 }
 
-// FAQPage Schema
 export function buildFAQSchema(faqs: FAQItem[]) {
   return {
     "@context": "https://schema.org",
@@ -96,7 +95,6 @@ export function buildFAQSchema(faqs: FAQItem[]) {
   };
 }
 
-// Product Schema
 export function buildProductSchema(product: ProductSchemaItem) {
   return {
     "@context": "https://schema.org",
@@ -104,6 +102,8 @@ export function buildProductSchema(product: ProductSchemaItem) {
     name: product.name,
     description: product.description,
     image: product.image,
+    ...(product.url ? { url: product.url } : {}),
+    ...(product.sku ? { sku: product.sku } : {}),
     category: product.category,
     brand: { "@type": "Brand", name: product.brand.name },
     manufacturer: { "@type": "Organization", name: product.manufacturer.name },
@@ -119,7 +119,6 @@ export function buildProductSchema(product: ProductSchemaItem) {
   };
 }
 
-// BreadcrumbList Schema
 export function buildBreadcrumbSchema(items: { name: string; url: string }[]) {
   return {
     "@context": "https://schema.org",
@@ -133,7 +132,6 @@ export function buildBreadcrumbSchema(items: { name: string; url: string }[]) {
   };
 }
 
-// Helper: render JSON-LD script tag as string for dangerouslySetInnerHTML
 export function renderJSONLD(schema: Record<string, unknown>) {
   return JSON.stringify(schema, null, 2);
 }

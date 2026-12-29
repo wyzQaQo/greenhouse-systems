@@ -4,39 +4,38 @@
     "products": "Productos",
     "solutions": "Soluciones",
     "technology": "Tecnología",
-    "projects": "Proyectos",
+    "projects": "FAQ y Proyectos",
     "contact": "Contacto",
-    "requestQuote": "Solicitar"
+    "requestQuote": "Solicitar oferta"
   },
   "footer": {
     "navigation": "Navegación",
     "contact": "Contacto",
-    "certifications": "Certificaciones",
+    "certifications": "Estándares Técnicos",
     "rights": "Todos los derechos reservados",
     "privacy": "Privacidad",
-    "terms": "Condiciones",
-    "imageCredits": "Créditos de imagen"
+    "terms": "Condiciones"
   },
   "section": {
     "catalog": "CATÁLOGO DE PRODUCTOS",
     "about": "ACERCA DE VERDANT",
     "faq": "PREGUNTAS FRECUENTES",
     "getInTouch": "CONTACTE CON NOSOTROS",
-    "faqOrdering": "PREGUNTAS FRECUENTES SOBRE PEDIDOS",
-    "explore": "EXPLORE NUESTROS SISTEMAS",
-    "productLines": "NUESTRAS LÍNEAS DE PRODUCTOS"
+    "faqOrdering": "PREGUNTAS SOBRE PEDIDOS",
+    "explore": "NUESTROS SISTEMAS",
+    "productLines": "LÍNEAS DE PRODUCTOS"
   },
   "copy": {
     "brand": {
-      "tagline": "Sistemas de sombreo & accionamiento para invernaderos comerciales",
+      "tagline": "Pantallas de Oscurecimiento y Accionamiento para Invernaderos",
       "footerBrandSub": "Automatización",
-      "address": "N.º 168, carretera Taihu Este, Changzhou, Jiangsu, China — Centro mundial de componentes para invernaderos",
-      "footerCertLine": "Motores con certificación CE & UL para proyectos de invernaderos en todo el mundo.",
+      "address": "Wujin, Changzhou, Jiangsu, China — Centro de Exportación de Pantallas y Motores para Invernaderos",
+      "footerCertLine": "Pantallas de oscurecimiento 99,9 %, pantallas térmicas aluminizadas y motorreductores IP65 de cremallera y piñón.",
       "certifications": [
-        "Certificación CE",
-        "Motores homologados por UL",
-        "ISO 9001:2015",
-        "Protección contra el agua IP65"
+        "Motores sellados IP65",
+        "Opciones ignífugas B1 / NTA 8825",
+        "Integración MODBUS RS485 y 0–10V",
+        "Compatible con Venlo y multitúnel"
       ]
     },
     "a11y": {
@@ -44,177 +43,406 @@
       "openMenu": "Abrir menú",
       "closeMenu": "Cerrar menú"
     },
+    "quickInquiry": {
+      "triggerLabel": "Consulta rápida",
+      "triggerAria": "Abrir opciones de consulta técnica",
+      "title": "Hable con un ingeniero de sombreo",
+      "subtitle": "Indíquenos las dimensiones de su invernadero Venlo o multitúnel para cálculo de par, muestras y presupuesto.",
+      "closeAria": "Cerrar panel de consulta",
+      "whatsappLabel": "WhatsApp Directo",
+      "emailLabel": "Correo de Ingeniería",
+      "rfqButton": "Ir al formulario RFQ"
+    },
     "stats": [
       {
-        "label": "Años de experiencia"
+        "label": "Oscurecimiento fotoperiódico"
       },
       {
-        "label": "Instalaciones de producción"
+        "label": "Ahorro térmico nocturno"
       },
       {
-        "label": "Proyectos de invernaderos"
+        "label": "Par máximo cremallera"
       },
       {
-        "label": "Fiabilidad de los motores"
+        "label": "Grado de estanqueidad"
       }
     ],
     "seo": {
-      "title": "VERDANT AUTOMATION | Fabricante de sistemas de sombreo & accionamiento para invernaderos comerciales",
-      "description": "Motores industriales para pantallas de oscurecimiento de invernaderos, accionamientos de cremallera & piñón, motores para enrollado lateral y controladores climáticos. Certificación CE & UL. Más de 500 proyectos de invernaderos comerciales. Fabricante con sede en Changzhou.",
+      "title": "Pantallas de Oscurecimiento y Motores Invernadero | 100shade",
+      "description": "Pantallas de oscurecimiento 99,9 %, pantallas térmicas aluminizadas y motorreductores IP65 de cremallera y piñón (200–600 Nm) para invernaderos Venlo.",
       "keywords": [
-        "fabricante de sistemas de sombreo para invernaderos",
-        "motorreductor para automatización de invernaderos",
-        "kits de privación de luz para invernaderos",
-        "venta al por mayor de motores de enrollado para invernaderos",
-        "motor tubular interno de 24V DC para pantallas de oscurecimiento de invernaderos comerciales",
-        "sistemas de accionamiento para invernaderos comerciales",
-        "proveedor de motores de ventilación para invernaderos",
-        "precio mayorista de motorreductores para invernaderos"
+        "pantalla de oscurecimiento invernadero 99.9%",
+        "pantalla térmica aluminizada invernadero",
+        "motorreductor cremallera y piñón invernadero",
+        "sistema de sombreo invernadero Venlo",
+        "motor 24V DC pantalla oscurecimiento",
+        "pantalla ahorro energético invernadero comercial",
+        "cremallera galvanizada invernadero"
       ],
-      "ogTitle": "VERDANT AUTOMATION | Sistemas de sombreo & accionamiento para invernaderos comerciales",
-      "ogDescription": "Motorreductores de precisión, sistemas de pantallas de oscurecimiento y automatización del control climático para invernaderos comerciales de última generación. Certificación CE & UL.",
+      "ogTitle": "Pantallas de Oscurecimiento y Motores Invernadero | 100shade",
+      "ogDescription": "Pantallas de oscurecimiento 99,9 %, pantallas térmicas aluminizadas y motorreductores IP65 de cremallera y piñón para invernaderos Venlo y multitúnel.",
       "titles": {
-        "home": "VERDANT AUTOMATION | Fabricante de sistemas de sombreo & accionamiento para invernaderos comerciales",
-        "products": "Productos | VERDANT AUTOMATION",
-        "about": "Quiénes somos | VERDANT AUTOMATION",
-        "contact": "Contacto | VERDANT AUTOMATION",
-        "privacy": "Política de privacidad | VERDANT AUTOMATION",
-        "terms": "Condiciones del servicio | VERDANT AUTOMATION"
+        "home": "Pantallas de Oscurecimiento y Motores Invernadero | 100shade",
+        "products": "Catálogo de Pantallas y Motores de Invernadero | 100shade",
+        "about": "Ingeniería en Pantallas y Accionamientos | VERDANT",
+        "contact": "Solicitar Presupuesto de Sombreo Invernadero | 100shade",
+        "privacy": "Política de Privacidad | VERDANT AUTOMATION",
+        "terms": "Condiciones del Servicio | VERDANT AUTOMATION"
       },
       "descriptions": {
-        "products": "Motores, tejidos para pantallas de oscurecimiento, conjuntos de accionamiento y controladores climáticos de calidad industrial para proyectos de invernaderos comerciales en todo el mundo.",
-        "about": "Fabricante con sede en Changzhou de sistemas de sombreo y accionamiento para invernaderos comerciales: motorreductores, conjuntos de cremallera & piñón, tejidos de oscurecimiento y controladores climáticos.",
-        "contact": "Solicite un presupuesto para sistemas de sombreo y accionamiento de invernaderos. Reciba especificaciones, precios y plazos de entrega en 24-48 horas.",
-        "privacy": "Cómo VERDANT AUTOMATION recopila, utiliza, almacena y protege la información personal enviada a través de 100shade.com, incluidos los formularios de consulta, el correo electrónico y los datos analíticos.",
-        "terms": "Condiciones que rigen el uso de 100shade.com y las bases conforme a las cuales VERDANT AUTOMATION proporciona presupuestos, productos y asistencia para sistemas de sombreo y accionamiento de invernaderos comerciales."
+        "products": "Descubra pantallas de oscurecimiento 99,9 %, pantallas térmicas aluminizadas, motorreductores de 600 Nm de cremallera y piñón y controladores MODBUS.",
+        "about": "Proveedor técnico para invernaderos Venlo y multitúnel: pantallas de oscurecimiento, cortinas térmicas aluminizadas, accionamientos y cálculo de par.",
+        "contact": "Solicite fichas técnicas, cálculo de par y precios FOB/DDP para pantallas de oscurecimiento y motores de invernadero en 24–48 horas.",
+        "privacy": "Consulte cómo VERDANT AUTOMATION trata los datos de consultas profesionales, cookies y derechos de privacidad en 100shade.com.",
+        "terms": "Condiciones de uso de 100shade.com y bases de presupuestos técnicos y suministro internacional de VERDANT AUTOMATION."
       }
     },
     "schema": {
-      "orgDescription": "Fabricante de sistemas de sombreo para invernaderos comerciales, motores para pantallas de oscurecimiento, motorreductores y soluciones de automatización climática. Con sede en Changzhou — el centro mundial de fabricación de componentes para invernaderos.",
+      "orgDescription": "Proveedor de sistemas de sombreo para invernaderos comerciales: pantallas de oscurecimiento fotoperiódico 99,9 %, pantallas térmicas aluminizadas, motorreductores IP65 de cremallera y piñón y control climático MODBUS.",
       "faq": [
         {
-          "question": "¿Qué tipo de motor necesito para una pantalla de oscurecimiento de un invernadero comercial?",
-          "answer": "Para los sistemas de oscurecimiento (privación de luz) de invernaderos comerciales, recomendamos nuestros motores tubulares internos de 24V DC con un par de 60NM. Estos motores cuentan con protección contra el agua IP65, resistencias calefactoras anticondensación y comunicación MODBUS RS485 para su integración con controladores climáticos. Para instalaciones de mayor tamaño (más de 50 metros), nuestros motorreductores trifásicos de 200NM para accionamientos de cremallera & piñón proporcionan la potencia necesaria con régimen de servicio continuo S1."
+          "question": "¿Cómo evitan las fugas de luz las pantallas de oscurecimiento del 99,9 %?",
+          "answer": "Combinan un tejido tricapa negro/blanco/aluminizado con perfiles de cierre de borde, faldones perimetrales y cortinas en testeros. Para cultivos de día corto muy sensibles también puede especificarse un sistema de doble capa."
         },
         {
-          "question": "¿Cómo calculo el par necesario para el motor de sombreo de mi invernadero?",
-          "answer": "El par necesario depende de la anchura de la pantalla, el peso por metro cuadrado y el mecanismo de accionamiento. Como orientación general: las pantallas de oscurecimiento (200-300g/m2) de un invernadero de 50m suelen requerir 50-80NM para sistemas de enrollado y 150-200NM para accionamientos de cremallera & piñón. Nuestro equipo de ingeniería realiza cálculos detallados en función de las dimensiones específicas de su invernadero — contáctenos con las especificaciones de su proyecto para recibir asesoramiento gratuito."
+          "question": "¿Qué par motor se necesita para un accionamiento de cremallera y piñón en invernadero Venlo?",
+          "answer": "El par depende del ancho de capilla (3,2 m, 4,0 m o 4,8 m), la longitud del eje motriz y el peso del tejido (120–285 g/m2). Las naves compactas usan 60–200 Nm; los bloques Venlo amplios suelen requerir 450–600 Nm trifásicos."
         },
         {
-          "question": "¿Sus motores para invernaderos están certificados para los mercados norteamericano y europeo?",
-          "answer": "Sí. Todos los motores VERDANT cuentan con certificación CE para el mercado europeo y homologación UL para Norteamérica. Nuestros productos cumplen las directivas RoHS y han sido ensayados por TUV Rheinland. Con cada envío proporcionamos un expediente documental completo que incluye la declaración de conformidad, los informes de ensayo y los certificados de materiales."
+          "question": "¿Cuánto ahorro energético ofrece una pantalla térmica aluminizada?",
+          "answer": "Las tiras de aluminio de estructura cerrada reflejan la radiación infrarroja hacia el cultivo durante la noche, reduciendo habitualmente la demanda de calefacción entre un 55 % y un 75 %."
         },
         {
-          "question": "¿Cuál es el plazo de entrega habitual de los sistemas de sombreo para invernaderos?",
-          "answer": "Los motores y sistemas de pantallas estándar se expiden en un plazo de 15-25 días. Las configuraciones de par y velocidad a medida requieren una revisión técnica de 48 horas. Los pedidos de gran volumen para instalaciones de invernaderos comerciales se envían en modalidad FCL desde Shanghai/Ningbo, con un plazo medio de entrega puerta a puerta de 25 días hasta la costa oeste de Estados Unidos. Ofrecemos condiciones DDP para cargas de contenedor completo."
+          "question": "¿Son compatibles estos motorreductores con ordenadores climáticos Priva, Hoogendoorn o Ridder?",
+          "answer": "Sí. Nuestros motores admiten mando por relé de contacto seco avance/retroceso, finales de carrera rotativos integrados, potenciómetro 0–10V opcional y comunicación RS485 MODBUS."
         },
         {
-          "question": "¿Los motores VERDANT pueden integrarse con el controlador climático que ya tengo en mi invernadero?",
-          "answer": "Sí. Nuestros motores admiten el protocolo MODBUS RS485, control analógico de 0-10V y entradas de relé de contacto seco — compatibles con los principales controladores climáticos, incluidos Priva, Hoogendoorn, Ridder y Argus. Para integraciones a medida, nuestro equipo de ingeniería puede proporcionar documentación del protocolo y esquemas de cableado."
+          "question": "¿Qué medidas necesita para preparar una lista de materiales y presupuesto exactos?",
+          "answer": "Indíquenos el tipo de invernadero (Venlo de vidrio, policarbonato o multitúnel), ancho de nave, número de capillas, longitud, nivel de sombreo u oscurecimiento y tensión eléctrica (380–415V trifásico o 24V DC)."
         }
       ]
     },
     "home": {
       "hero": {
-        "h1a": "Sistemas inteligentes",
-        "h1b": "de sombreo &",
-        "h1c": "accionamiento",
-        "sub": "Motorreductores de precisión, sistemas de pantallas de oscurecimiento y automatización del control climático para invernaderos comerciales.",
-        "ctaQuote": "Solicitar presupuesto",
-        "ctaProducts": "Explorar productos"
+        "eyebrow": "Sistemas para Invernaderos Venlo y Multitúnel",
+        "h1a": "Accionamientos",
+        "h1b": "de oscurecimiento",
+        "h1c": "y ahorro térmico",
+        "sub": "Pantallas de oscurecimiento fotoperiódico 99,9 %, pantallas térmicas aluminizadas y motorreductores IP65 de cremallera y piñón para invernaderos comerciales.",
+        "ctaQuote": "Solicitar estudio técnico",
+        "ctaProducts": "Ver los 9 sistemas"
       },
       "visual": {
-        "title": "Sistema de pantallas de oscurecimiento",
-        "sub": "Accionamiento de cremallera & piñón · IP65 · Servicio S1"
+        "title": "Pantalla térmica aluminizada y accionamiento cremallera-piñón",
+        "sub": "Oscurecimiento 99,9 % · Ahorro térmico 55–75 % · Motores 200–600 Nm IP65",
+        "imageAlt": "Interior de un invernadero comercial con pantalla térmica aluminizada automatizada y líneas de accionamiento"
       },
       "products": {
-        "h2": "Componentes de automatización diseñados para las condiciones del invernadero",
-        "intro": "Desde motores para pantallas de oscurecimiento hasta el control climático integral — cada componente se somete a pruebas de carga para trabajar en invernaderos con alta humedad y altas temperaturas.",
-        "viewProduct": "Ver producto",
-        "viewAll": "Ver el catálogo completo"
+        "h2": "Pantallas, motorreductores y control climático coordinados",
+        "intro": "Subsistemas diseñados conjuntamente para invernaderos Venlo de vidrio y estructuras multitúnel: tejidos de oscurecimiento fotoperiódico, cortinas aluminizadas, motorreductores de alto par y controladores multizona.",
+        "viewProduct": "Ver especificaciones",
+        "viewAll": "Explorar los 9 sistemas de invernadero"
       },
       "technology": {
-        "h2": "Diseñados para funcionar durante años con calor y humedad",
-        "intro": "Todos los sistemas se fabrican y se someten a pruebas de carga en nuestras instalaciones de Changzhou antes de su envío.",
+        "h2": "Diseñados para operar en alta humedad de forma continua",
+        "intro": "Cada carcasa de motor, cremallera galvanizada y laminado de pantalla resiste la condensación, los ciclos térmicos y el ambiente agrícola exigente.",
         "features": [
           {
-            "title": "Reductores de engranajes helicoidales",
-            "desc": "Engranajes helicoidales silenciosos, vida útil de 50,000 horas y carcasas selladas IP65 diseñadas para entornos de invernadero con alta humedad."
+            "title": "Reductoras IP65 en baño de aceite",
+            "desc": "Engranajes silenciosos en carcasas selladas IP65 con dobles finales de carrera rotativos y opción de potenciómetro de posición."
           },
           {
-            "title": "Control inteligente del motor",
-            "desc": "Realimentación de posición RS485/MODBUS, arranque y parada suaves y protección contra sobrecargas con rearme automático."
+            "title": "Sellado fotoperiódico del 99,9 %",
+            "desc": "Tejidos tricapa negro/blanco/aluminio para inducción floral y privación de luz con opciones ignífugas bajo norma europea."
           },
           {
-            "title": "Tejidos con certificación antimoho",
-            "desc": "Poliéster estabilizado frente a los rayos UV con laminado de aluminio para un oscurecimiento del 100%; clasificación ignífuga M2/B1."
+            "title": "Retención térmica aluminizada",
+            "desc": "Tiras de aluminio estabilizadas UV que reflejan la radiación solar excesiva de día y conservan el calor infrarrojo nocturno."
           },
           {
-            "title": "Lógica de control climático multizona",
-            "desc": "Medición integrada de temperatura, humedad y PAR con posicionamiento de ventanas de ventilación mediante control PID."
+            "title": "Integración con control climático",
+            "desc": "Señales de relé, 0–10V o RS485 MODBUS para apertura y cierre automáticos según radiación, temperatura y humedad."
           }
         ]
       },
       "why": {
-        "h2": "Un único proveedor de motores, accionamientos y controles",
-        "intro": "Además de vender motores, diseñamos soluciones completas de sombreo y accionamiento — integrables con cualquier sistema de gestión de invernaderos.",
-        "cta": "Hablar con un ingeniero",
+        "h2": "Pantallas, cremalleras y motorreductores desde un único equipo técnico",
+        "intro": "Evite motores infradimensionados o anchos de pantalla incompatibles recibiendo todo el tren de accionamiento calculado para su estructura.",
+        "cta": "Consultar con ingeniería",
         "reasons": [
           {
-            "title": "Centro de fabricación en Changzhou",
-            "desc": "Ubicados en la capital mundial de los componentes para invernaderos, con acceso directo a la mayor cadena de suministro del mundo de motores y accesorios para invernaderos."
+            "title": "Cálculo previo de par y vanos",
+            "desc": "A partir del ancho de nave, longitud y gramaje del tejido calculamos el par motor, la distancia entre piñones y el número de barras empuje-tracción."
           },
           {
-            "title": "Más de 500 proyectos entregados",
-            "desc": "Desde instalaciones de cultivo de cannabis en Norteamérica hasta proyectos agrícolas en los desiertos de Oriente Medio — nuestros motores funcionan en más de 30 países."
+            "title": "Modularidad Venlo y multitúnel",
+            "desc": "Anchos normalizados de 3,2 m, 4,0 m y 4,8 m combinados con cremalleras M4 galvanizadas en caliente y tubos de torsión."
           },
           {
-            "title": "Muestras listas en 7 días",
-            "desc": "Mecanizado CNC y bobinado de motores en nuestras propias instalaciones. Configuraciones de par y velocidad a medida con revisión técnica en un plazo de 48 horas."
+            "title": "Pruebas de carga y límites antes del embarque",
+            "desc": "Cada lote de motorreductores supera controles de par, consumo eléctrico, repetibilidad de finales de carrera y estanqueidad."
           },
           {
-            "title": "Suministro integral de sistemas",
-            "desc": "Motores, cremallera & piñón, cables, controladores y tejidos — un único proveedor, una única garantía y un único interlocutor."
+            "title": "Soporte técnico y exportación directa",
+            "desc": "Atención directa en sales@100shade.com y WhatsApp +1 (786) 408-2951 para esquemas eléctricos, repuestos y consolidación."
           }
         ]
       },
       "industries": {
-        "h2": "La confianza de los distintos sectores de invernaderos comerciales",
+        "h2": "Aplicaciones en horticultura comercial protegida",
         "items": [
-          "Cultivo de cannabis",
-          "Agricultura en zonas desérticas",
-          "Explotaciones hidropónicas",
-          "Invernaderos de investigación",
-          "Producción de hortalizas",
-          "Floricultura",
-          "Agricultura vertical",
-          "Investigación universitaria"
+          "Invernaderos Venlo de hortalizas",
+          "Floricultura de día corto (crisantemo)",
+          "Cultivos medicinales de fotoperíodo",
+          "Viveros y propagación de plántulas",
+          "Instalaciones hidropónicas de hoja",
+          "Invernaderos en climas áridos y cálidos",
+          "Multitúneles de frutos rojos y tomate",
+          "Invernaderos de investigación agrícola"
         ]
       },
       "cta": {
-        "h2": "¿Quiere automatizar su invernadero?",
-        "intro": "Indíquenos las dimensiones de su invernadero y el tipo de cultivo. Le enviaremos una propuesta completa de sombreo y accionamiento en un plazo de 48 horas.",
+        "h2": "¿Está planificando una instalación de pantallas?",
+        "intro": "Comparta el ancho de capilla, número de naves y nivel de sombreo u oscurecimiento. Recibirá una propuesta técnica coordinada en 24–48 horas.",
         "button": "Solicitar revisión técnica",
         "tel": "Tel.",
         "whatsapp": "WhatsApp",
-        "timezone": "GMT+8 (Pekín)"
+        "timezone": "Respuesta en 24 h"
       }
     },
     "productsPage": {
-      "h1a": "Componentes",
-      "h1b": "de automatización",
-      "h1c": "para invernaderos",
-      "intro": "Motores, tejidos, controladores y conjuntos de accionamiento de calidad industrial para proyectos de invernaderos comerciales en todo el mundo.",
-      "quoteButton": "Solicitar presupuesto",
+      "h1a": "Catálogo de",
+      "h1b": "Pantallas y Motores",
+      "h1c": "para Invernadero",
+      "intro": "Pantallas de oscurecimiento 99,9 %, pantallas térmicas aluminizadas, motorreductores IP65 de cremallera y piñón y controladores climáticos multizona.",
+      "quoteButton": "Cotizar",
+      "detailsButton": "Ficha técnica",
+      "featuredBadge": "Sistema Clave",
+      "filterAria": "Filtrar productos por categoría",
+      "searchPlaceholder": "Buscar par, Venlo, oscurecimiento...",
+      "emptyState": "No se encontraron componentes con el filtro actual.",
+      "resetFilter": "Restablecer filtros",
+      "categories": {
+        "all": "Todos los sistemas (9)",
+        "blackout": "Pantallas Oscurecimiento",
+        "energy-screen": "Pantallas Aluminizadas",
+        "rack-drive": "Cremallera y Piñón",
+        "motors": "Motores Tubulares",
+        "controls": "Control Climático"
+      },
       "products": [
         {
-          "name": "Motor de 24V DC para pantallas de oscurecimiento",
-          "tag": "IP65 | 60NM | Silencioso",
-          "desc": "Motor tubular interno para sistemas de pantallas de oscurecimiento y ahorro energético. Capacidad de exclusión de luz del 100%. Resistencia calefactora anticondensación.",
+          "name": "Pantalla de Oscurecimiento Fotoperiódico 99,9 %",
+          "tag": "99,9 % OSCURECIMIENTO | 3 CAPAS | OPCIÓN FR",
+          "desc": "Pantalla tricapa negro/blanco/aluminizada para privación de luz en cultivos de fotoperíodo, con cierre estanco y hasta 70 % de ahorro térmico.",
+          "imageAlt": "Pantalla automatizada de oscurecimiento fotoperiódico 99,9 % en invernadero comercial",
+          "seoTitle": "Pantalla de Oscurecimiento 99,9 % Invernadero | 100shade",
+          "seoDescription": "Pantalla de oscurecimiento fotoperiódico 99,9 % para invernaderos comerciales. Tejido tricapa negro/blanco/aluminio, opción ignífuga B1/NTA 8825.",
           "feat": [
             {
-              "l": "Par",
-              "v": "60NM"
+              "l": "Bloqueo luz",
+              "v": "99,9 %"
+            },
+            {
+              "l": "Ahorro térmico",
+              "v": "Hasta 70 %"
+            },
+            {
+              "l": "Ancho",
+              "v": "3,2–5,3 m"
+            },
+            {
+              "l": "Ignífuga",
+              "v": "B1 / NTA 8825"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Nivel de oscurecimiento",
+              "v": "99,9 % (grado fotoperiódico)"
+            },
+            {
+              "l": "Estructura del tejido",
+              "v": "Poliéster tricapa negro / blanco / aluminizado"
+            },
+            {
+              "l": "Gramaje",
+              "v": "195 – 285 g/m2 según proyecto"
+            },
+            {
+              "l": "Ahorro energético nocturno",
+              "v": "65 % – 70 % de retención térmica"
+            },
+            {
+              "l": "Anchos estándar",
+              "v": "3,2 m, 4,0 m, 4,3 m, 4,8 m, 5,3 m"
+            },
+            {
+              "l": "Comportamiento al fuego",
+              "v": "Estándar o ignífugo (DIN 4102 B1 / NTA 8825 opción)"
+            },
+            {
+              "l": "Tipo de arrastre",
+              "v": "Empuje-tracción cremallera o suspensión por hilos"
+            },
+            {
+              "l": "Humedad admisible",
+              "v": "Hasta 95 % HR con opción de drenaje de condensación"
+            }
+          ],
+          "applications": [
+            "Floricultura de día corto (crisantemo, flor de Pascua, kalanchoe)",
+            "Cultivos medicinales con control estricto de horas de oscuridad",
+            "Sistemas dobles en invernaderos Venlo combinando oscurecimiento y reflexión solar",
+            "Compartimentos de investigación fotoperiódica y mejora vegetal"
+          ],
+          "integrationNotes": "Para lograr un sellado real del 99,9 %, combine el tejido con perfiles frontales de aluminio, faldones laterales bloqueadores de luz y cortinas en los testeros."
+        },
+        {
+          "name": "Pantalla Térmica Aluminizada Ahorro Energético",
+          "tag": "55–75 % AHORRO | VENLO | ESTABLE UV",
+          "desc": "Pantalla de tiras de aluminio reflectante para invernaderos Venlo y multitúnel que reduce el gasto invernal en calefacción y evita el estrés térmico estival.",
+          "imageAlt": "Pantalla térmica aluminizada instalada en el techo interior de un invernadero comercial",
+          "seoTitle": "Pantalla Térmica Aluminizada Invernadero Venlo | 100shade",
+          "seoDescription": "Pantalla térmica aluminizada para invernaderos Venlo y multitúnel. Ahorre 55–75 % de calefacción nocturna con sombreo diurno del 50–75 %.",
+          "feat": [
+            {
+              "l": "Ahorro térmico",
+              "v": "55–75 %"
+            },
+            {
+              "l": "Sombreo",
+              "v": "50 / 65 / 75 %"
+            },
+            {
+              "l": "Capilla",
+              "v": "3,2–4,8 m"
+            },
+            {
+              "l": "Temperatura",
+              "v": "-20 a +70 °C"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Ahorro térmico nocturno",
+              "v": "55 % – 75 % (estructura cerrada)"
+            },
+            {
+              "l": "Opciones de sombreo",
+              "v": "50 %, 65 %, 75 % directo o difuso"
+            },
+            {
+              "l": "Composición",
+              "v": "Tiras de PE transparente estabilizado UV y aluminio"
+            },
+            {
+              "l": "Permeabilidad al vapor",
+              "v": "Tejido abierto transpirable o cerrado térmico"
+            },
+            {
+              "l": "Anchos Venlo estándar",
+              "v": "3,2 m, 4,0 m, 4,5 m, 4,8 m"
+            },
+            {
+              "l": "Protección UV",
+              "v": "Aditivos UV de larga duración para múltiples campañas"
+            },
+            {
+              "l": "Suspensión",
+              "v": "Ganchos deslizantes, hilos de poliéster o cremallera"
+            },
+            {
+              "l": "Ignífugo",
+              "v": "Versión ignífuga disponible para seguros agrícolas"
+            }
+          ],
+          "applications": [
+            "Invernaderos Venlo de tomate, pimiento, pepino y flor cortada",
+            "Invernaderos multitúnel de película o policarbonato con calefacción invernal",
+            "Instalaciones de doble pantalla (sombreo superior + pantalla térmica inferior)",
+            "Semilleros que requieren luz difusa homogénea y temperatura estable"
+          ],
+          "integrationNotes": "Seleccione estructura abierta cuando necesite evacuar humedad durante el día, o tiras cerradas para maximizar la retención de calor infrarrojo nocturno."
+        },
+        {
+          "name": "Motorreductor Cremallera y Piñón Venlo",
+          "tag": "200–600 NM | 380V 3F | IP65",
+          "desc": "Motorreductor trifásico de alto par diseñado para líneas empuje-tracción de cremallera y piñón en pantallas térmicas y de oscurecimiento de gran luz.",
+          "imageAlt": "Motorreductor trifásico IP65 de cremallera y piñón para pantallas de invernadero",
+          "seoTitle": "Motorreductor Cremallera Invernadero 200–600 Nm | 100shade",
+          "seoDescription": "Motorreductor trifásico IP65 de 200–600 Nm para accionamientos de cremallera y piñón en invernaderos Venlo. Finales de carrera dobles, 3–5 rpm.",
+          "feat": [
+            {
+              "l": "Par motor",
+              "v": "200–600 Nm"
+            },
+            {
+              "l": "Tensión",
+              "v": "380–415V 3F"
+            },
+            {
+              "l": "Velocidad",
+              "v": "3,0–5,0 rpm"
+            },
+            {
+              "l": "Protección",
+              "v": "IP65"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Par nominal de salida",
+              "v": "Modelos de 200 Nm / 450 Nm / 600 Nm"
+            },
+            {
+              "l": "Alimentación",
+              "v": "380–415V trifásico, 50/60 Hz (opción 230V)"
+            },
+            {
+              "l": "Velocidad de salida",
+              "v": "3,0 – 5,0 rpm para cierre preciso"
+            },
+            {
+              "l": "Finales de carrera",
+              "v": "Doble fin de carrera rotativo operativo y de seguridad"
+            },
+            {
+              "l": "Realimentación de posición",
+              "v": "Potenciómetro 10 kOhm o encoder RS485 opcional"
+            },
+            {
+              "l": "Carcasa y lubricación",
+              "v": "Carcasa IP65 sellada, baño de aceite de larga duración"
+            },
+            {
+              "l": "Longitud máx. de eje",
+              "v": "Hasta 100 m de línea empuje-tracción (según cálculo)"
+            },
+            {
+              "l": "Temperatura ambiente",
+              "v": "-20 °C a +60 °C, hasta 95 % HR"
+            }
+          ],
+          "applications": [
+            "Accionamiento principal de pantallas térmicas y de sombreo en bloques Venlo",
+            "Sistemas pesados de oscurecimiento tricapa de múltiples capillas",
+            "Accionamientos de ventilación cenital por cremallera y piñón",
+            "Repuestos directos para renovación de líneas de pantallas comerciales"
+          ],
+          "integrationNotes": "Instale el motorreductor centrado en el eje principal con acoplamientos de cadena para equilibrar la torsión a lo largo de todas las naves."
+        },
+        {
+          "name": "Motor de Pantalla de Oscurecimiento 24V DC",
+          "tag": "IP65 | 60 NM | SILENCIOSO",
+          "desc": "Motor tubular interno de 24V DC y 60 Nm para pantallas de oscurecimiento y ahorro energético en naves compactas con protección estanca IP65.",
+          "imageAlt": "Motor eléctrico 24V DC IP65 para pantalla de oscurecimiento de invernadero",
+          "seoTitle": "Motor 24V DC Pantalla Oscurecimiento 60 Nm IP65 | 100shade",
+          "seoDescription": "Motor silencioso 24V DC de 60 Nm e IP65 para pantallas de oscurecimiento en invernaderos de hasta 50 m. Finales de carrera integrados y opción MODBUS.",
+          "feat": [
+            {
+              "l": "Par motor",
+              "v": "60 Nm"
             },
             {
               "l": "Tensión",
@@ -222,87 +450,227 @@
             },
             {
               "l": "Velocidad",
-              "v": "3.5 RPM"
+              "v": "3,5 rpm"
             },
             {
-              "l": "Grado de protección IP",
+              "l": "Protección",
               "v": "IP65"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Par nominal",
+              "v": "60 Nm"
+            },
+            {
+              "l": "Alimentación",
+              "v": "24V DC muy baja tensión de seguridad"
+            },
+            {
+              "l": "Velocidad",
+              "v": "3,5 rpm"
+            },
+            {
+              "l": "Protección",
+              "v": "IP65 para ambientes húmedos de invernadero"
+            },
+            {
+              "l": "Control de carrera",
+              "v": "Interruptores de fin de carrera integrados"
+            },
+            {
+              "l": "Interfaz de mando",
+              "v": "Relé de contacto seco / opción MODBUS RS485"
+            }
+          ],
+          "applications": [
+            "Kits de privación de luz en túneles y naves individuales de hasta 50 m",
+            "Invernaderos de investigación con mando silencioso en 24V DC",
+            "Pantallas horizontales donde no hay acometida trifásica"
+          ],
+          "integrationNotes": "Dimensione la fuente de 24V DC en carril DIN considerando la corriente de arranque simultáneo de todos los motores de la zona."
         },
         {
-          "name": "Motorreductor trifásico de 200NM",
-          "tag": "380V | 200NM | Industrial",
-          "desc": "Motor de accionamiento de cremallera & piñón para servicio pesado en sistemas de ventilación y sombreo de grandes invernaderos comerciales.",
+          "name": "Motorreductor Trifásico 200 Nm",
+          "tag": "380V | 200 NM | SERVICIO S1",
+          "desc": "Motorreductor trifásico robusto de 200 Nm para ventilación cenital, accionamientos de cremallera y piñón y pantallas comerciales de luz media.",
+          "imageAlt": "Motorreductor trifásico de 200 Nm para ventilación y sombreo de invernaderos",
+          "seoTitle": "Motorreductor Trifásico 200 Nm Invernadero IP65 | 100shade",
+          "seoDescription": "Motorreductor industrial 380V trifásico de 200 Nm para ventilación y pantallas de invernadero. Servicio S1, protección IP65, relación 1:800.",
           "feat": [
             {
-              "l": "Par",
-              "v": "200NM"
+              "l": "Par motor",
+              "v": "200 Nm"
             },
             {
               "l": "Potencia",
-              "v": "0.75kW"
+              "v": "0,75 kW"
+            },
+            {
+              "l": "Relación",
+              "v": "1:800"
+            },
+            {
+              "l": "Servicio",
+              "v": "S1 Continuo"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Par nominal",
+              "v": "200 Nm"
+            },
+            {
+              "l": "Potencia",
+              "v": "0,75 kW, 380V trifásico 50/60 Hz"
             },
             {
               "l": "Relación de reducción",
               "v": "1:800"
             },
             {
-              "l": "Servicio",
-              "v": "S1 continuo"
+              "l": "Régimen de servicio",
+              "v": "S1 continuo / ciclos frecuentes de ventilación"
+            },
+            {
+              "l": "Protección",
+              "v": "Carcasa sellada IP65"
+            },
+            {
+              "l": "Finales de carrera",
+              "v": "Doble leva ajustable incorporada"
             }
-          ]
+          ],
+          "applications": [
+            "Sistemas comerciales de sombreo por cremallera de ancho medio",
+            "Ventilación cenital continua en invernaderos de vidrio y policarbonato",
+            "Ventanas laterales accionadas por cremallera en zonas ventosas"
+          ],
+          "integrationNotes": "Confirme el diámetro del tubo de torsión (1 pulgada o 1,25 pulgadas galvanizado) antes de solicitar los acoplamientos de eje."
         },
         {
-          "name": "Motor para enrollado lateral",
-          "tag": "120NM | Final de carrera | Silencioso",
-          "desc": "Motor tubular con finales de carrera mecánicos integrados para sistemas de enrollado lateral de invernaderos.",
+          "name": "Motor Enrollador Lateral 120 Nm",
+          "tag": "120 NM | FIN DE CARRERA | SILENCIOSO",
+          "desc": "Motor enrollador de alto par con finales de carrera mecánicos integrados para ventilación lateral de película y paredes de oscurecimiento.",
+          "imageAlt": "Motor eléctrico enrollador lateral de 120 Nm para ventilación de invernaderos",
+          "seoTitle": "Motor Enrollador Lateral 120 Nm Invernadero | 100shade",
+          "seoDescription": "Motor enrollador IP65 de 120 Nm con finales de carrera mecánicos para ventilación lateral y cortinas de oscurecimiento en invernaderos.",
           "feat": [
             {
-              "l": "Par",
-              "v": "120NM"
+              "l": "Par motor",
+              "v": "120 Nm"
             },
             {
               "l": "Velocidad",
-              "v": "12 RPM"
+              "v": "12 rpm"
             },
             {
               "l": "Ruido",
-              "v": "<45dB"
+              "v": "<45 dB"
             },
             {
               "l": "Tubo",
-              "v": "60mm"
+              "v": "25–60 mm"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Par nominal",
+              "v": "120 Nm"
+            },
+            {
+              "l": "Velocidad de salida",
+              "v": "12 rpm"
+            },
+            {
+              "l": "Nivel sonoro",
+              "v": "<45 dB"
+            },
+            {
+              "l": "Compatibilidad de tubo",
+              "v": "Tubo galvanizado de 25 mm a 60 mm"
+            },
+            {
+              "l": "Carrera de fin de carrera",
+              "v": "Hasta 40 vueltas con ajuste preciso"
+            },
+            {
+              "l": "Protección",
+              "v": "Cuerpo fundido estanco IP65"
+            }
+          ],
+          "applications": [
+            "Ventilación lateral enrollable de película hasta 100 m de longitud",
+            "Cierres perimetrales enrollables en túneles de privación de luz",
+            "Ventilación natural en cumbreras y testeros"
+          ],
+          "integrationNotes": "Instale siempre con tubo guía telescópico para evitar la torsión del eje enrollador durante toda la carrera vertical."
         },
         {
-          "name": "Tejido para pantallas de oscurecimiento",
-          "tag": "100% OSCURECIMIENTO | UV | IGNÍFUGO",
-          "desc": "Tejido de poliéster laminado con aluminio. Certificación ignífuga M2/B1. Antimoho y estabilizado frente a los rayos UV.",
+          "name": "Rollos de Tejido de Oscurecimiento y Malla",
+          "tag": "ESTABLE UV | ROLLO A MEDIDA | OPCIÓN FR",
+          "desc": "Rollos comerciales de lámina de oscurecimiento negro/blanco y malla de sombreo HDPE estabilizada UV para cubiertas, testeros y laterales.",
+          "imageAlt": "Rollos industriales de malla de sombreo y tejido de oscurecimiento para invernadero",
+          "seoTitle": "Malla de Sombreo y Tejido Oscurecimiento Agrícola | 100shade",
+          "seoDescription": "Rollos de tejido de oscurecimiento y malla de sombreo HDPE con protección UV para invernaderos comerciales. Anchos a medida y opciones ignífugas.",
           "feat": [
             {
               "l": "Material",
-              "v": "PET+AL"
+              "v": "PET+AL / HDPE"
             },
             {
               "l": "Oscurecimiento",
-              "v": "100%"
+              "v": "Hasta 100 %"
             },
             {
-              "l": "Clasificación ignífuga",
-              "v": "M2/B1"
+              "l": "Tratamiento",
+              "v": "Estable UV"
             },
             {
-              "l": "Garantía",
-              "v": "10 años"
+              "l": "Formato",
+              "v": "Rollos proyecto"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Materiales disponibles",
+              "v": "Laminado PET+Al / PE negro-blanco / HDPE tejido"
+            },
+            {
+              "l": "Grado de sombreo",
+              "v": "30 % – 90 % malla; 99,9–100 % oscurecimiento"
+            },
+            {
+              "l": "Estabilización UV",
+              "v": "Formulación polimérica resistente a radiación UV"
+            },
+            {
+              "l": "Formato de entrega",
+              "v": "Corte al ancho de nave con orillos reforzados"
+            },
+            {
+              "l": "Opción ignífuga",
+              "v": "Grados ignífugos DIN 4102 B1 / M2 bajo pedido"
+            },
+            {
+              "l": "Zona de uso",
+              "v": "Cubierta exterior, pantalla interior o testeros"
+            }
+          ],
+          "applications": [
+            "Estructuras exteriores de sombreo en climas mediterráneos y cálidos",
+            "Cortinas internas de partición y bloqueo de luz en testeros",
+            "Viveros de sombra y mesas de aclimatación exterior"
+          ],
+          "integrationNotes": "Indique si la instalación será interior o exterior (viento y UV) para adecuar el refuerzo lateral y la porosidad del tejido."
         },
         {
-          "name": "Controlador climático multizona",
-          "tag": "IoT | MODBUS | Nube",
-          "desc": "Controlador climático integral para invernaderos con medición de temperatura, humedad, CO2 y radiación PAR. Control de posición PID.",
+          "name": "Controlador Climático Multizona MODBUS",
+          "tag": "16 ZONAS | MODBUS RS485 | PID",
+          "desc": "Cuadro eléctrico de control climático que coordina ciclos de oscurecimiento, pantallas térmicas y ventanas mediante sensores de temperatura, HR, CO2 y PAR.",
+          "imageAlt": "Cuadro de control climático industrial multizona para invernaderos comerciales",
+          "seoTitle": "Controlador Climático Multizona Invernadero | 100shade",
+          "seoDescription": "Controlador climático MODBUS RS485 de 16 zonas para pantallas de oscurecimiento, pantallas térmicas y ventilación con sensores de Temp, HR, CO2 y PAR.",
           "feat": [
             {
               "l": "Zonas",
@@ -314,18 +682,53 @@
             },
             {
               "l": "Sensores",
-              "v": "Temperatura+humedad relativa+CO2"
+              "v": "Temp+HR+CO2+PAR"
             },
             {
-              "l": "Nube",
-              "v": "Web + Aplicación"
+              "l": "Acceso",
+              "v": "HMI + Web"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Zonas controladas",
+              "v": "De 4 a 16 compartimentos independientes"
+            },
+            {
+              "l": "Bus de comunicación",
+              "v": "RS485 MODBUS RTU + enlace Ethernet SCADA"
+            },
+            {
+              "l": "Entradas de sensor",
+              "v": "Temperatura, humedad relativa, CO2, radiación PAR, viento/lluvia"
+            },
+            {
+              "l": "Lógica de pantallas",
+              "v": "Temporizador fotoperiódico + consigna solar y térmica"
+            },
+            {
+              "l": "Mando manual",
+              "v": "Selectores Manual-0-Automático en puerta frontal"
+            },
+            {
+              "l": "Armario",
+              "v": "Envolvente metálica IP54 pintada al polvo"
+            }
+          ],
+          "applications": [
+            "Ciclos coordinados de oscurecimiento y deshumidificación en varias naves",
+            "Sombreo automático por radiación solar y cierre térmico nocturno",
+            "Mando centralizado de motores, ventiladores y ventanas cenitales"
+          ],
+          "integrationNotes": "Se recomienda incluir estación meteorológica exterior (viento, lluvia y radiación) para cierre automático de seguridad ante tormentas."
         },
         {
-          "name": "Conjunto de cremallera & piñón",
-          "tag": "Galvanizado | Tramos de 2M",
-          "desc": "Cremallera de acero galvanizado en caliente y piñón compatible para sistemas de accionamiento de ventilación y sombreo.",
+          "name": "Conjunto de Cremallera y Piñón Galvanizado",
+          "tag": "GALV. CALIENTE | M4 | 2000 MM",
+          "desc": "Cremallera de acero galvanizado en caliente (módulo M4) con caja de piñón endurecido de 20 dientes para pantallas empuje-tracción y ventilación cenital.",
+          "imageAlt": "Conjunto galvanizado en caliente de cremallera y piñón M4 para invernadero",
+          "seoTitle": "Cremallera y Piñón Galvanizado Invernadero M4 | 100shade",
+          "seoDescription": "Cremallera y piñón M4 en acero galvanizado en caliente (2000 mm) para pantallas de sombreo y ventilación de invernaderos Venlo y multitúnel.",
           "feat": [
             {
               "l": "Material",
@@ -337,138 +740,243 @@
             },
             {
               "l": "Longitud",
-              "v": "2000mm"
+              "v": "2000 mm"
             },
             {
               "l": "Piñón",
               "v": "20 dientes"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Material y acabado",
+              "v": "Acero laminado en frío, galvanizado en caliente"
+            },
+            {
+              "l": "Módulo de dentado",
+              "v": "M4 estándar de invernadero comercial"
+            },
+            {
+              "l": "Longitud estándar",
+              "v": "2000 mm (opciones a medida de 1200–4000 mm)"
+            },
+            {
+              "l": "Caja de piñón",
+              "v": "Piñón endurecido de 20 dientes en soporte anticorrosión"
+            },
+            {
+              "l": "Alojamiento de eje",
+              "v": "Tubo motriz de 32 mm / 33,7 mm (1\") o 42 mm"
+            },
+            {
+              "l": "Uso",
+              "v": "Barras empuje-tracción de pantallas y ventanas cenitales"
+            }
+          ],
+          "applications": [
+            "Líneas horizontales empuje-tracción para pantallas aluminizadas y de oscurecimiento",
+            "Mecanismos continuos de apertura de ventanas Venlo",
+            "Kits de repuesto para mantenimiento de invernaderos comerciales"
+          ],
+          "integrationNotes": "Distribuya los conjuntos de cremallera y piñón cada 3,2 m a 4,8 m alineados con las cerchas para evitar pandeo en las barras de empuje."
         }
-      ]
+      ],
+      "specTable": {
+        "h2": "Matriz de Selección: Pantallas y Accionamientos",
+        "intro": "Adapte el tejido de pantalla y el par motor a la geometría de su invernadero Venlo o multitúnel. Realizamos cálculos personalizados para naves superiores a 60 m.",
+        "cols": [
+          "Sistema / Componente",
+          "Prestación clave",
+          "Estructura / Tensión",
+          "Grado / Opción",
+          "Aplicación recomendada"
+        ],
+        "rows": [
+          {
+            "slug": "photoperiod-blackout-screen-999",
+            "product": "Pantalla Oscurecimiento 99,9 %",
+            "torque": "99,9 % bloqueo luz",
+            "voltage": "3 capas PET/Al",
+            "ip": "Opción FR B1/NTA 8825",
+            "bestFor": "Floricultura de día corto y cultivos fotoperiódicos"
+          },
+          {
+            "slug": "aluminized-energy-climate-screen",
+            "product": "Pantalla Térmica Aluminizada",
+            "torque": "55–75 % ahorro",
+            "voltage": "PE UV + tiras Al",
+            "ip": "50 / 65 / 75 % sombreo",
+            "bestFor": "Reducción de calefacción en Venlo y multitúnel"
+          },
+          {
+            "slug": "rack-pinion-drive-gearmotor-600nm",
+            "product": "Motorreductor Cremallera Venlo",
+            "torque": "200–600 Nm",
+            "voltage": "380–415V trifásico",
+            "ip": "IP65",
+            "bestFor": "Líneas amplias empuje-tracción en bloques Venlo"
+          },
+          {
+            "slug": "blackout-screen-motor-24v",
+            "product": "Motor Oscurecimiento 24V DC",
+            "torque": "60 Nm",
+            "voltage": "24V DC",
+            "ip": "IP65",
+            "bestFor": "Pantallas de oscurecimiento en naves de hasta 50 m"
+          },
+          {
+            "slug": "three-phase-gear-motor-200nm",
+            "product": "Motorreductor Trifásico 200 Nm",
+            "torque": "200 Nm",
+            "voltage": "380V trifásico",
+            "ip": "IP65",
+            "bestFor": "Sombreo de luz media y ventilación cenital continua"
+          },
+          {
+            "slug": "rollup-sidewall-motor-120nm",
+            "product": "Motor Enrollador Lateral",
+            "torque": "120 Nm",
+            "voltage": "24V DC / 230V",
+            "ip": "IP65",
+            "bestFor": "Ventilación lateral de película y paredes de oscurecimiento"
+          }
+        ]
+      }
+    },
+    "productDetail": {
+      "requestQuote": "Solicitar oferta de proyecto",
+      "whatsappEngineer": "WhatsApp Ingeniería",
+      "specsHeading": "Especificaciones técnicas",
+      "applicationsHeading": "Aplicaciones en invernaderos comerciales",
+      "integrationHeading": "Guía de dimensionamiento e integración",
+      "relatedHeading": "Componentes relacionados",
+      "backToCatalog": "Todos los productos"
     },
     "aboutPage": {
-      "h1a": "Excelencia",
-      "h1b": "en automatización",
-      "h1c": "de invernaderos",
-      "intro": "Con sede en Changzhou — la capital mundial de los componentes para invernaderos. Más de 12 años fabricando motores de precisión para proyectos de invernaderos comerciales en todo el mundo.",
+      "h1a": "Ingeniería en",
+      "h1b": "Sombreo y Motores",
+      "h1c": "para Invernaderos",
+      "intro": "Proveedor B2B especializado en pantallas de oscurecimiento fotoperiódico 99,9 %, pantallas térmicas aluminizadas y accionamientos IP65 de cremallera y piñón.",
       "tech": {
-        "h2a": "Changzhou",
-        "h2b": "Centro",
-        "h2c": " de producción",
-        "intro": "Nuestras instalaciones de 30,000 metros cuadrados albergan todo el proceso de producción de motores — desde el bobinado de hilo de cobre hasta el montaje final y las pruebas de carga.",
+        "h2a": "Ingeniería coordinada de",
+        "h2b": "Pantallas y",
+        "h2c": "Accionamientos",
+        "intro": "Desde el polo industrial de componentes de invernadero en Changzhou coordinamos el cálculo de par, los conjuntos galvanizados de cremallera y piñón y el corte a medida de pantallas en una sola lista de materiales.",
         "capabilities": [
-          "Mecanizado CNC",
-          "Línea de bobinado de motores",
-          "Tallado de engranajes por fresa madre",
-          "Línea de montaje",
-          "Banco de pruebas de carga",
-          "Cámara de ensayos IP",
-          "Sala de ensayos acústicos",
-          "Laboratorio de calidad"
+          "Cálculo de par y anchos de nave",
+          "Corte de pantallas a medida",
+          "Ensayo de carga en reductoras IP65",
+          "Calibración de dobles finales de carrera",
+          "Cremalleras M4 galvanizadas en caliente",
+          "Esquemas para ordenadores climáticos",
+          "Cuadros de control MODBUS RS485",
+          "Consolidación de exportación y repuestos"
         ],
-        "factoryAlt": "Instalación de producción de invernadero comercial bajo una malla de sombreo"
+        "factoryAlt": "Interior de un invernadero comercial Venlo de vidrio equipado con pantalla térmica automatizada"
       },
       "solutions": {
-        "h2": "Un único proveedor para todos los sistemas",
+        "h2": "Subsistemas coordinados para proyectos de invernadero",
         "items": [
           {
-            "title": "Motores & accionamientos de sombreo",
-            "desc": "Motores de 24V DC para pantallas de oscurecimiento, motorreductores trifásicos de 200NM y conjuntos de cremallera & piñón. Grado de protección IP65 para entornos de invernadero."
+            "title": "Pantallas de Oscurecimiento y Térmicas",
+            "desc": "Tejidos fotoperiódicos 99,9 % y pantallas térmicas aluminizadas en anchos Venlo de 3,2 m, 4,0 m y 4,8 m."
           },
           {
-            "title": "Tejidos & materiales para pantallas",
-            "desc": "Tejidos de PET laminados con aluminio para un oscurecimiento del 100%. Estabilizados frente a los rayos UV, con certificación ignífuga M2/B1 y tratamiento antimoho. Garantía de 10 años."
+            "title": "Accionamientos Cremallera y Tubulares",
+            "desc": "Motorreductores Venlo de 200–600 Nm, motores 24V DC de 60 Nm, enrolladores de 120 Nm y cremalleras M4 galvanizadas."
           },
           {
-            "title": "Controladores climáticos & IoT",
-            "desc": "Automatización multizona con MODBUS RS485. Control PID de ventilación. Panel de control en la nube con medición de temperatura, humedad, CO2 y radiación PAR."
+            "title": "Control Climático e Integración",
+            "desc": "Cuadros multizona MODBUS RS485 e interfaces relé/0–10V compatibles con Priva, Hoogendoorn, Ridder y Argus."
           }
         ]
       },
       "faq": {
-        "h2a": "Sombreo de invernaderos",
-        "h2b": "Preguntas frecuentes",
+        "h2a": "Preguntas",
+        "h2b": "técnicas",
         "items": [
           {
-            "q": "¿Qué diferencia hay entre un motor para pantallas de oscurecimiento y un motor de enrollado estándar?",
-            "a": "Los motores para pantallas de oscurecimiento requieren un mayor par (60NM+) y un control preciso de la posición, ya que el tejido de la pantalla es más pesado (200-300g/m2 con laminado de aluminio) y debe garantizar una estanqueidad a la luz del 100%. Nuestros motores de oscurecimiento incorporan finales de carrera, arranque y parada suaves para evitar desgarros del tejido y realimentación MODBUS opcional para su integración con el controlador climático. Los motores de enrollado estándar (60-120NM) están diseñados para la ventilación lateral y las pantallas de sombreo más ligeras."
+            "q": "¿Cuál es la diferencia entre una pantalla de oscurecimiento y una pantalla térmica aluminizada?",
+            "a": "La pantalla de oscurecimiento emplea un laminado opaco tricapa negro/blanco/aluminio para lograr 99,9 % de bloqueo de luz en cultivos de fotoperíodo. La pantalla térmica aluminizada combina tiras reflectantes y transparentes para ofrecer 50–75 % de sombreo diurno y 55–75 % de ahorro de calefacción nocturna."
           },
           {
-            "q": "¿Cuánto suelen durar los motorreductores para invernaderos?",
-            "a": "Los motores VERDANT están diseñados para más de 50,000 horas de funcionamiento — equivalentes a más de 10 años en un invernadero comercial típico. Los factores clave de su durabilidad son: carcasa sellada IP65 (evita la entrada de humedad), engranajes helicoidales (menor fricción que los reductores de tornillo sin fin) y protección térmica contra sobrecargas con rearme automático. Todos los motores se someten a pruebas de carga continua durante 72 horas antes del envío."
+            "q": "¿Cómo dimensionan un motorreductor de cremallera y piñón para un invernadero Venlo?",
+            "a": "Calculamos el par total en el eje según el ancho de capilla (3,2–4,8 m), la carrera de tracción, el gramaje del tejido, las naves accionadas simultáneamente y el margen por fricción. Los módulos pequeños utilizan 200 Nm; los bloques amplios suelen requerir 450 o 600 Nm."
           },
           {
-            "q": "¿Sus sistemas pueden funcionar en las condiciones de los invernaderos desérticos?",
-            "a": "Sí. Nuestros motores están diseñados para funcionar a temperaturas ambiente de -20°C a +70°C. Para proyectos de invernaderos en los desiertos de Oriente Medio, especificamos grasa para altas temperaturas, cubiertas de cable reforzadas y estabilizadas frente a los rayos UV y carcasas estancas al polvo. Nuestros tejidos de oscurecimiento incorporan un laminado de lámina de aluminio que refleja más del 95% de la radiación solar — fundamental para el control climático en zonas desérticas."
+            "q": "¿Soportan sus sistemas ambientes muy húmedos o invernaderos en zonas desérticas?",
+            "a": "Sí. Las carcasas de los motores cuentan con sellado IP65 frente a condensación, y las caras exteriores aluminizadas reflejan la radiación intensa. Para cultivos con alta humedad, las pantallas abiertas o las secuencias de ventilación evitan el goteo."
           },
           {
-            "q": "¿Ofrecen asistencia de instalación para proyectos de invernaderos en el extranjero?",
-            "a": "Con cada pedido proporcionamos manuales completos de instalación, esquemas de cableado y planos de distribución CAD. Para grandes proyectos comerciales (más de 20 motores), podemos organizar asistencia presencial para la puesta en marcha a través de nuestra red de colaboradores. Todos los pedidos cuentan con asistencia remota por vídeo. Nuestro equipo de ingeniería habla inglés y puede guiar a su equipo local de instalación mediante videollamada durante su horario laboral."
+            "q": "¿Entregan esquemas de cableado y listas de materiales para instaladores internacionales?",
+            "a": "Sí. Cada oferta incluye una lista completa de materiales (motores, cremalleras, piñones, acoplamientos y rollos de pantalla) junto con esquemas de conexión, ajuste de finales de carrera y asistencia remota por vídeo."
           },
           {
-            "q": "¿Por qué Changzhou es una ubicación idónea para fabricar componentes de invernaderos?",
-            "a": "Changzhou (provincia de Jiangsu) es la mayor concentración industrial del mundo de motores, reductores y tejidos para pantallas de invernaderos — suministra más del 70% de los componentes de automatización de invernaderos a nivel mundial. Nuestra ubicación nos permite acceder directamente a las instalaciones de bobinado de motores, los talleres de tallado de engranajes por fresa madre CNC y las líneas de recubrimiento de tejidos más avanzados del mundo, con cadenas de suministro considerablemente más cortas y costes inferiores a los de los fabricantes europeos."
+            "q": "¿Se integran los motores VERDANT con ordenadores Priva, Hoogendoorn o Ridder?",
+            "a": "Sí. Nuestros motorreductores admiten mando estándar por contacto seco con finales de carrera mecánicos operativos y de seguridad, más potenciómetro opcional de 10 kOhm o módulo RS485 MODBUS."
           }
         ]
       }
     },
     "contactPage": {
-      "thankH1a": "¡Muchas",
-      "thankH1b": "gracias!",
-      "thankIntro": "Nuestro equipo de ingeniería responderá en un plazo de 24 horas.",
+      "thankH1a": "Consulta",
+      "thankH1b": "recibida",
+      "thankIntro": "Nuestro equipo de ingeniería revisará las dimensiones de su proyecto y responderá en un plazo de 24–48 horas.",
       "refPrefix": "REF:",
-      "h1a": "Solicite un",
-      "h1b": "presupuesto",
-      "intro": "Cuéntenos su proyecto de invernadero. Nuestros ingenieros le facilitarán especificaciones, precios y plazos de entrega en un plazo de 24-48 horas.",
+      "h1a": "Solicitar",
+      "h1b": "presupuesto técnico",
+      "intro": "Indíquenos las medidas de su invernadero, el número de naves y el tipo de pantalla u oscurecimiento. Enviaremos una propuesta coordinada en 24–48 horas.",
       "form": {
         "nameLabel": "Nombre *",
-        "namePlaceholder": "Nombre completo",
-        "emailLabel": "Correo electrónico *",
-        "emailPlaceholder": "correo@empresa.com",
-        "companyLabel": "Empresa",
-        "companyPlaceholder": "Nombre de la empresa",
-        "phoneLabel": "Teléfono",
-        "phonePlaceholder": "+1 (555) 000-0000",
-        "messageLabel": "Detalles del proyecto *",
-        "messagePlaceholder": "Dimensiones del invernadero, tipo de cultivo, zona climática, alcance de la automatización requerida...",
-        "submit": "Enviar consulta"
+        "namePlaceholder": "Su nombre completo",
+        "emailLabel": "Correo profesional *",
+        "emailPlaceholder": "nombre@empresa.com",
+        "companyLabel": "Empresa / Productor",
+        "companyPlaceholder": "Constructor de invernaderos o explotación",
+        "phoneLabel": "Teléfono / WhatsApp",
+        "phonePlaceholder": "+1 (786) 408-2951",
+        "productLabel": "Sistema de interés",
+        "productPlaceholder": "Seleccione una pantalla, motor o sistema completo (opcional)",
+        "messageLabel": "Dimensiones y requisitos del proyecto *",
+        "messagePlaceholder": "Ejemplo: capillas Venlo de 4,0 m x 6 naves x 80 m de largo, oscurecimiento 99,9 % + pantalla térmica aluminizada, 380V trifásico...",
+        "validationHint": "Por favor, complete los campos obligatorios con un correo válido y los datos de su proyecto.",
+        "submit": "Enviar consulta técnica"
       },
-      "direct": "Contacto directo",
-      "hq": "Sede central en Changzhou",
-      "whatsappTitle": "Chat por WhatsApp",
-      "whatsappSub": "Respuesta inmediata en horario laboral",
+      "direct": "Contacto directo ingeniería",
+      "hq": "Centro de suministro y exportación",
+      "whatsappTitle": "Chat técnico por WhatsApp",
+      "whatsappSub": "Respuesta directa para cálculo y muestras",
       "lines": {
         "items": [
           {
-            "title": "Motores de sombreo",
-            "desc": "De 24V DC a 380V trifásicos. De 60NM a 200NM. Sellado IP65 para entornos de invernadero con alta humedad."
+            "title": "Pantallas de Oscurecimiento y Térmicas",
+            "desc": "Oscurecimiento fotoperiódico 99,9 % y pantallas térmicas aluminizadas (55–75 % de ahorro) en anchos Venlo."
           },
           {
-            "title": "Componentes de accionamiento",
-            "desc": "Conjuntos de cremallera & piñón, finales de carrera y sistemas de cables. Acero galvanizado y diseño modular."
+            "title": "Accionamientos de Cremallera y Motores",
+            "desc": "Motorreductores IP65 de 200–600 Nm, motores 24V DC, enrolladores de 120 Nm y cremalleras M4 galvanizadas."
           },
           {
-            "title": "Control climático",
-            "desc": "Controladores IoT multizona. MODBUS RS485. Panel de control en la nube. Posicionamiento de ventanas de ventilación mediante PID."
+            "title": "Cuadros de Control Climático",
+            "desc": "Controladores multizona RS485 MODBUS e interfaces relé/0–10V para ordenadores de clima."
           }
         ]
       },
       "faq": {
-        "h2a": "Pedidos &",
-        "h2b": "envíos",
+        "h2a": "Pedidos y",
+        "h2b": "envío",
         "items": [
           {
-            "q": "¿Qué información debo facilitar para obtener un presupuesto de motores para invernaderos?",
-            "a": "Para elaborar un presupuesto preciso, indique: dimensiones del invernadero (longitud x anchura x altura del canalón), número de naves, tipo de cultivo, zona climática y función específica (sombreo / ventilación / oscurecimiento). Si dispone de un plano de distribución del invernadero, adjuntarlo ayudará a nuestros ingenieros a recomendar la configuración y la cantidad óptimas de motores."
+            "q": "¿Qué datos ayudan a preparar el presupuesto con mayor rapidez?",
+            "a": "Indique el tipo de estructura (Venlo vidrio, policarbonato o multitúnel), ancho de capilla, número de naves, longitud, porcentaje de sombreo u oscurecimiento y tensión eléctrica (380–415V trifásico o 24V DC)."
           },
           {
-            "q": "¿En cuánto tiempo puedo recibir un envío para mi proyecto de invernadero?",
-            "a": "Los motores y tejidos estándar se expiden en un plazo de 15-25 días. Las configuraciones de par y velocidad a medida requieren entre 3-5 días adicionales para la revisión técnica. Los envíos de contenedor completo para proyectos de invernaderos salen de Shanghai/Ningbo, con un tiempo medio de tránsito de 25 días hasta la costa oeste de Estados Unidos. Nos coordinamos con su calendario de construcción para garantizar que los componentes lleguen antes del inicio de la instalación."
+            "q": "¿Pueden enviar muestras de tejido y motores de evaluación antes del pedido completo?",
+            "a": "Sí. Enviamos muestrarios de pantallas aluminizadas y de oscurecimiento 99,9 % por mensajería urgente, así como motores de muestra para validación técnica previa."
           },
           {
-            "q": "¿Qué garantía incluyen los motores VERDANT?",
-            "a": "Todos los motores VERDANT incluyen una garantía de 3 años contra defectos de fabricación. Los reductores están diseñados para más de 50,000 horas de funcionamiento. Los tejidos para pantallas cuentan con una garantía de 10 años contra la degradación por rayos UV. Mantenemos existencias de repuestos para todos los modelos actuales y proporcionamos asistencia técnica durante todo el período de garantía por correo electrónico, WhatsApp y videollamada."
+            "q": "¿Qué condiciones de envío y kits de repuestos ofrecen?",
+            "a": "Cotizamos en EXW, FOB, CIF o DDP según puerto de destino y volumen, recomendando un lote del 3–5 % de repuestos (finales de carrera, piñones y acoplamientos)."
           }
         ]
       }
@@ -477,7 +985,7 @@
       "titleA": "Política de",
       "titleB": "privacidad",
       "intro": "Esta política explica qué información personal recopilamos cuando utiliza este sitio web o se pone en contacto con nosotros, por qué la recopilamos y qué opciones tiene a su disposición.",
-      "updated": "6 de diciembre de 2026",
+      "updated": "29 de diciembre de 2026",
       "blocks": [
         {
           "h2": "1. Quiénes somos"
@@ -594,7 +1102,7 @@
       "titleA": "Condiciones del",
       "titleB": "servicio",
       "intro": "Estas condiciones rigen el uso de este sitio web. Las ventas de productos se rigen por el presupuesto y el contrato de compraventa acordados con usted.",
-      "updated": "6 de diciembre de 2026",
+      "updated": "29 de diciembre de 2026",
       "blocks": [
         {
           "h2": "1. Aceptación de estas condiciones"

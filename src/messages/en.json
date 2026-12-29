@@ -11,11 +11,10 @@
   "footer": {
     "navigation": "Navigation",
     "contact": "Contact",
-    "certifications": "Certifications",
+    "certifications": "Engineering Standards",
     "rights": "All rights reserved",
     "privacy": "Privacy",
-    "terms": "Terms",
-    "imageCredits": "Image credits"
+    "terms": "Terms"
   },
   "section": {
     "catalog": "PRODUCT CATALOG",
@@ -29,14 +28,14 @@
   "copy": {
     "brand": {
       "tagline": "Commercial Greenhouse Shading & Drive Systems",
-      "footerBrandSub": "Automation",
-      "address": "No. 168, Taihu East Road, Changzhou, Jiangsu, China — Global Greenhouse Components Hub",
-      "footerCertLine": "CE & UL certified motors for global greenhouse projects.",
+      "footerBrandSub": "Greenhouse Drives",
+      "address": "Wujin District, Changzhou, Jiangsu, China — Commercial Greenhouse Drive & Screen Export Hub",
+      "footerCertLine": "Blackout screens, aluminized climate curtains, and rack-and-pinion drives for Venlo and multi-span greenhouses.",
       "certifications": [
-        "CE Certified",
-        "UL Listed Motors",
-        "ISO 9001:2015",
-        "IP65 Waterproof"
+        "IP65 Sealed Drive Housings",
+        "DIN 4102 B1 / NTA 8825 FR Options",
+        "MODBUS RS485 & 0-10V Integration",
+        "Venlo & Multi-Span Modular Fit"
       ]
     },
     "a11y": {
@@ -44,182 +43,408 @@
       "openMenu": "Open menu",
       "closeMenu": "Close menu"
     },
+    "quickInquiry": {
+      "triggerLabel": "Quick Inquiry",
+      "triggerAria": "Open quick engineering inquiry options",
+      "title": "Talk to a Greenhouse Drive Engineer",
+      "subtitle": "Share your Venlo or multi-span dimensions for torque sizing, blackout fabric samples, and project pricing.",
+      "closeAria": "Close quick inquiry panel",
+      "whatsappLabel": "WhatsApp Direct",
+      "emailLabel": "Email Engineering",
+      "rfqButton": "Open Full RFQ Form"
+    },
     "stats": [
       {
-        "label": "Years Experience"
+        "label": "Photoperiod Blackout Rate"
       },
       {
-        "label": "Production Facility"
+        "label": "Nighttime Thermal Saving"
       },
       {
-        "label": "Greenhouse Projects"
+        "label": "Peak Rack Drive Torque"
       },
       {
-        "label": "Motor Reliability"
+        "label": "Sealed Housing Rating"
       }
     ],
     "seo": {
-      "title": "Greenhouse Automation System | Commercial Shading & Drive | VERDANT AUTOMATION",
-      "description": "Greenhouse automation system: blackout screen motors, rack & pinion drives, gear motors and climate controllers for commercial greenhouse shading. CE & UL certified, IP65, 60-200NM.",
+      "title": "Greenhouse Blackout Screens & Rack Drives | 100shade",
+      "description": "Commercial greenhouse 99.9% blackout screens, aluminized energy climate curtains, and IP65 rack-and-pinion gearmotors for Venlo and multi-span greenhouses.",
       "keywords": [
-        "greenhouse shading system manufacturer",
-        "automated greenhouse gear motor",
-        "light deprivation greenhouse kits",
-        "greenhouse roll up motor wholesale",
-        "24V DC internal blackout screen motor for commercial greenhouse",
-        "commercial greenhouse drive systems",
-        "greenhouse ventilation motor supplier",
-        "greenhouse gear motor wholesale price",
-        "greenhouse shade cloth",
-        "shade cloth for greenhouse",
-        "greenhouse automation system",
-        "blackout screen motor",
-        "rack and pinion greenhouse"
+        "commercial greenhouse blackout screen",
+        "photoperiod light deprivation screen",
+        "aluminized energy saving greenhouse screen",
+        "greenhouse rack and pinion drive gearmotor",
+        "venlo greenhouse climate screen system",
+        "24V DC blackout screen motor",
+        "3 phase greenhouse shading gear motor",
+        "multi-span greenhouse push pull drive",
+        "greenhouse shade cloth system"
       ],
-      "ogTitle": "Greenhouse Automation System | Shading & Drive | VERDANT AUTOMATION",
-      "ogDescription": "Automated greenhouse shading and drive systems: blackout screen motors, gear motors, rack & pinion drives and climate controllers. IP65, 60-200NM.",
+      "ogTitle": "Greenhouse Blackout Screens & Rack Drives | 100shade",
+      "ogDescription": "99.9% light-deprivation screens, aluminized energy curtains, and 200-600 Nm rack-and-pinion drive gearmotors for commercial Venlo greenhouses.",
       "titles": {
-        "home": "Greenhouse Automation System | Commercial Shading & Drive | VERDANT AUTOMATION",
-        "products": "Greenhouse Shade Cloth & Drive Systems | VERDANT AUTOMATION",
-        "about": "About | VERDANT AUTOMATION",
-        "contact": "Contact | VERDANT AUTOMATION",
-        "privacy": "Privacy Policy | VERDANT AUTOMATION",
+        "home": "Greenhouse Blackout Screens & Rack Drives | 100shade",
+        "products": "Greenhouse Screens, Motors & Rack Drives | 100shade",
+        "about": "Greenhouse Shading Engineering & FAQ | VERDANT",
+        "contact": "Request Greenhouse Shading Quote | 100shade.com",
+        "privacy": "Privacy Policy | VERDANT AUTOMATION (100shade.com)",
         "terms": "Terms of Service | VERDANT AUTOMATION"
       },
       "descriptions": {
-        "products": "Greenhouse shade cloth, blackout screen motors, gear motors and rack & pinion drives — automated shading and drive systems for commercial greenhouses. IP65, 60-200NM.",
-        "about": "Changzhou-based manufacturer of commercial greenhouse shading and drive systems: gear motors, rack & pinion assemblies, blackout fabrics and climate controllers.",
-        "contact": "Request a quotation for greenhouse shading and drive systems. Specifications, pricing and lead time within 24-48 hours.",
-        "privacy": "How VERDANT AUTOMATION collects, uses, stores and protects personal information submitted through 100shade.com, including inquiry forms, email and analytics data.",
-        "terms": "Terms governing use of 100shade.com and the basis on which VERDANT AUTOMATION provides quotations, products and support for commercial greenhouse shading and drive systems."
+        "products": "Explore 99.9% photoperiod blackout screens, aluminized energy screens, 600 Nm rack-and-pinion gearmotors, roll-up motors, and MODBUS climate controllers.",
+        "about": "B2B supplier for commercial Venlo and multi-span greenhouses: blackout curtains, aluminized climate screens, rack-and-pinion drives, and torque sizing.",
+        "contact": "Request specs, torque calculations, and FOB/DDP pricing for commercial greenhouse blackout screens and rack-and-pinion drive systems within 24-48 hours.",
+        "privacy": "Learn how VERDANT AUTOMATION handles business inquiry data, cookies, and privacy rights on 100shade.com in compliance with international data rules.",
+        "terms": "Review the terms governing website access, technical specifications, project quotations, and export supply on 100shade.com by VERDANT AUTOMATION."
       }
     },
     "schema": {
-      "orgDescription": "Manufacturer of commercial greenhouse shading systems, blackout screen motors, gear motors, and climate automation solutions. Based in Changzhou — the global greenhouse components manufacturing hub.",
+      "orgDescription": "Commercial greenhouse shading systems supplier providing 99.9% photoperiod blackout screens, aluminized energy-saving climate curtains, IP65 rack-and-pinion gearmotors, and MODBUS climate controls.",
       "faq": [
         {
-          "question": "What type of motor do I need for a commercial greenhouse blackout screen?",
-          "answer": "For commercial greenhouse blackout (light deprivation) systems, we recommend our 24V DC internal tubular motors with 60NM torque. These motors feature IP65 waterproof rating, anti-condensation heating elements, and MODBUS RS485 communication for integration with climate controllers. For larger installations (over 50 meters), our 3-phase 200NM rack & pinion gear motors provide the necessary power with continuous S1 duty rating."
+          "question": "How do 99.9% photoperiod blackout screens prevent light leakage in commercial greenhouses?",
+          "answer": "Commercial light-deprivation screens combine a 3-layer black/white/aluminized polyester weave with sealed perimeter edge baffles and tight push-pull lead-edge closure profiles. Double-layer configurations can be specified where photoperiod crops require near-total dark-period control alongside humidity management."
         },
         {
-          "question": "How do I calculate the torque requirement for my greenhouse shading motor?",
-          "answer": "Torque requirement depends on screen width, weight per square meter, and the drive mechanism. As a general guideline: blackout screens (200-300g/m2) in a 50m greenhouse typically require 50-80NM for roll-up systems and 150-200NM for rack & pinion drives. Our engineering team performs detailed calculations based on your specific greenhouse dimensions — contact us with your project specifications for a free consultation."
+          "question": "What torque rating is needed for Venlo rack-and-pinion climate screen drives?",
+          "answer": "Required drive torque depends on bay width (3.2 m, 4.0 m, or 4.8 m), push-pull shaft length, fabric weight (120-285 g/m2), and roof or truss friction. Small bays up to 50 m often run on 60-200 Nm motors, while wide multi-span Venlo push-pull systems typically require 450-600 Nm three-phase gearmotors."
         },
         {
-          "question": "Are your greenhouse motors certified for North American and European markets?",
-          "answer": "Yes. All VERDANT motors carry CE certification for the European market and UL listing for North America. Our products comply with RoHS directives and are tested by TUV Rheinland. We provide full documentation packages including Declaration of Conformity, test reports, and material certifications with every shipment."
+          "question": "How much heating energy can an aluminized greenhouse climate screen save?",
+          "answer": "Closed-structure aluminized polyester strips reflect long-wave infrared radiation back toward the crop zone at night, typically reducing winter heating demand by 55% to 75% depending on sealing quality, glazing type, and external wind load."
         },
         {
-          "question": "What is the typical lead time for greenhouse shading systems?",
-          "answer": "Standard motors and screen systems ship within 15-25 days. Custom torque/speed configurations require 48-hour engineering review. Large project orders for commercial greenhouse facilities ship FCL from Shanghai/Ningbo with average 25-day door-to-door to US West Coast. We offer DDP terms for full container loads."
+          "question": "Can VERDANT shading gearmotors connect to Priva, Hoogendoorn, or Ridder climate computers?",
+          "answer": "Yes. Our drive motors and control panels support standard dry-contact forward/reverse relays, integrated precision rotary limit switches, 0-10V analog position feedback, and RS485 MODBUS interfaces for integration with major greenhouse climate controllers."
         },
         {
-          "question": "Can VERDANT motors integrate with my existing greenhouse climate controller?",
-          "answer": "Yes. Our motors support MODBUS RS485 protocol, 0-10V analog control, and dry contact relay inputs — compatible with major climate controllers including Priva, Hoogendoorn, Ridder, and Argus. For custom integrations, our engineering team can provide protocol documentation and wiring diagrams."
+          "question": "What details are needed for an accurate shading and drive BOM quotation?",
+          "answer": "Share your greenhouse type (Venlo glass, polycarbonate, or multi-span film), bay width, span count, gutter length, target shading or blackout percentage, and local supply voltage (380-415V 3-phase or 24V DC). Our engineers return a sized bill of materials within 24-48 hours."
         }
       ]
     },
     "home": {
       "hero": {
-        "h1a": "Intelligent",
-        "h1b": "shading & drive",
-        "h1c": "systems",
-        "sub": "Automated greenhouse shading and drive systems: gear motors, blackout screen motors, rack & pinion drives and climate controllers for commercial greenhouses.",
-        "ctaQuote": "Get a quote",
-        "ctaProducts": "Explore products"
+        "eyebrow": "Venlo & Multi-Span Commercial Greenhouse Systems",
+        "h1a": "Precision",
+        "h1b": "blackout & energy",
+        "h1c": "screen drives",
+        "sub": "Automated 99.9% photoperiod blackout screens, aluminized thermal climate curtains, and IP65 rack-and-pinion drive gearmotors engineered for commercial greenhouses.",
+        "ctaQuote": "Request engineering quote",
+        "ctaProducts": "Explore 9 systems"
       },
       "visual": {
-        "title": "Blackout screen system",
-        "sub": "Rack & pinion drive · IP65 · S1 duty"
+        "title": "Aluminized Climate Screen & Push-Pull Rack Drive",
+        "sub": "99.9% blackout options · 55-75% thermal saving · 200-600 Nm IP65 drives",
+        "imageAlt": "Commercial greenhouse interior fitted with suspended aluminized energy-saving shade screen and overhead drive lines"
       },
       "products": {
-        "h2": "Automation components built for greenhouse conditions",
-        "intro": "From blackout screen motors to full climate control — every component is load-tested for high-humidity, high-temperature greenhouse duty.",
-        "viewProduct": "View product",
-        "viewAll": "View the full catalog"
+        "h2": "Core shading screens, drives, and climate controls",
+        "intro": "Engineered as matched subsystems for commercial Venlo glasshouses and multi-span structures: photoperiod blackout fabrics, aluminized thermal screens, high-torque rack-and-pinion gearmotors, and multi-zone controllers.",
+        "viewProduct": "View technical specs",
+        "viewAll": "Browse all 9 greenhouse systems"
       },
       "technology": {
-        "h2": "Engineered to run for years in heat and humidity",
-        "intro": "Every system is built and load-tested in our Changzhou facility before it ships.",
+        "h2": "Built for high-humidity, continuous greenhouse duty",
+        "intro": "Every motor housing, rack track, and screen lamination is selected to resist condensation, thermal cycling, and agrochemical vapor.",
         "features": [
           {
-            "title": "Helical gearboxes",
-            "desc": "Quiet helical gears, 50,000-hour service life and IP65 sealed housings built for high-humidity greenhouse environments."
+            "title": "Hardened helical & worm gearboxes",
+            "desc": "Low-noise oil-bath gear trains in IP65 sealed housings with dual mechanical rotary limit switches and optional potentiometer position feedback."
           },
           {
-            "title": "Smart motor control",
-            "desc": "RS485/MODBUS position feedback, soft start/stop and overload protection with auto-reset."
+            "title": "99.9% photoperiod light seal",
+            "desc": "Multi-layer black/white/aluminum laminated fabrics engineered for flower induction and light-deprivation cropping with optional flame-retardant grades."
           },
           {
-            "title": "Anti-mold certified fabrics",
-            "desc": "UV-stabilized polyester with aluminum lamination for 100% blackout; flame retardant M2/B1."
+            "title": "Aluminized infrared heat retention",
+            "desc": "UV-stabilized aluminum and clear polyester strips reflect excess daytime solar load while trapping radiant heat during cold nights."
           },
           {
-            "title": "Multi-zone climate logic",
-            "desc": "Integrated temperature, humidity and PAR sensing with PID-controlled vent positioning."
+            "title": "Climate computer compatibility",
+            "desc": "Direct relay, 0-10V, or RS485 MODBUS integration for automated opening/closing schedules driven by radiation, temperature, and humidity."
           }
         ]
       },
       "why": {
-        "h2": "One supplier for motors, drives and controls",
-        "intro": "We don't just sell motors — we engineer complete shading and drive solutions that integrate with any greenhouse management system.",
+        "h2": "Matched screen fabrics, racks, and gearmotors from one desk",
+        "intro": "Avoid mismatched shaft couplings, under-torqued motors, and incompatible fabric widths by sourcing the full shading train with coordinated sizing.",
         "cta": "Talk to an engineer",
         "reasons": [
           {
-            "title": "Changzhou manufacturing hub",
-            "desc": "Located in the global greenhouse components capital, with direct access to the world's largest supply chain for greenhouse motors and accessories."
+            "title": "Project torque & span sizing",
+            "desc": "Send bay width, gutter length, and fabric weight to receive calculated motor torque, pinion spacing, and push-pull rod counts before ordering."
           },
           {
-            "title": "500+ projects delivered",
-            "desc": "From North American cannabis facilities to Middle Eastern desert agriculture — our motors run in 30+ countries."
+            "title": "Venlo & multi-span modularity",
+            "desc": "Standardized 3.2 m, 4.0 m, and 4.8 m truss screen widths paired with hot-dip galvanized M4 racks, weld-free clamps, and torque tubes."
           },
           {
-            "title": "7-day sample turnaround",
-            "desc": "In-house CNC machining and motor winding. Custom torque and speed configurations within 48-hour engineering review."
+            "title": "Pre-shipment load & limit checks",
+            "desc": "Every gearmotor batch undergoes torque, current draw, limit-switch repeatability, and seal verification prior to export crating."
           },
           {
-            "title": "Complete system supply",
-            "desc": "Motors, rack & pinion, cables, controllers and fabrics — one supplier, one warranty, one point of contact."
+            "title": "Direct engineering & export support",
+            "desc": "Single point of contact via sales@100shade.com and WhatsApp +1 (786) 408-2951 for wiring diagrams, spare kits, and sea/air consolidation."
           }
         ]
       },
       "industries": {
-        "h2": "Trusted across commercial greenhouse sectors",
+        "h2": "Engineered for commercial growing operations",
         "items": [
-          "Cannabis cultivation",
-          "Desert agriculture",
-          "Hydroponic farms",
-          "Research greenhouses",
-          "Vegetable production",
-          "Floriculture",
-          "Vertical farming",
-          "University research"
+          "Venlo glass vegetable greenhouses",
+          "Photoperiod chrysanthemum & poinsettia",
+          "Medical & light-deprivation crops",
+          "Ornamental nursery & propagation",
+          "Hydroponic leafy green facilities",
+          "Arid & desert cooling greenhouses",
+          "Multi-span berry & tomato tunnels",
+          "Agronomy & university research houses"
         ]
       },
       "cta": {
-        "h2": "Ready to automate your greenhouse?",
-        "intro": "Tell us your greenhouse dimensions and crop type. We'll deliver a complete shading and drive proposal within 48 hours.",
+        "h2": "Planning a commercial screen installation?",
+        "intro": "Share your greenhouse bay width, span count, and target shading or blackout spec. Receive a matched drive and fabric proposal within 24-48 hours.",
         "button": "Request engineering review",
         "tel": "Tel",
         "whatsapp": "WhatsApp",
-        "timezone": "GMT+8 (Beijing)"
+        "timezone": "Response within 24h"
       }
     },
     "productsPage": {
-      "h1a": "Greenhouse",
-      "h1b": "Automation",
-      "h1c": "Components",
-      "intro": "Greenhouse shade cloth and automated drive systems: blackout screen motors, gear motors, rack & pinion drives and climate controllers for commercial greenhouses.",
+      "h1a": "Commercial Greenhouse",
+      "h1b": "Screens & Drives",
+      "h1c": "Catalog",
+      "intro": "Matched 99.9% photoperiod blackout screens, aluminized energy-saving climate curtains, heavy-duty rack-and-pinion drive gearmotors, and multi-zone greenhouse controls.",
       "quoteButton": "Request quote",
+      "detailsButton": "Full specs",
+      "featuredBadge": "Blue-Ocean Core",
+      "filterAria": "Filter products by category",
+      "searchPlaceholder": "Search torque, blackout, Venlo...",
+      "emptyState": "No greenhouse components matched your current filter.",
+      "resetFilter": "Reset filters",
+      "categories": {
+        "all": "All Systems (9)",
+        "blackout": "Blackout Screens",
+        "energy-screen": "Aluminized Energy",
+        "rack-drive": "Rack & Pinion Drives",
+        "motors": "Tubular & Roll-Up Motors",
+        "controls": "Climate Controls"
+      },
       "products": [
         {
-          "name": "24V DC Blackout Screen Motor",
-          "tag": "IP65 | 60NM | Silent",
-          "desc": "Internal tubular motor for blackout/energy screen systems. 100% light deprivation capability. Anti-condensation heating element.",
+          "name": "99.9% Photoperiod Blackout Screen",
+          "tag": "99.9% BLACKOUT | 3-LAYER | FR OPTION",
+          "desc": "Commercial light-deprivation screen with 3-layer black/white/aluminum construction for photoperiod cropping, zero light-bleed bay closure, and high thermal retention.",
+          "imageAlt": "Commercial greenhouse automated 99.9% photoperiod blackout light-deprivation screen curtain",
+          "seoTitle": "99.9% Photoperiod Blackout Greenhouse Screen | 100shade",
+          "seoDescription": "Commercial 99.9% light-deprivation blackout screen for photoperiod greenhouses. 3-layer black/white/aluminized fabric, FR B1/NTA 8825 option, custom bays.",
+          "feat": [
+            {
+              "l": "Light Block",
+              "v": "99.9%"
+            },
+            {
+              "l": "Energy Saving",
+              "v": "Up to 70%"
+            },
+            {
+              "l": "Width",
+              "v": "3.2–5.3 m"
+            },
+            {
+              "l": "FR Grade",
+              "v": "B1 / NTA 8825"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Light Deprivation Rate",
+              "v": "99.9% (Photoperiod Grade)"
+            },
+            {
+              "l": "Fabric Architecture",
+              "v": "3-Layer Black / White / Aluminized Polyester"
+            },
+            {
+              "l": "Surface Weight",
+              "v": "195 – 285 g/m2 (project selectable)"
+            },
+            {
+              "l": "Nighttime Energy Saving",
+              "v": "65% – 70% radiant heat retention"
+            },
+            {
+              "l": "Standard Roll Widths",
+              "v": "3.2 m, 4.0 m, 4.3 m, 4.8 m, 5.3 m"
+            },
+            {
+              "l": "Flame Retardancy",
+              "v": "Standard or FR (DIN 4102 B1 / NTA 8825 Class 1 option)"
+            },
+            {
+              "l": "Drive Compatibility",
+              "v": "Push-pull rack-and-pinion or wire-bed suspension"
+            },
+            {
+              "l": "Operating Humidity",
+              "v": "Up to 95% RH with condensation-drainage edge options"
+            }
+          ],
+          "applications": [
+            "Short-day floriculture (chrysanthemum, poinsettia, kalanchoe) requiring strict night-length triggers",
+            "Licensed medical and light-deprivation crops needing daytime dark periods without heat buildup",
+            "Dual-screen Venlo retrofits combining nighttime blackout with daytime solar reflection",
+            "University and seed-breeding photoperiod research compartments"
+          ],
+          "integrationNotes": "For true 99.9% bay sealing, pair with aluminum lead-edge profiles, perimeter light-trap skirts, and gable drop curtains. Drive sizing should account for 250-285 g/m2 fabric load plus humidity drag across long Venlo trusses."
+        },
+        {
+          "name": "Aluminized Energy-Saving Climate Screen",
+          "tag": "55-75% SAVING | VENLO | UV STABLE",
+          "desc": "Reflective aluminized polyester strip screen designed for Venlo and multi-span greenhouses to cut winter heating bills and prevent summer leaf scorch.",
+          "imageAlt": "Aluminized thermal energy-saving climate screen installed inside a commercial Venlo greenhouse",
+          "seoTitle": "Aluminized Energy-Saving Greenhouse Screen | 100shade",
+          "seoDescription": "Aluminized thermal climate screen for Venlo and multi-span greenhouses. Save 55-75% nighttime heating energy with 50-75% daytime shading options.",
+          "feat": [
+            {
+              "l": "Energy Saving",
+              "v": "55% – 75%"
+            },
+            {
+              "l": "Shading",
+              "v": "50 / 65 / 75%"
+            },
+            {
+              "l": "Bay Fit",
+              "v": "3.2–4.8 m"
+            },
+            {
+              "l": "Temp Range",
+              "v": "-20 to +70°C"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Nighttime Energy Saving",
+              "v": "55% – 75% (closed strip structure)"
+            },
+            {
+              "l": "Daytime Shading Options",
+              "v": "50%, 65%, 75% direct or diffused"
+            },
+            {
+              "l": "Material Composition",
+              "v": "UV-stabilized clear PE & high-reflectance aluminum strips"
+            },
+            {
+              "l": "Moisture Permeability",
+              "v": "Open-weave vapor-transmitting or closed thermal grades"
+            },
+            {
+              "l": "Standard Venlo Widths",
+              "v": "3.2 m, 4.0 m, 4.5 m, 4.8 m"
+            },
+            {
+              "l": "UV Stabilization",
+              "v": "High-kLy UV additive package for multi-season durability"
+            },
+            {
+              "l": "Suspension System",
+              "v": "Sliding hook / polyester monofilament / push-pull rack"
+            },
+            {
+              "l": "Flame Retardancy",
+              "v": "Optional FR grade for commercial glasshouse insurance"
+            }
+          ],
+          "applications": [
+            "Venlo glasshouses producing tomatoes, peppers, cucumbers, and cut flowers in cool climates",
+            "Multi-span film and polycarbonate greenhouses reducing winter boiler or heat-pump fuel cost",
+            "Dual-layer climate stacks (upper daytime shade screen + lower nighttime thermal blanket)",
+            "Nursery propagation bays requiring uniform diffused light and stable leaf temperature"
+          ],
+          "integrationNotes": "Select open-structure aluminized strips when daytime humidity ventilation is critical, or closed-structure strips for maximum overnight infrared retention. Compatible with both wire-cable and push-pull rack-and-pinion drives."
+        },
+        {
+          "name": "Venlo Rack-and-Pinion Screen Gearmotor",
+          "tag": "200–600 NM | 380V 3-PH | IP65",
+          "desc": "High-torque three-phase helical gearmotor engineered for wide-span push-pull rack-and-pinion screen drives in Venlo and multi-span commercial greenhouses.",
+          "imageAlt": "Heavy-duty three-phase greenhouse rack and pinion drive gearmotor with sealed IP65 gearbox",
+          "seoTitle": "Venlo Rack & Pinion Screen Gearmotor 600Nm | 100shade",
+          "seoDescription": "IP65 200-600 Nm three-phase rack-and-pinion screen drive gearmotor for Venlo and multi-span greenhouses. Precision rotary limit switches, 3-5 RPM output.",
           "feat": [
             {
               "l": "Torque",
-              "v": "60NM"
+              "v": "200–600 Nm"
+            },
+            {
+              "l": "Voltage",
+              "v": "380–415V 3Ph"
+            },
+            {
+              "l": "Speed",
+              "v": "3.0–5.0 RPM"
+            },
+            {
+              "l": "Protection",
+              "v": "IP65"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Rated Output Torque",
+              "v": "200 Nm / 450 Nm / 600 Nm models"
+            },
+            {
+              "l": "Power Supply",
+              "v": "380–415V 3-Phase, 50/60 Hz (230V option)"
+            },
+            {
+              "l": "Output Shaft Speed",
+              "v": "3.0 – 5.0 RPM (precision screen travel)"
+            },
+            {
+              "l": "Limit Switch System",
+              "v": "Integrated dual rotary operating + safety limit switches"
+            },
+            {
+              "l": "Position Feedback",
+              "v": "Optional 10 kOhm potentiometer or RS485 encoder"
+            },
+            {
+              "l": "Enclosure & Lubrication",
+              "v": "IP65 sealed aluminum/cast housing, lifetime oil bath"
+            },
+            {
+              "l": "Max Push-Pull Drive Line",
+              "v": "Up to 100 m drive shaft (subject to span calculation)"
+            },
+            {
+              "l": "Ambient Operating Temp",
+              "v": "-20°C to +60°C, up to 95% RH"
+            }
+          ],
+          "applications": [
+            "Primary horizontal shading and aluminized thermal screen drives in Venlo glasshouses",
+            "Heavy 3-layer photoperiod blackout screen push-pull systems across multiple bays",
+            "Roof ridge vent and truss-mounted rack-and-pinion actuators",
+            "Retrofit replacements for commercial greenhouse screen drive lines"
+          ],
+          "integrationNotes": "Mount centrally on the main torque shaft via flexible chain couplings to equalize torsional deflection across spans. Standard contactor reversing panels or climate computers connect directly to the built-in rotary limit cam box."
+        },
+        {
+          "name": "24V DC Blackout Screen Motor",
+          "tag": "IP65 | 60 NM | SILENT",
+          "desc": "Compact 24V DC internal tubular drive motor for narrow-bay blackout and energy screens, featuring sealed IP65 protection and low-voltage control safety.",
+          "imageAlt": "24V DC electric greenhouse blackout screen motor with IP65 sealed housing",
+          "seoTitle": "24V DC Blackout Screen Motor 60Nm IP65 | 100shade",
+          "seoDescription": "Quiet 24V DC 60 Nm IP65 greenhouse blackout screen motor for light-deprivation bays up to 50 m. Smooth start/stop and MODBUS RS485 controller ready.",
+          "feat": [
+            {
+              "l": "Torque",
+              "v": "60 Nm"
             },
             {
               "l": "Voltage",
@@ -230,23 +455,58 @@
               "v": "3.5 RPM"
             },
             {
-              "l": "IP Rating",
+              "l": "Protection",
               "v": "IP65"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Rated Output Torque",
+              "v": "60 Nm"
+            },
+            {
+              "l": "Supply Voltage",
+              "v": "24V DC safe extra-low voltage"
+            },
+            {
+              "l": "Output Speed",
+              "v": "3.5 RPM"
+            },
+            {
+              "l": "Ingress Protection",
+              "v": "IP65 damp-greenhouse rated"
+            },
+            {
+              "l": "Limit Control",
+              "v": "Integrated precision end-stop switches"
+            },
+            {
+              "l": "Control Interface",
+              "v": "Dry contact relay / optional MODBUS RS485"
+            }
+          ],
+          "applications": [
+            "Single-bay and hoop-house blackout light-deprivation kits up to 50 m",
+            "Research compartments requiring quiet low-voltage screen actuation",
+            "Internal horizontal energy screens without three-phase power drops"
+          ],
+          "integrationNotes": "Pair with a regulated 24V DC DIN-rail power supply sized for simultaneous motor startup current across grouped bays."
         },
         {
-          "name": "3-Phase Gear Motor 200NM",
-          "tag": "380V | 200NM | Industrial",
-          "desc": "Heavy-duty rack & pinion drive motor for large commercial greenhouse ventilation and shading systems.",
+          "name": "3-Phase Ventilation & Shade Gearmotor",
+          "tag": "380V | 200 NM | S1 DUTY",
+          "desc": "Compact three-phase 200 Nm gearmotor built for continuous roof ventilation, rack-and-pinion shading, and mid-span commercial greenhouse drives.",
+          "imageAlt": "Three-phase 200 Nm commercial greenhouse shading and roof ventilation gearmotor",
+          "seoTitle": "3-Phase 200Nm Greenhouse Gearmotor IP65 | 100shade",
+          "seoDescription": "Industrial 380V three-phase 200 Nm gearmotor for greenhouse rack-and-pinion shading and roof vents. S1 duty, IP65 sealed housing, 1:800 reduction.",
           "feat": [
             {
               "l": "Torque",
-              "v": "200NM"
+              "v": "200 Nm"
             },
             {
               "l": "Power",
-              "v": "0.75kW"
+              "v": "0.75 kW"
             },
             {
               "l": "Ratio",
@@ -256,16 +516,51 @@
               "l": "Duty",
               "v": "S1 Continuous"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Rated Output Torque",
+              "v": "200 Nm"
+            },
+            {
+              "l": "Motor Power",
+              "v": "0.75 kW, 380V 3-phase 50/60 Hz"
+            },
+            {
+              "l": "Gear Reduction Ratio",
+              "v": "1:800 helical-worm stage"
+            },
+            {
+              "l": "Duty Cycle",
+              "v": "S1 continuous / frequent-cycle ventilation"
+            },
+            {
+              "l": "Ingress Protection",
+              "v": "IP65 waterproof gasketed enclosure"
+            },
+            {
+              "l": "Limit Switches",
+              "v": "Built-in adjustable dual cam switches"
+            }
+          ],
+          "applications": [
+            "Mid-span commercial greenhouse rack-and-pinion shading systems",
+            "Continuous roof ridge vent lines on multi-span glass and PC greenhouses",
+            "Sidewall rack vent actuators in high-wind agricultural zones"
+          ],
+          "integrationNotes": "Verify torque tube diameter (1 inch or 1.25 inch galvanized pipe) before ordering drive shaft adapters and mounting brackets."
         },
         {
-          "name": "Roll-Up Sidewall Motor",
-          "tag": "120NM | Limit Switch | Quiet",
-          "desc": "Tubular motor with integrated mechanical limit switches for greenhouse sidewall roll-up systems.",
+          "name": "Roll-Up Sidewall Ventilation Motor",
+          "tag": "120 NM | LIMIT SWITCH | QUIET",
+          "desc": "High-torque roll-up film and curtain motor with built-in mechanical limit switches for greenhouse sidewall ventilation and light-deprivation drop walls.",
+          "imageAlt": "Electric greenhouse sidewall roll-up motor for film and blackout wall ventilation",
+          "seoTitle": "120Nm Greenhouse Roll-Up Sidewall Motor | 100shade",
+          "seoDescription": "120 Nm IP65 greenhouse roll-up motor with built-in mechanical limit switches for sidewall film ventilation and gable blackout curtains. Quiet <45 dB drive.",
           "feat": [
             {
               "l": "Torque",
-              "v": "120NM"
+              "v": "120 Nm"
             },
             {
               "l": "Speed",
@@ -273,41 +568,111 @@
             },
             {
               "l": "Noise",
-              "v": "<45dB"
+              "v": "<45 dB"
             },
             {
-              "l": "Tube",
-              "v": "60mm"
+              "l": "Tube Fit",
+              "v": "25–60 mm"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Rated Torque",
+              "v": "120 Nm"
+            },
+            {
+              "l": "Output Speed",
+              "v": "12 RPM"
+            },
+            {
+              "l": "Acoustic Level",
+              "v": "<45 dB"
+            },
+            {
+              "l": "Roll Tube Compatibility",
+              "v": "25 mm – 60 mm galvanized steel tube"
+            },
+            {
+              "l": "Limit Travel Range",
+              "v": "Up to 40 revolutions with fine-adjust cams"
+            },
+            {
+              "l": "Enclosure Rating",
+              "v": "IP65 weather-sealed die-cast body"
+            }
+          ],
+          "applications": [
+            "Multi-span film greenhouse sidewall roll-up curtains up to 100 m length",
+            "Perimeter blackout drop-wall sealing on light-deprivation tunnels",
+            "Natural cross-ventilation roof and gable roll-up vents"
+          ],
+          "integrationNotes": "Always install with climbing-pipe guide brackets to prevent torque-tube twist during full-height sidewall travel."
         },
         {
-          "name": "Blackout Screen Fabric",
-          "tag": "100% BLACKOUT | UV | FR",
-          "desc": "Aluminum-laminated polyester fabric. Fire retardant M2/B1 certified. Anti-mold and UV stabilized.",
+          "name": "Blackout & Shade Cloth Fabric Rolls",
+          "tag": "UV STABLE | CUSTOM ROLL | FR OPTION",
+          "desc": "Commercial-grade black/white polyethylene blackout sheeting and knitted HDPE shade cloth rolls tailored for greenhouse roofs, gables, and sidewalls.",
+          "imageAlt": "Commercial greenhouse blackout shade cloth fabric rolls stacked for greenhouse installation",
+          "seoTitle": "Commercial Greenhouse Shade & Blackout Cloth | 100shade",
+          "seoDescription": "UV-stabilized commercial greenhouse blackout film and HDPE shade cloth rolls. Custom widths, FR options, and edge taping for roof and sidewall shading.",
           "feat": [
             {
               "l": "Material",
-              "v": "PET+AL"
+              "v": "PET+AL / HDPE"
             },
             {
               "l": "Blackout",
-              "v": "100%"
+              "v": "Up to 100%"
             },
             {
-              "l": "FR Rating",
-              "v": "M2/B1"
+              "l": "Treatment",
+              "v": "UV Stabilized"
             },
             {
-              "l": "Warranty",
-              "v": "10 Years"
+              "l": "Format",
+              "v": "Project Rolls"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Material Options",
+              "v": "Aluminized PET laminate / Black-White PE / Knitted HDPE"
+            },
+            {
+              "l": "Shade Factor Range",
+              "v": "30% – 90% shade cloth; 99.9%–100% blackout film"
+            },
+            {
+              "l": "UV Protection",
+              "v": "UV-stabilized polymer formulation"
+            },
+            {
+              "l": "Roll Customization",
+              "v": "Cut-to-bay width with reinforced edge selvedges"
+            },
+            {
+              "l": "Flame Retardancy",
+              "v": "Available in DIN 4102 B1 / M2 FR grades"
+            },
+            {
+              "l": "Application Zone",
+              "v": "External roof shade, internal curtain, or perimeter gable"
+            }
+          ],
+          "applications": [
+            "External roof shade frames reducing heat load in Mediterranean and desert climates",
+            "Internal gable and partition light-block curtains",
+            "Nursery shade houses and outdoor hardened-crop benches"
+          ],
+          "integrationNotes": "Specify whether fabric installs internally (dry/condensing) or externally (UV + wind load) so edge reinforcement and weave porosity match site conditions."
         },
         {
-          "name": "Multi-Zone Climate Controller",
-          "tag": "IoT | MODBUS | Cloud",
-          "desc": "Integrated greenhouse climate controller with temperature, humidity, CO2, and PAR light sensing. PID position control.",
+          "name": "Multi-Zone Greenhouse Climate Controller",
+          "tag": "16 ZONES | MODBUS RS485 | PID",
+          "desc": "Integrated greenhouse automation control cabinet coordinating blackout schedules, energy screens, vents, and fans using temperature, RH, CO2, and PAR sensors.",
+          "imageAlt": "Industrial multi-zone commercial greenhouse climate control panel cabinet with PLC interface",
+          "seoTitle": "Multi-Zone Greenhouse Climate Controller | 100shade",
+          "seoDescription": "16-zone MODBUS RS485 greenhouse climate controller cabinet for automated blackout screens, energy curtains, and vents with Temp, RH, CO2, and PAR sensing.",
           "feat": [
             {
               "l": "Zones",
@@ -319,18 +684,53 @@
             },
             {
               "l": "Sensors",
-              "v": "Temp+RH+CO2"
+              "v": "Temp+RH+CO2+PAR"
             },
             {
-              "l": "Cloud",
-              "v": "Web + App"
+              "l": "Access",
+              "v": "Local HMI + Web"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Controlled Zones",
+              "v": "4 to 16 independent greenhouse bays"
+            },
+            {
+              "l": "Communication Bus",
+              "v": "RS485 MODBUS RTU + Ethernet SCADA uplink"
+            },
+            {
+              "l": "Sensor Inputs",
+              "v": "Temperature, Relative Humidity, CO2, Solar PAR, Wind/Rain"
+            },
+            {
+              "l": "Screen Control Logic",
+              "v": "Photoperiod timer + radiation setpoint + nighttime thermal trigger"
+            },
+            {
+              "l": "Manual Override",
+              "v": "Panel-mounted HOA (Hand-Off-Auto) selector switches"
+            },
+            {
+              "l": "Cabinet Protection",
+              "v": "IP54 powder-coated steel control enclosure"
+            }
+          ],
+          "applications": [
+            "Coordinated photoperiod blackout + dehumidification cycling in multi-bay facilities",
+            "Automated solar shading and nighttime thermal closure on Venlo blocks",
+            "Centralized control of motors, fans, circulation pumps, and ridge vents"
+          ],
+          "integrationNotes": "Include external weather station (wind speed, rain, solar radiation) to trigger automatic storm-close protection on external shade frames and roof vents."
         },
         {
-          "name": "Rack & Pinion Assembly",
-          "tag": "Galvanized | 2M Lengths",
-          "desc": "Hot-dip galvanized steel rack and matching pinion gear for vent and shading drive systems.",
+          "name": "Galvanized Rack & Pinion Drive Assembly",
+          "tag": "HOT-DIP GALV | M4 | 2000 MM",
+          "desc": "Precision-stamped hot-dip galvanized steel gear rack and hardened pinion housing for push-pull greenhouse shade screens and roof ventilation shafts.",
+          "imageAlt": "Hot-dip galvanized steel greenhouse rack and pinion gear drive assembly for shade screens",
+          "seoTitle": "Galvanized Greenhouse Rack & Pinion Assembly | 100shade",
+          "seoDescription": "Hot-dip galvanized M4 steel rack and pinion drive assemblies (2000 mm) for Venlo and multi-span commercial greenhouse shading and roof ventilation systems.",
           "feat": [
             {
               "l": "Material",
@@ -342,179 +742,243 @@
             },
             {
               "l": "Length",
-              "v": "2000mm"
+              "v": "2000 mm"
             },
             {
               "l": "Pinion",
-              "v": "20 teeth"
+              "v": "20 Teeth"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Rack Material & Finish",
+              "v": "Cold-rolled steel, hot-dip galvanized zinc coating"
+            },
+            {
+              "l": "Gear Module",
+              "v": "M4 standard commercial greenhouse pitch"
+            },
+            {
+              "l": "Standard Rack Length",
+              "v": "2000 mm (custom 1200–4000 mm lengths available)"
+            },
+            {
+              "l": "Pinion Housing",
+              "v": "20-tooth hardened steel pinion in corrosion-resistant saddle"
+            },
+            {
+              "l": "Shaft Bore Fit",
+              "v": "32 mm / 33.7 mm (1 inch) or 42 mm drive shaft"
+            },
+            {
+              "l": "Application Type",
+              "v": "Horizontal push-pull screen lines and roof ridge vents"
+            }
+          ],
+          "applications": [
+            "Push-pull traction bars for horizontal aluminized and blackout screen systems",
+            "Continuous Venlo roof vent opener mechanisms",
+            "Spare-part replacement kits for commercial greenhouse maintenance teams"
+          ],
+          "integrationNotes": "Space rack-and-pinion units every 3.2 m to 4.8 m along the torque shaft to align with greenhouse trusses and avoid push-pull rod buckling."
         }
       ],
       "specTable": {
-        "h2": "Greenhouse Shade & Drive Selection by Torque, Voltage and IP",
-        "intro": "Match the drive system to your greenhouse span and screen weight. All figures are manufacturer-published specifications.",
+        "h2": "Engineering Selection Matrix: Screens & Drives",
+        "intro": "Match screen architecture and motor torque to your Venlo or multi-span geometry. Request custom load calculations for bays over 60 m.",
         "cols": [
-          "Product",
-          "Torque",
-          "Voltage",
-          "IP Rating",
-          "Best For"
+          "System / Component",
+          "Key Performance",
+          "Supply / Structure",
+          "Rating / Grade",
+          "Recommended Application"
         ],
         "rows": [
           {
-            "product": "24V DC Blackout Screen Motor",
-            "torque": "60NM",
-            "voltage": "24V DC",
-            "ip": "IP65",
-            "bestFor": "Blackout & light-deprivation screens up to 50m span"
+            "slug": "photoperiod-blackout-screen-999",
+            "product": "99.9% Photoperiod Blackout Screen",
+            "torque": "99.9% blackout",
+            "voltage": "3-layer PET/Al",
+            "ip": "FR B1 / NTA 8825 opt.",
+            "bestFor": "Photoperiod floriculture & light-deprivation crops"
           },
           {
-            "product": "3-Phase Gear Motor 200NM",
-            "torque": "200NM",
+            "slug": "aluminized-energy-climate-screen",
+            "product": "Aluminized Energy Climate Screen",
+            "torque": "55–75% energy save",
+            "voltage": "UV PE + Al strips",
+            "ip": "50 / 65 / 75% shade",
+            "bestFor": "Venlo & multi-span winter heating reduction"
+          },
+          {
+            "slug": "rack-pinion-drive-gearmotor-600nm",
+            "product": "Venlo Rack-and-Pinion Gearmotor",
+            "torque": "200–600 Nm",
+            "voltage": "380–415V 3-phase",
+            "ip": "IP65",
+            "bestFor": "Wide-span Venlo push-pull screen & blackout lines"
+          },
+          {
+            "slug": "blackout-screen-motor-24v",
+            "product": "24V DC Blackout Screen Motor",
+            "torque": "60 Nm",
+            "voltage": "24V DC",
+            "ip": "IP65",
+            "bestFor": "Single-bay blackout curtains up to 50 m span"
+          },
+          {
+            "slug": "three-phase-gear-motor-200nm",
+            "product": "3-Phase Gearmotor 200 Nm",
+            "torque": "200 Nm",
             "voltage": "380V 3-phase",
             "ip": "IP65",
-            "bestFor": "Large rack & pinion ventilation and shading drives"
+            "bestFor": "Mid-span shading drives and continuous roof vents"
           },
           {
+            "slug": "rollup-sidewall-motor-120nm",
             "product": "Roll-Up Sidewall Motor",
-            "torque": "120NM",
-            "voltage": "24V DC",
+            "torque": "120 Nm",
+            "voltage": "24V DC / 230V",
             "ip": "IP65",
-            "bestFor": "Sidewall roll-up vents and lighter shade screens"
-          },
-          {
-            "product": "Rack & Pinion Assembly",
-            "torque": "—",
-            "voltage": "—",
-            "ip": "Galvanized steel",
-            "bestFor": "Linear drive for vents and screens (M4, 2000mm)"
+            "bestFor": "Sidewall film ventilation and perimeter blackout walls"
           }
         ]
       }
     },
+    "productDetail": {
+      "requestQuote": "Request project quote",
+      "whatsappEngineer": "WhatsApp Engineer",
+      "specsHeading": "Engineering Specifications",
+      "applicationsHeading": "Commercial Greenhouse Applications",
+      "integrationHeading": "Sizing & Integration Guidance",
+      "relatedHeading": "Related Greenhouse Components",
+      "backToCatalog": "All products"
+    },
     "aboutPage": {
       "h1a": "Greenhouse",
-      "h1b": "Automation",
-      "h1c": "Excellence",
-      "intro": "Based in Changzhou — the global greenhouse components capital. 12+ years of precision motor manufacturing for commercial greenhouse projects worldwide.",
+      "h1b": "Shading & Drive",
+      "h1c": "Engineering",
+      "intro": "Specialized B2B export supplier of 99.9% photoperiod blackout screens, aluminized climate curtains, and IP65 rack-and-pinion drive systems for commercial Venlo and multi-span greenhouses.",
       "tech": {
-        "h2a": "Changzhou",
-        "h2b": "Production",
-        "h2c": " Base",
-        "intro": "Our 30,000 sqm facility houses complete in-house motor production — from copper wire winding to final assembly and load testing.",
+        "h2a": "Coordinated",
+        "h2b": "Drive & Screen",
+        "h2c": "Engineering",
+        "intro": "Operating from China's Changzhou greenhouse hardware cluster, we coordinate gearmotor torque sizing, hot-dip galvanized rack assemblies, and custom-width screen lamination under one bill of materials.",
         "capabilities": [
-          "CNC Machining",
-          "Motor Winding Line",
-          "Gear Hobbing",
-          "Assembly Line",
-          "Load Test Bench",
-          "IP Test Chamber",
-          "Noise Test Room",
-          "Quality Lab"
+          "Span & Torque Calculation",
+          "Custom Screen Width Cutting",
+          "IP65 Gearbox Load Testing",
+          "Dual Limit Switch Calibration",
+          "Hot-Dip Galvanized Rack Supply",
+          "Climate Computer Wiring Diagrams",
+          "MODBUS RS485 Control Panels",
+          "Export Consolidation & Spares"
         ],
-        "factoryAlt": "Commercial greenhouse production facility under a sun screen"
+        "factoryAlt": "Modern commercial Venlo glass greenhouse interior equipped with automated overhead climate shade screens"
       },
       "solutions": {
-        "h2": "One supplier for every system",
+        "h2": "Matched subsystems for commercial greenhouse builds",
         "items": [
           {
-            "title": "Shading Motors & Drives",
-            "desc": "24V DC blackout screen motors, 3-phase 200NM gear motors, and rack & pinion assemblies. IP65 rated for greenhouse environments."
+            "title": "99.9% Blackout & Energy Screens",
+            "desc": "Three-layer photoperiod blackout fabrics and aluminized thermal strips cut to 3.2 m, 4.0 m, 4.8 m, or custom multi-span truss widths."
           },
           {
-            "title": "Screen Fabrics & Materials",
-            "desc": "100% blackout aluminum-laminated PET fabrics. UV-stabilized, flame retardant M2/B1 certified, anti-mold. 10-year warranty."
+            "title": "Rack-and-Pinion & Tubular Drives",
+            "desc": "200–600 Nm Venlo three-phase gearmotors, 60 Nm 24V DC motors, 120 Nm sidewall roll-up drives, and hot-dip galvanized M4 racks."
           },
           {
-            "title": "Climate Controllers & IoT",
-            "desc": "Multi-zone automation with MODBUS RS485. PID vent control. Cloud dashboard with temp, humidity, CO2, and PAR light sensing."
+            "title": "Climate Control & Integration",
+            "desc": "Multi-zone MODBUS RS485 control cabinets and relay/0-10V motor interfaces ready for Priva, Hoogendoorn, Ridder, and Argus systems."
           }
         ]
       },
       "faq": {
-        "h2a": "Greenhouse Shading",
-        "h2b": "Questions",
+        "h2a": "Engineering",
+        "h2b": "FAQ",
         "items": [
           {
-            "q": "What is the difference between a blackout screen motor and a standard roll-up motor?",
-            "a": "Blackout screen motors require higher torque (60NM+) and precise positioning control because the screen fabric is heavier (200-300g/m2 with aluminum lamination) and must achieve 100% light seal. Our blackout motors feature integrated limit switches, soft-start/stop to prevent fabric tearing, and optional MODBUS feedback for climate controller integration. Standard roll-up motors (60-120NM) are designed for sidewall ventilation and lighter shade screens."
+            "q": "What is the difference between a photoperiod blackout screen and an aluminized energy screen?",
+            "a": "A photoperiod blackout screen uses opaque 3-layer black/white/aluminized lamination engineered to reach 99.9% light deprivation for flower induction, whereas an aluminized energy screen uses reflective aluminum and clear polyester strips to balance daytime solar shading (50-75%) with nighttime radiant heat savings (55-75%)."
           },
           {
-            "q": "How long do greenhouse gear motors typically last?",
-            "a": "VERDANT motors are rated for 50,000+ hours of operation — equivalent to 10+ years in a typical commercial greenhouse. Key longevity factors include: IP65 sealed housing (prevents humidity ingress), helical gear design (lower friction than worm gears), and thermal overload protection with auto-reset. All motors undergo 72-hour continuous load testing before shipment."
+            "q": "How do you size a rack-and-pinion gearmotor for a Venlo greenhouse?",
+            "a": "We calculate total push-pull shaft torque from bay width (3.2-4.8 m), total pull length, fabric gram weight, simultaneous bay count per shaft, and friction safety margin. Small zones use 200 Nm units, while wide Venlo blocks typically specify 450 Nm or 600 Nm three-phase gearmotors."
           },
           {
-            "q": "Can your systems handle desert greenhouse conditions?",
-            "a": "Yes. Our motors are rated for -20°C to +70°C ambient operation. For Middle Eastern desert greenhouse projects, we specify high-temperature grease, enhanced UV-stabilized cable sheathing, and dust-sealed enclosures. Our blackout fabrics include aluminum foil lamination that reflects 95%+ of solar radiation — critical for desert climate control."
+            "q": "Can your screens and drives handle high-humidity or desert greenhouse climates?",
+            "a": "Yes. Drive enclosures are sealed to IP65 against condensation and washdown, while aluminized outer surfaces reflect high solar loads in arid regions. For high-humidity crops, open-strip thermal screens or dual-layer venting sequences prevent condensation drip."
           },
           {
-            "q": "Do you provide installation support for overseas greenhouse projects?",
-            "a": "We provide complete installation manuals, wiring diagrams, and CAD layout drawings with every order. For large commercial projects (20+ motors), we can arrange on-site commissioning support through our partner network. Remote video support is available for all orders. Our engineering team speaks English and can guide your local installation crew through video call during your business hours."
+            "q": "Do you supply complete wiring diagrams and BOM lists for overseas installers?",
+            "a": "Yes. Every project quotation includes a matched bill of materials (motors, racks, pinions, couplings, screen rolls, edge profiles) along with motor wiring schematics, limit-switch adjustment guides, and remote video commissioning support."
           },
           {
-            "q": "What makes Changzhou the right manufacturing location for greenhouse components?",
-            "a": "Changzhou (Jiangsu province) is the world's largest manufacturing cluster for greenhouse motors, gearboxes, and screen fabrics — supplying over 70% of global greenhouse automation components. Our location gives us direct access to the most advanced motor winding facilities, CNC gear hobbing shops, and fabric coating lines in the world, with significantly shorter supply chains and lower costs than European manufacturers."
+            "q": "Can VERDANT motors integrate with existing Priva, Hoogendoorn, or Ridder computers?",
+            "a": "Yes. Our gearmotors support standard forward/reverse dry-contact control with internal mechanical operating and safety limit switches, plus optional 10 kOhm potentiometer feedback or RS485 MODBUS modules."
           }
         ]
       }
     },
     "contactPage": {
-      "thankH1a": "Thank",
-      "thankH1b": "you!",
-      "thankIntro": "Our engineering team will respond within 24 hours.",
+      "thankH1a": "Inquiry",
+      "thankH1b": "received",
+      "thankIntro": "Our greenhouse engineering desk will review your project parameters and reply within 24-48 hours.",
       "refPrefix": "REF:",
-      "h1a": "Request a",
-      "h1b": "quote",
-      "intro": "Tell us about your greenhouse project. Our engineers will provide specifications, pricing, and lead time within 24-48 hours.",
+      "h1a": "Request an",
+      "h1b": "engineering quote",
+      "intro": "Share your greenhouse bay dimensions, span count, and target shading or blackout requirement. We return matched specifications, torque sizing, and export pricing within 24-48 hours.",
       "form": {
         "nameLabel": "Name *",
-        "namePlaceholder": "Full name",
-        "emailLabel": "Email *",
-        "emailPlaceholder": "email@company.com",
-        "companyLabel": "Company",
-        "companyPlaceholder": "Company name",
-        "phoneLabel": "Phone",
-        "phonePlaceholder": "+1 (555) 000-0000",
-        "messageLabel": "Project details *",
-        "messagePlaceholder": "Greenhouse dimensions, crop type, climate zone, required automation scope...",
-        "submit": "Submit inquiry"
+        "namePlaceholder": "Your full name",
+        "emailLabel": "Work Email *",
+        "emailPlaceholder": "name@company.com",
+        "companyLabel": "Company / Grower",
+        "companyPlaceholder": "Greenhouse builder or farm name",
+        "phoneLabel": "Phone / WhatsApp",
+        "phonePlaceholder": "+1 (786) 408-2951",
+        "productLabel": "System of Interest",
+        "productPlaceholder": "Select a screen, gearmotor, or complete system (optional)",
+        "messageLabel": "Project Dimensions & Requirements *",
+        "messagePlaceholder": "Example: 4.0 m Venlo bays x 6 spans x 80 m length, 99.9% blackout + aluminized energy screen, 380V 3-phase...",
+        "validationHint": "Please complete all required fields with a valid email address and project details.",
+        "submit": "Submit engineering inquiry"
       },
-      "direct": "Direct contact",
-      "hq": "Changzhou HQ",
-      "whatsappTitle": "WhatsApp chat",
-      "whatsappSub": "Instant response during business hours",
+      "direct": "Direct engineering desk",
+      "hq": "Supply & Export Hub",
+      "whatsappTitle": "WhatsApp Engineering Chat",
+      "whatsappSub": "Direct reply for sizing & samples",
       "lines": {
         "items": [
           {
-            "title": "Shading motors",
-            "desc": "24V DC to 380V 3-phase. 60NM to 200NM. IP65 sealed for high-humidity greenhouse environments."
+            "title": "Blackout & Energy Screens",
+            "desc": "99.9% photoperiod blackout curtains and 55-75% aluminized energy-saving screens in custom Venlo bay widths."
           },
           {
-            "title": "Drive components",
-            "desc": "Rack & pinion assemblies, limit switches, cable systems. Galvanized steel, modular design."
+            "title": "Rack & Pinion Drives",
+            "desc": "200-600 Nm IP65 three-phase gearmotors, 24V DC tubular motors, 120 Nm roll-up units, and galvanized M4 racks."
           },
           {
-            "title": "Climate control",
-            "desc": "Multi-zone IoT controllers. MODBUS RS485. Cloud dashboard. PID vent positioning."
+            "title": "Climate Control Panels",
+            "desc": "Multi-zone RS485 MODBUS controllers and climate-computer compatible relay/0-10V interfaces."
           }
         ]
       },
       "faq": {
-        "h2a": "Ordering &",
-        "h2b": "shipping",
+        "h2a": "Quotation &",
+        "h2b": "delivery FAQ",
         "items": [
           {
-            "q": "What information do I need to provide for a greenhouse motor quote?",
-            "a": "For an accurate quotation, please provide: greenhouse dimensions (length x width x gutter height), number of spans, crop type, climate zone, and the specific function (shading / ventilation / blackout). If you have a greenhouse layout drawing, attaching it will help our engineers recommend the optimal motor configuration and quantity."
+            "q": "What project dimensions help you prepare the fastest quotation?",
+            "a": "Provide greenhouse type (Venlo glass, polycarbonate, or multi-span film), bay width, number of bays, house length, target blackout or shading rate, and local voltage (380-415V 3-phase or 24V DC)."
           },
           {
-            "q": "How quickly can I receive a shipment for my greenhouse project?",
-            "a": "Standard motors and fabrics ship within 15-25 days. Custom torque/speed configurations add 3-5 days for engineering review. Full-container greenhouse projects ship from Shanghai/Ningbo with 25-day average transit to US West Coast. We coordinate with your construction timeline to ensure components arrive before installation begins."
+            "q": "Can you supply fabric swatches and sample gearmotors before a full project order?",
+            "a": "Yes. Aluminized thermal and 99.9% blackout fabric sample books ship via international courier, and sample drive motors can be dispatched for bench evaluation prior to container consolidation."
           },
           {
-            "q": "What warranty do VERDANT motors include?",
-            "a": "All VERDANT motors carry a 3-year warranty against manufacturing defects. Gearboxes are rated for 50,000+ hours. Screen fabrics carry a 10-year UV degradation warranty. We maintain spare parts inventory for all current models and provide technical support throughout the warranty period via email, WhatsApp, and video call."
+            "q": "What shipping terms and spare parts support are available?",
+            "a": "We quote EXW, FOB, CIF, or DDP depending on destination port and container volume, and recommend a 3-5% spare kit of limit switches, pinions, and couplings for uninterrupted seasonal operation."
           }
         ]
       }
@@ -523,7 +987,7 @@
       "titleA": "Privacy",
       "titleB": "Policy",
       "intro": "This policy explains what personal information we collect when you use this website or contact us, why we collect it, and the choices you have.",
-      "updated": "December 6, 2026",
+      "updated": "December 29, 2026",
       "blocks": [
         {
           "h2": "1. Who we are"
@@ -640,7 +1104,7 @@
       "titleA": "Terms of",
       "titleB": "Service",
       "intro": "These terms govern your use of this website. Sales of products are governed by the quotation and sales contract agreed with you.",
-      "updated": "December 6, 2026",
+      "updated": "December 29, 2026",
       "blocks": [
         {
           "h2": "1. Agreement to these terms"

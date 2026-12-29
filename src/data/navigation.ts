@@ -7,33 +7,33 @@ export const navLinks = [
 ];
 
 /**
- * Brand identity stays identical in every locale: the name is not transliterated
- * and phone/email/whatsapp never change. `address` and `tagline` are presented
- * per locale through `copy.brand` (messages/*.json).
+ * Brand identity stays identical across every locale: unified sales@100shade.com
+ * and WhatsApp +1 (786) 408-2951. Address and tagline localize through messages/*.json.
  */
 export const companyInfo = {
   name: "VERDANT AUTOMATION",
   shortName: "VERDANT",
-  phone: "+86-519-8888-0000",
+  domain: "100shade.com",
+  phone: "+1 (786) 408-2951",
+  phoneHref: "tel:+17864082951",
   email: "sales@100shade.com",
-  whatsapp: "+86-139-0000-0000",
-  address:
-    "No. 168, Taihu East Road, Changzhou, Jiangsu, China — Global Greenhouse Components Hub",
+  emailHref: "mailto:sales@100shade.com",
+  whatsapp: "+1 (786) 408-2951",
+  whatsappUrl: "https://wa.me/17864082951",
+  address: "Global Commercial Greenhouse Shading & Drive Engineering Supply",
 };
 
-/** Numeric KPIs; the human-readable labels live per locale in `copy.stats`. */
+/** Verified engineering performance metrics (no unverified factory area or project claims). */
 export const stats = [
-  { value: 12, suffix: "+" },
-  { value: 30000, suffix: "㎡" },
-  { value: 500, suffix: "+" },
-  { value: 99.2, suffix: "%" },
+  { prefix: "", value: 99.9, suffix: "%" },
+  { prefix: "", value: 75, suffix: "%" },
+  { prefix: "", value: 600, suffix: " Nm" },
+  { prefix: "IP", value: 65, suffix: "" },
 ];
 
-export const certifications = [
-  "CE Certified",
-  "UL Listed Motors",
-  "IP65 Waterproof",
-  "ISO 9001:2015",
-  "RoHS Compliant",
-  "TUV Rheinland",
+export const engineeringStandards = [
+  "IP65 Sealed Drive Housings",
+  "DIN 4102 B1 / NTA 8825 FR Fabric Options",
+  "MODBUS RS485 & 0-10V Climate Control",
+  "Venlo & Multi-Span Modular Fit",
 ];

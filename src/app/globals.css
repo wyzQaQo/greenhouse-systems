@@ -3,32 +3,53 @@
 /* ============================================
    LIQUID GLASS + ORGANIC TECH DESIGN SYSTEM
    Greenhouse Shading & Drive Systems B2B
+   Modern Web Guidance (GoogleChrome) Enhanced
    ============================================ */
+
+/* 1. Cross-document View Transitions */
+@view-transition {
+  navigation: auto;
+}
+
 :root {
+  /* 4. Smooth intrinsic sizing (e.g. <details> expand/collapse) */
+  interpolate-size: allow-keywords;
+
   --bg-deep: #0A1A0F;
   --bg-surface: #0F2415;
   --bg-glass: rgba(15, 36, 21, 0.6);
   --fg-primary: #E8F5E9;
   --fg-secondary: #81C784;
-  --fg-muted: #7FA88C; /* was #4A7C59 = 3.70:1 (fails WCAG AA); now 6.75:1 */
+  --fg-muted: #7FA88C; /* 6.75:1 contrast on #0A1A0F */
   --accent: #F59E0B;
   --accent-glow: #FBBF24;
   --border: rgba(255, 255, 255, 0.08);
   --border-glow: rgba(245, 158, 11, 0.3);
-  --glass-bg: rgba(15, 36, 21, 0.4);
+  --glass-bg: rgba(15, 36, 21, 0.45);
   --glass-border: rgba(255, 255, 255, 0.12);
   --glass-highlight: rgba(255, 255, 255, 0.06);
 }
 
-/* Reset must live in @layer base so Tailwind v4 utility classes (padding-*/margin-*)
-   can override it. An un-layered `*{padding:0}` beats every utility because
-   un-layered styles always win over layered styles, zeroing ALL pt-*/pb-*/px-*
-   site-wide — the root cause of the hero collapsing into the navbar. */
+/* Reset lives in @layer base so Tailwind v4 utilities override it */
 @layer base {
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 }
-html { scroll-behavior: smooth; background: var(--bg-deep); color: var(--fg-primary); }
-body { background: var(--bg-deep); overflow-x: hidden; min-height: 100dvh; }
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg-deep);
+  color: var(--fg-primary);
+}
+
+body {
+  background: var(--bg-deep);
+  overflow-x: hidden;
+  min-height: 100dvh;
+}
 
 /* Aurora Background */
 body::before {
@@ -46,6 +67,154 @@ body::before {
     radial-gradient(ellipse at 50% 80%, rgba(76, 175, 80, 0.05) 0%, transparent 50%);
 }
 
+/* 2. Modern Typography Wrapping */
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.font-display {
+  font-weight: 700;
+}
+
+/* 3. Offscreen rendering deferral for below-the-fold sections */
+.defer-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* 4. Smooth native <details> disclosure via interpolate-size */
+details::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition:
+    block-size 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    content-visibility 260ms allow-discrete;
+}
+
+details[open]::details-content {
+  block-size: auto;
+}
+
+details[open] .details-chevron {
+  transform: rotate(45deg);
+}
+
+/* 5. Deferred form validation (:user-invalid / :has(:user-invalid)) & auto-sizing textarea */
+.rfq-form textarea {
+  field-sizing: content;
+  min-block-size: 7.5rem;
+  max-block-size: 20rem;
+}
+
+.rfq-form :is(input, textarea, select):user-invalid {
+  border-color: #f87171;
+  box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.18);
+}
+
+.rfq-form :is(input, textarea, select):user-valid {
+  border-color: rgba(129, 199, 132, 0.45);
+}
+
+.rfq-invalid-hint {
+  display: none;
+}
+
+.rfq-form:has(:user-invalid) .rfq-invalid-hint {
+  display: block;
+}
+
+/* 6. Container queries for modular product & engineering cards */
+.cq-card {
+  container-type: inline-size;
+}
+
+.cq-spec-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+@container (min-width: 280px) {
+  .cq-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 7a. Pure CSS Scroll-Driven Reading Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 70;
+  pointer-events: none;
+  background: linear-gradient(90deg, #4CAF50 0%, #F59E0B 65%, #FBBF24 100%);
+  transform-origin: 0% 50%;
+  transform: scaleX(0);
+  opacity: 0;
+}
+
+@supports (animation-timeline: scroll()) {
+  .scroll-progress {
+    opacity: 1;
+    animation: reading-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+@keyframes reading-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* 7b. Native Popover API (popover="auto") quick inquiry sheet */
+.quick-inquiry-popover[popover] {
+  position: fixed;
+  inset: auto 1.25rem 5.25rem auto;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  border-radius: 1rem;
+  background: rgba(10, 26, 15, 0.96);
+  color: var(--fg-primary);
+  width: min(22rem, calc(100vw - 2rem));
+  box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition:
+    opacity 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    display 180ms allow-discrete,
+    overlay 180ms allow-discrete;
+}
+
+.quick-inquiry-popover[popover]:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .quick-inquiry-popover[popover]:popover-open {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
 /* Shade-screen slat texture (hero visual) */
 .shade-slats {
   background-image: repeating-linear-gradient(
@@ -55,24 +224,32 @@ body::before {
     transparent 2px,
     transparent 14px
   );
-  opacity: 0.5;
+  opacity: 0.45;
 }
 
-/* One-time "screen closes" sweep — stops at full opacity, no idle loop */
+/* One-time "screen closes" sweep */
 .shade-sweep {
   background: linear-gradient(180deg, #E8F5E9 0%, #81C784 100%);
   transform-origin: top;
   transform: scaleY(1);
-  opacity: 0.08;
+  opacity: 0.1;
   transition: transform 1.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.6s ease;
 }
+
 .shade-slats + .shade-sweep,
 .shade-slats ~ .shade-sweep {
   animation: shade-close 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards;
 }
+
 @keyframes shade-close {
-  0%   { transform: scaleY(1); opacity: 0.08; }
-  100% { transform: scaleY(0); opacity: 0; }
+  0% {
+    transform: scaleY(1);
+    opacity: 0.1;
+  }
+  100% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
 }
 
 /* Glass Panel */
@@ -101,8 +278,7 @@ body::before {
   box-shadow: 0 0 40px rgba(245, 158, 11, 0.1), 0 0 80px rgba(76, 175, 80, 0.05);
 }
 
-/* Section label — still used by the interior pages (about/contact/products);
-   kept so the homepage redesign does not regress them. */
+/* Section label */
 .section-tag {
   display: inline-flex;
   align-items: center;
@@ -117,7 +293,7 @@ body::before {
   background: rgba(245, 158, 11, 0.05);
 }
 
-/* Glass button — restrained, animates transform/opacity only */
+/* Glass button */
 .btn-glass {
   display: inline-flex;
   align-items: center;
@@ -134,7 +310,10 @@ body::before {
   color: var(--fg-primary);
   backdrop-filter: blur(10px);
   cursor: pointer;
-  transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms cubic-bezier(0.22, 1, 0.36, 1), transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .btn-glass:hover {
@@ -156,14 +335,16 @@ body::before {
   box-shadow: 0 0 40px rgba(245, 158, 11, 0.5);
 }
 
-/* Glass card — animates border/transform only */
+/* Glass card */
 .glass-card {
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   border-radius: 16px;
   backdrop-filter: blur(16px);
   padding: 2rem;
-  transition: border-color 200ms cubic-bezier(0.22, 1, 0.36, 1), transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .glass-card:hover {
@@ -171,26 +352,51 @@ body::before {
   transform: translateY(-2px);
 }
 
-/* Typography */
-h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.1; }
-.font-display { font-weight: 700; }
-
 /* Selection */
-::selection { background: var(--accent); color: #000; }
+::selection {
+  background: var(--accent);
+  color: #000;
+}
 
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--bg-deep); }
-::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.1); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+::-webkit-scrollbar {
+  width: 6px;
+}
 
-/* ---- Reduced motion: kill all animation/transitions ---- */
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* ---- Reduced motion: honor user preference across all animations & view transitions ---- */
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
+  @view-transition {
+    navigation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+
+  .scroll-progress {
+    display: none;
+  }
+
   .shade-sweep {
     animation: none !important;
     transform: scaleY(0) !important;
