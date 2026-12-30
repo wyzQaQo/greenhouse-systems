@@ -274,7 +274,7 @@ export default async function ProductDetailPage({ params }: Props) {
                 href={`/products/${item.slug}`}
                 className="cq-card glass-card !p-0 overflow-hidden flex flex-col group"
               >
-                <div className="h-44 overflow-hidden">
+                <div className="aspect-[4/3] overflow-hidden">
                   <img
                     src={item.img}
                     alt={item.imageAlt}
