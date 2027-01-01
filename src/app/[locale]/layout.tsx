@@ -57,10 +57,8 @@ export default async function LocaleLayout({ children, params }: Props) {
     telephone: companyInfo.phone,
     email: companyInfo.email,
     address: {
-      streetAddress: "Taihu East Road, Wujin District",
       addressLocality: "Changzhou",
       addressRegion: "Jiangsu",
-      postalCode: "213000",
       addressCountry: "CN",
     },
     sameAs: [companyInfo.whatsappUrl],
