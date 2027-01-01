@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -14,41 +13,12 @@ import {
 } from "@/data/products";
 import { baseMetadata } from "@/lib/i18n-meta";
 import { getCopyForLocale } from "@/lib/site-copy";
+import { renderBodyText, stripBodyLinks } from "@/lib/body-text";
 import {
   buildProductSchema,
   buildBreadcrumbSchema,
   renderJSONLD,
 } from "@/lib/seo-schema";
-
-/**
- * Render a localized paragraph string that may carry editorial internal links
- * written as literal `<Link href="/products/<slug>">anchor text</Link>` tags.
- * Tags are split into alternating text and <Link> segments so the href stays
- * locale-prefixed through next-intl's Link while the surrounding copy is plain.
- */
-function renderBodyText(text: string) {
-  const parts = text.split(/(<Link href="\/products\/[^"]+">[^<]*<\/Link>)/);
-  const out: Array<string | ReactNode> = [];
-  let key = 0;
-  for (const part of parts) {
-    if (!part) continue;
-    const m = part.match(/^<Link href="\/products\/([^"]+)">([^<]*)<\/Link>$/);
-    if (m) {
-      out.push(
-        <Link
-          key={`body-link-${key++}`}
-          href={`/products/${m[1]}`}
-          className="text-[#F59E0B] underline underline-offset-2 hover:text-[#FFB347]"
-        >
-          {m[2]}
-        </Link>
-      );
-    } else {
-      out.push(part);
-    }
-  }
-  return out;
-}
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
@@ -106,7 +76,7 @@ export default async function ProductDetailPage({ params }: Props) {
 
   const productSchema = buildProductSchema({
     name: product.name,
-    description: product.desc,
+    description: stripBodyLinks(product.desc),
     image: `${SITE_URL}${product.img}`,
     url: `${SITE_URL}/${locale}/products/${product.slug}`,
     sku: product.slug.toUpperCase(),
@@ -320,7 +290,7 @@ export default async function ProductDetailPage({ params }: Props) {
                     {item.name}
                   </h3>
                   <p className="mt-2 text-xs leading-relaxed text-[#81C784]">
-                    {item.desc}
+                    {stripBodyLinks(item.desc)}
                   </p>
                 </div>
               </Link>

@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { companyInfo, stats } from "@/data/navigation";
 import { resolveLocalizedProducts } from "@/data/products";
 import { useCopy } from "@/lib/use-copy";
+import { stripBodyLinks } from "@/lib/body-text";
 
 export default function HomePage() {
   return (
@@ -169,7 +170,7 @@ function ProductShowcase() {
                     {p.name}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#81C784]">
-                    {p.desc}
+                    {stripBodyLinks(p.desc)}
                   </p>
                   <span className="mt-auto pt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#F59E0B]">
                     {c.home.products.viewProduct} <span aria-hidden="true">&rarr;</span>
