@@ -7,6 +7,7 @@ import { baseMetadata, pageSeo } from "@/lib/i18n-meta";
 import { getCopyForLocale } from "@/lib/site-copy";
 import { SITE_URL } from "@/data/seo";
 import { resolveLocalizedProducts } from "@/data/products";
+import { stripBodyLinks } from "@/lib/body-text";
 import {
   buildProductSchema,
   buildBreadcrumbSchema,
@@ -44,7 +45,7 @@ export default async function SectionLayout({ children, params }: Props) {
       position: i + 1,
       item: buildProductSchema({
         name: p.name,
-        description: p.desc,
+        description: stripBodyLinks(p.desc),
         image: `${SITE_URL}${p.img}`,
         url: `${SITE_URL}/${locale}/products/${p.slug}`,
         sku: p.slug.toUpperCase(),

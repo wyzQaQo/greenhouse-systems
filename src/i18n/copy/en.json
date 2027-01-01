@@ -209,7 +209,7 @@
       {
         "name": "99.9% Photoperiod Blackout Screen",
         "tag": "99.9% BLACKOUT | 3-LAYER | FR OPTION",
-        "desc": "Commercial light-deprivation screen with 3-layer black/white/aluminum construction for photoperiod cropping, zero light-bleed bay closure, and high thermal retention.",
+        "desc": "Commercial light-deprivation screen with 3-layer black/white/aluminum construction for photoperiod cropping, zero light-bleed bay closure, and high thermal retention. Paired equipment: the <Link href=\"/products/multi-zone-climate-controller\">multi-zone greenhouse climate controller</Link>.",
         "imageAlt": "Commercial greenhouse automated 99.9% photoperiod blackout light-deprivation screen curtain",
         "seoTitle": "99.9% Photoperiod Blackout Greenhouse Screen | 100shade",
         "seoDescription": "Commercial 99.9% light-deprivation blackout screen for photoperiod greenhouses. 3-layer black/white/aluminized fabric, FR B1/NTA 8825 option, custom bays.",
@@ -271,12 +271,12 @@
           "Dual-screen Venlo retrofits combining nighttime blackout with daytime solar reflection",
           "University and seed-breeding photoperiod research compartments"
         ],
-        "integrationNotes": "For true 99.9% bay sealing, pair with aluminum lead-edge profiles, perimeter light-trap skirts, and gable drop curtains. Drive sizing should account for 250-285 g/m2 fabric load plus humidity drag across long Venlo trusses."
+        "integrationNotes": "For true 99.9% bay sealing, pair with aluminum lead-edge profiles, perimeter light-trap skirts, and gable drop curtains. Drive sizing should account for 250-285 g/m2 fabric load plus humidity drag across long Venlo trusses. Paired equipment: the <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Venlo 600 Nm rack-and-pinion screen gearmotor</Link>."
       },
       {
         "name": "Aluminized Energy-Saving Climate Screen",
         "tag": "55-75% SAVING | VENLO | UV STABLE",
-        "desc": "Reflective aluminized polyester strip screen designed for Venlo and multi-span greenhouses to cut winter heating bills and prevent summer leaf scorch.",
+        "desc": "Reflective aluminized polyester strip screen designed for Venlo and multi-span greenhouses to cut winter heating bills and prevent summer leaf scorch. Paired equipment: the <Link href=\"/products/three-phase-gear-motor-200nm\">3-phase 200 Nm ventilation and shade gearmotor</Link>.",
         "imageAlt": "Aluminized thermal energy-saving climate screen installed inside a commercial Venlo greenhouse",
         "seoTitle": "Aluminized Energy-Saving Greenhouse Screen | 100shade",
         "seoDescription": "Aluminized thermal climate screen for Venlo and multi-span greenhouses. Save 55-75% nighttime heating energy with 50-75% daytime shading options.",
@@ -338,12 +338,12 @@
           "Dual-layer climate stacks (upper daytime shade screen + lower nighttime thermal blanket)",
           "Nursery propagation bays requiring uniform diffused light and stable leaf temperature"
         ],
-        "integrationNotes": "Select open-structure aluminized strips when daytime humidity ventilation is critical, or closed-structure strips for maximum overnight infrared retention. Compatible with both wire-cable and push-pull rack-and-pinion drives."
+        "integrationNotes": "Select open-structure aluminized strips when daytime humidity ventilation is critical, or closed-structure strips for maximum overnight infrared retention. Compatible with both wire-cable and push-pull rack-and-pinion drives. Paired equipment: the <Link href=\"/products/galvanized-rack-pinion-assembly\">hot-dip galvanized rack-and-pinion drive assembly</Link>."
       },
       {
         "name": "Venlo Rack-and-Pinion Screen Gearmotor",
         "tag": "200–600 NM | 380V 3-PH | IP65",
-        "desc": "High-torque three-phase helical gearmotor engineered for wide-span push-pull rack-and-pinion screen drives in Venlo and multi-span commercial greenhouses.",
+        "desc": "High-torque three-phase helical gearmotor engineered for wide-span push-pull rack-and-pinion screen drives in Venlo and multi-span commercial greenhouses. Paired equipment: the <Link href=\"/products/galvanized-rack-pinion-assembly\">galvanized steel rack-and-pinion drive assembly</Link>.",
         "imageAlt": "Heavy-duty three-phase greenhouse rack and pinion drive gearmotor with sealed IP65 gearbox",
         "seoTitle": "Venlo Rack & Pinion Screen Gearmotor 600Nm | 100shade",
         "seoDescription": "IP65 200-600 Nm three-phase rack-and-pinion screen drive gearmotor for Venlo and multi-span greenhouses. Precision rotary limit switches, 3-5 RPM output.",
@@ -405,12 +405,12 @@
           "Roof ridge vent and truss-mounted rack-and-pinion actuators",
           "Retrofit replacements for commercial greenhouse screen drive lines"
         ],
-        "integrationNotes": "Mount centrally on the main torque shaft via flexible chain couplings to equalize torsional deflection across spans. Standard contactor reversing panels or climate computers connect directly to the built-in rotary limit cam box."
+        "integrationNotes": "Mount centrally on the main torque shaft via flexible chain couplings to equalize torsional deflection across spans. Standard contactor reversing panels or climate computers connect directly to the built-in rotary limit cam box. Paired equipment: the <Link href=\"/products/multi-zone-climate-controller\">multi-zone greenhouse climate controller</Link>."
       },
       {
         "name": "24V DC Blackout Screen Motor",
         "tag": "IP65 | 60 NM | SILENT",
-        "desc": "Compact 24V DC internal tubular drive motor for narrow-bay blackout and energy screens, featuring sealed IP65 protection and low-voltage control safety.",
+        "desc": "Compact 24V DC internal tubular drive motor for narrow-bay blackout and energy screens, featuring sealed IP65 protection and low-voltage control safety. Paired equipment: the <Link href=\"/products/photoperiod-blackout-screen-999\">99.9% photoperiod blackout screen</Link>.",
         "imageAlt": "24V DC electric greenhouse blackout screen motor with IP65 sealed housing",
         "seoTitle": "24V DC Blackout Screen Motor 60Nm IP65 | 100shade",
         "seoDescription": "Quiet 24V DC 60 Nm IP65 greenhouse blackout screen motor for light-deprivation bays up to 50 m. Smooth start/stop and MODBUS RS485 controller ready.",
@@ -463,12 +463,12 @@
           "Research compartments requiring quiet low-voltage screen actuation",
           "Internal horizontal energy screens without three-phase power drops"
         ],
-        "integrationNotes": "Pair with a regulated 24V DC DIN-rail power supply sized for simultaneous motor startup current across grouped bays."
+        "integrationNotes": "Pair with a regulated 24V DC DIN-rail power supply sized for simultaneous motor startup current across grouped bays. Paired equipment: the <Link href=\"/products/aluminized-energy-climate-screen\">aluminized energy-saving climate screen</Link>."
       },
       {
         "name": "3-Phase Ventilation & Shade Gearmotor",
         "tag": "380V | 200 NM | S1 DUTY",
-        "desc": "Compact three-phase 200 Nm gearmotor built for continuous roof ventilation, rack-and-pinion shading, and mid-span commercial greenhouse drives.",
+        "desc": "Compact three-phase 200 Nm gearmotor built for continuous roof ventilation, rack-and-pinion shading, and mid-span commercial greenhouse drives. Paired equipment: the <Link href=\"/products/aluminized-energy-climate-screen\">aluminized energy-saving climate screen</Link>.",
         "imageAlt": "Three-phase 200 Nm commercial greenhouse shading and roof ventilation gearmotor",
         "seoTitle": "3-Phase 200Nm Greenhouse Gearmotor IP65 | 100shade",
         "seoDescription": "Industrial 380V three-phase 200 Nm gearmotor for greenhouse rack-and-pinion shading and roof vents. S1 duty, IP65 sealed housing, 1:800 reduction.",
@@ -521,12 +521,12 @@
           "Continuous roof ridge vent lines on multi-span glass and PC greenhouses",
           "Sidewall rack vent actuators in high-wind agricultural zones"
         ],
-        "integrationNotes": "Verify torque tube diameter (1 inch or 1.25 inch galvanized pipe) before ordering drive shaft adapters and mounting brackets."
+        "integrationNotes": "Verify torque tube diameter (1 inch or 1.25 inch galvanized pipe) before ordering drive shaft adapters and mounting brackets. Paired equipment: the <Link href=\"/products/galvanized-rack-pinion-assembly\">galvanized rack-and-pinion drive assembly</Link>."
       },
       {
         "name": "Roll-Up Sidewall Ventilation Motor",
         "tag": "120 NM | LIMIT SWITCH | QUIET",
-        "desc": "High-torque roll-up film and curtain motor with built-in mechanical limit switches for greenhouse sidewall ventilation and light-deprivation drop walls.",
+        "desc": "High-torque roll-up film and curtain motor with built-in mechanical limit switches for greenhouse sidewall ventilation and light-deprivation drop walls. Paired equipment: the <Link href=\"/products/heavy-duty-blackout-fabric\">heavy-duty blackout and shade cloth fabric rolls</Link>.",
         "imageAlt": "Electric greenhouse sidewall roll-up motor for film and blackout wall ventilation",
         "seoTitle": "120Nm Greenhouse Roll-Up Sidewall Motor | 100shade",
         "seoDescription": "120 Nm IP65 greenhouse roll-up motor with built-in mechanical limit switches for sidewall film ventilation and gable blackout curtains. Quiet <45 dB drive.",
@@ -579,12 +579,12 @@
           "Perimeter blackout drop-wall sealing on light-deprivation tunnels",
           "Natural cross-ventilation roof and gable roll-up vents"
         ],
-        "integrationNotes": "Always install with climbing-pipe guide brackets to prevent torque-tube twist during full-height sidewall travel."
+        "integrationNotes": "Always install with climbing-pipe guide brackets to prevent torque-tube twist during full-height sidewall travel. Paired equipment: the <Link href=\"/products/multi-zone-climate-controller\">multi-zone greenhouse climate controller</Link>."
       },
       {
         "name": "Blackout & Shade Cloth Fabric Rolls",
         "tag": "UV STABLE | CUSTOM ROLL | FR OPTION",
-        "desc": "Commercial-grade black/white polyethylene blackout sheeting and knitted HDPE shade cloth rolls tailored for greenhouse roofs, gables, and sidewalls.",
+        "desc": "Commercial-grade black/white polyethylene blackout sheeting and knitted HDPE shade cloth rolls tailored for greenhouse roofs, gables, and sidewalls. Paired equipment: the <Link href=\"/products/rollup-sidewall-motor-120nm\">120 Nm roll-up sidewall ventilation motor</Link>.",
         "imageAlt": "Commercial greenhouse blackout shade cloth fabric rolls stacked for greenhouse installation",
         "seoTitle": "Commercial Greenhouse Shade & Blackout Cloth | 100shade",
         "seoDescription": "UV-stabilized commercial greenhouse blackout film and HDPE shade cloth rolls. Custom widths, FR options, and edge taping for roof and sidewall shading.",
@@ -637,12 +637,12 @@
           "Internal gable and partition light-block curtains",
           "Nursery shade houses and outdoor hardened-crop benches"
         ],
-        "integrationNotes": "Specify whether fabric installs internally (dry/condensing) or externally (UV + wind load) so edge reinforcement and weave porosity match site conditions."
+        "integrationNotes": "Specify whether fabric installs internally (dry/condensing) or externally (UV + wind load) so edge reinforcement and weave porosity match site conditions. Paired equipment: the <Link href=\"/products/blackout-screen-motor-24v\">IP65 24V DC blackout screen motor</Link>."
       },
       {
         "name": "Multi-Zone Greenhouse Climate Controller",
         "tag": "16 ZONES | MODBUS RS485 | PID",
-        "desc": "Integrated greenhouse automation control cabinet coordinating blackout schedules, energy screens, vents, and fans using temperature, RH, CO2, and PAR sensors.",
+        "desc": "Integrated greenhouse automation control cabinet coordinating blackout schedules, energy screens, vents, and fans using temperature, RH, CO2, and PAR sensors. Paired equipment: the <Link href=\"/products/photoperiod-blackout-screen-999\">99.9% photoperiod blackout screen</Link>.",
         "imageAlt": "Industrial multi-zone commercial greenhouse climate control panel cabinet with PLC interface",
         "seoTitle": "Multi-Zone Greenhouse Climate Controller | 100shade",
         "seoDescription": "16-zone MODBUS RS485 greenhouse climate controller cabinet for automated blackout screens, energy curtains, and vents with Temp, RH, CO2, and PAR sensing.",
@@ -695,12 +695,12 @@
           "Automated solar shading and nighttime thermal closure on Venlo blocks",
           "Centralized control of motors, fans, circulation pumps, and ridge vents"
         ],
-        "integrationNotes": "Include external weather station (wind speed, rain, solar radiation) to trigger automatic storm-close protection on external shade frames and roof vents."
+        "integrationNotes": "Include external weather station (wind speed, rain, solar radiation) to trigger automatic storm-close protection on external shade frames and roof vents. Paired equipment: the <Link href=\"/products/three-phase-gear-motor-200nm\">3-phase 200 Nm ventilation and shade gearmotor</Link>."
       },
       {
         "name": "Galvanized Rack & Pinion Drive Assembly",
         "tag": "HOT-DIP GALV | M4 | 2000 MM",
-        "desc": "Precision-stamped hot-dip galvanized steel gear rack and hardened pinion housing for push-pull greenhouse shade screens and roof ventilation shafts.",
+        "desc": "Precision-stamped hot-dip galvanized steel gear rack and hardened pinion housing for push-pull greenhouse shade screens and roof ventilation shafts. Paired equipment: the <Link href=\"/products/aluminized-energy-climate-screen\">aluminized energy-saving climate screen</Link>.",
         "imageAlt": "Hot-dip galvanized steel greenhouse rack and pinion gear drive assembly for shade screens",
         "seoTitle": "Galvanized Greenhouse Rack & Pinion Assembly | 100shade",
         "seoDescription": "Hot-dip galvanized M4 steel rack and pinion drive assemblies (2000 mm) for Venlo and multi-span commercial greenhouse shading and roof ventilation systems.",
@@ -753,7 +753,7 @@
           "Continuous Venlo roof vent opener mechanisms",
           "Spare-part replacement kits for commercial greenhouse maintenance teams"
         ],
-        "integrationNotes": "Space rack-and-pinion units every 3.2 m to 4.8 m along the torque shaft to align with greenhouse trusses and avoid push-pull rod buckling."
+        "integrationNotes": "Space rack-and-pinion units every 3.2 m to 4.8 m along the torque shaft to align with greenhouse trusses and avoid push-pull rod buckling. Paired equipment: the <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">600 Nm Venlo rack-and-pinion screen gearmotor</Link>."
       }
     ],
     "specTable": {

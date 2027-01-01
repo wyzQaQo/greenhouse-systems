@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import { resolveLocalizedProducts, type ProductCategory } from "@/data/products";
 import { useCopy } from "@/lib/use-copy";
+import { stripBodyLinks } from "@/lib/body-text";
 
 type FilterValue = "all" | ProductCategory;
 
@@ -33,7 +34,7 @@ function ProductsCatalogInner() {
       if (!q) return true;
       return (
         p.name.toLowerCase().includes(q) ||
-        p.desc.toLowerCase().includes(q) ||
+        stripBodyLinks(p.desc).toLowerCase().includes(q) ||
         p.tag.toLowerCase().includes(q) ||
         p.feat.some(
           (f) => f.l.toLowerCase().includes(q) || f.v.toLowerCase().includes(q)
@@ -143,7 +144,7 @@ function ProductsCatalogInner() {
                       </h2>
                     </Link>
                     <p className="text-sm leading-relaxed text-[#81C784]">
-                      {p.desc}
+                      {stripBodyLinks(p.desc)}
                     </p>
                     <dl className="cq-spec-grid mt-4">
                       {p.feat.map((f, i) => (
