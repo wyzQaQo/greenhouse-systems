@@ -4,18 +4,17 @@
     "products": "Produkte",
     "solutions": "Lösungen",
     "technology": "Technologie",
-    "projects": "Projekte",
+    "projects": "FAQ & Projekte",
     "contact": "Kontakt",
-    "requestQuote": "Anfrage"
+    "requestQuote": "Angebot anfordern"
   },
   "footer": {
     "navigation": "Navigation",
     "contact": "Kontakt",
-    "certifications": "Zertifizierungen",
+    "certifications": "Technische Standards",
     "rights": "Alle Rechte vorbehalten",
     "privacy": "Datenschutz",
-    "terms": "Nutzungsbedingungen",
-    "imageCredits": "Bildnachweise"
+    "terms": "Nutzungsbedingungen"
   },
   "section": {
     "catalog": "PRODUKTKATALOG",
@@ -23,20 +22,20 @@
     "faq": "HÄUFIGE FRAGEN",
     "getInTouch": "KONTAKT AUFNEHMEN",
     "faqOrdering": "FRAGEN ZUR BESTELLUNG",
-    "explore": "ENTDECKEN SIE UNSERE SYSTEME",
-    "productLines": "UNSERE PRODUKTLINIEN"
+    "explore": "UNSERE SYSTEME",
+    "productLines": "PRODUKTLINIEN"
   },
   "copy": {
     "brand": {
-      "tagline": "Beschattungs- & Antriebssysteme für Erwerbsgewächshäuser",
-      "footerBrandSub": "Automatisierung",
-      "address": "Nr. 168, Taihu East Road, Changzhou, Jiangsu, China — Globales Zentrum für Gewächshauskomponenten",
-      "footerCertLine": "CE- & UL-zertifizierte Motoren für Gewächshausprojekte weltweit.",
+      "tagline": "Gewächshaus-Schirmsysteme & Zahnstangenantriebe",
+      "footerBrandSub": "Antriebstechnik",
+      "address": "Wujin, Changzhou, Jiangsu, China — Exportzentrum für Gewächshaus-Antriebe & Schirme",
+      "footerCertLine": "99,9 % Verdunkelungsschirme, aluminisierte Energieschirme und IP65-Zahnstangenantriebe für Venlo-Gewächshäuser.",
       "certifications": [
-        "CE-zertifiziert",
-        "UL-gelistete Motoren",
-        "ISO 9001:2015",
-        "IP65-wassergeschützt"
+        "IP65-geschützte Antriebsgehäuse",
+        "DIN 4102 B1 / NTA 8825 FR-Optionen",
+        "MODBUS RS485 & 0–10V Anbindung",
+        "Venlo- & Folienhaus-kompatibel"
       ]
     },
     "a11y": {
@@ -44,177 +43,406 @@
       "openMenu": "Menü öffnen",
       "closeMenu": "Menü schließen"
     },
+    "quickInquiry": {
+      "triggerLabel": "Schnellanfrage",
+      "triggerAria": "Direkte Anfrageoptionen öffnen",
+      "title": "Direktkontakt zur Technik",
+      "subtitle": "Senden Sie uns Ihre Venlo- oder Schiffbreiten für Drehmomentberechnung, Gewebemuster und Projektpreise.",
+      "closeAria": "Schnellanfrage schließen",
+      "whatsappLabel": "WhatsApp Direkt",
+      "emailLabel": "E-Mail Technik",
+      "rfqButton": "Zum Anfrageformular"
+    },
     "stats": [
       {
-        "label": "Jahre Erfahrung"
+        "label": "Photoperiodische Verdunkelung"
       },
       {
-        "label": "Produktionsfläche"
+        "label": "Nächtliche Energieeinsparung"
       },
       {
-        "label": "Gewächshausprojekte"
+        "label": "Max. Zahnstangen-Drehmoment"
       },
       {
-        "label": "Motorzuverlässigkeit"
+        "label": "Schutzart Antriebsgehäuse"
       }
     ],
     "seo": {
-      "title": "VERDANT AUTOMATION | Hersteller von Beschattungs- & Antriebssystemen für Erwerbsgewächshäuser",
-      "description": "Industrielle Motoren für Gewächshaus-Verdunkelungsschirme, Antriebe mit Zahnstange & Ritzel, Seitenwand-Aufrollmotoren und Klimacomputer. CE- & UL-zertifiziert. 500+ Projekte im Erwerbsgartenbau. Hersteller mit Sitz in Changzhou.",
+      "title": "Gewächshaus-Verdunkelungsschirme & Zahnstangenantriebe | 100shade",
+      "description": "99,9 % Verdunkelungsschirme, aluminisierte Energieschirme und IP65-Zahnstangen-Getriebemotoren (200–600 Nm) für Venlo-Gewächshäuser. Jetzt anfragen.",
       "keywords": [
-        "Hersteller von Gewächshaus-Beschattungssystemen",
-        "Getriebemotor für automatisierte Gewächshäuser",
-        "Verdunkelungssystem-Bausätze für Gewächshäuser",
-        "Gewächshaus-Aufrollmotor Großhandel",
-        "24V DC Rohrmotor für innenliegende Verdunkelungsschirme in Erwerbsgewächshäusern",
-        "Antriebssysteme für Erwerbsgewächshäuser",
-        "Lieferant von Gewächshaus-Lüftungsmotoren",
-        "Gewächshaus-Getriebemotor Großhandelspreis"
+        "Gewächshaus Verdunkelungsschirm 99,9%",
+        "aluminisierter Energieschirm Gewächshaus",
+        "Zahnstangenantrieb Gewächshaus Getriebemotor",
+        "Venlo Gewächshaus Schirmsystem",
+        "Schub-Zug-Antrieb Energieschirm",
+        "24V DC Verdunkelungsmotor Gewächshaus",
+        "Gewächshaus Beschattungssystem B2B"
       ],
-      "ogTitle": "VERDANT AUTOMATION | Beschattungs- & Antriebssysteme für Erwerbsgewächshäuser",
-      "ogDescription": "Präzisionsgetriebemotoren, Verdunkelungsschirmsysteme und automatisierte Klimaregelung für Erwerbsgewächshäuser der nächsten Generation. CE- & UL-zertifiziert.",
+      "ogTitle": "Gewächshaus-Verdunkelungsschirme & Zahnstangenantriebe | 100shade",
+      "ogDescription": "99,9 % Verdunkelungsschirme, aluminisierte Energieschirme und 200–600 Nm Zahnstangen-Getriebemotoren für den modernen Erwerbsgartenbau.",
       "titles": {
-        "home": "VERDANT AUTOMATION | Hersteller von Beschattungs- & Antriebssystemen für Erwerbsgewächshäuser",
-        "products": "Produkte | VERDANT AUTOMATION",
-        "about": "Über uns | VERDANT AUTOMATION",
-        "contact": "Kontakt | VERDANT AUTOMATION",
-        "privacy": "Datenschutzerklärung | VERDANT AUTOMATION",
-        "terms": "Nutzungsbedingungen | VERDANT AUTOMATION"
+        "home": "Gewächshaus-Verdunkelungsschirme & Zahnstangenantriebe | 100shade",
+        "products": "Gewächshaus-Schirme, Motoren & Zahnstangenantriebe | 100shade",
+        "about": "Technik für Gewächshaus-Schirmsysteme & Antriebe | VERDANT",
+        "contact": "Angebot für Gewächshaus-Schirmsysteme anfordern | 100shade.com",
+        "privacy": "Datenschutzerklärung | VERDANT AUTOMATION (100shade.com)",
+        "terms": "Nutzungsbedingungen | VERDANT AUTOMATION (100shade.com)"
       },
       "descriptions": {
-        "products": "Industrielle Motoren, Verdunkelungsgewebe, Antriebsbaugruppen und Klimacomputer für Erwerbsgewächshausprojekte weltweit.",
-        "about": "Hersteller von Beschattungs- und Antriebssystemen für Erwerbsgewächshäuser mit Sitz in Changzhou: Getriebemotoren, Zahnstangen-Ritzel-Baugruppen, Verdunkelungsgewebe und Klimacomputer.",
-        "contact": "Fordern Sie ein Angebot für Beschattungs- und Antriebssysteme für Gewächshäuser an. Technische Daten, Preise und Lieferzeiten innerhalb von 24-48 Stunden.",
-        "privacy": "Wie VERDANT AUTOMATION personenbezogene Daten erhebt, verwendet, speichert und schützt, die über 100shade.com übermittelt werden, einschließlich Anfrageformularen, E-Mails und Analysedaten.",
-        "terms": "Bedingungen für die Nutzung von 100shade.com und die Grundlagen, auf denen VERDANT AUTOMATION Angebote, Produkte und Support für Beschattungs- und Antriebssysteme für Erwerbsgewächshäuser bereitstellt."
+        "products": "Entdecken Sie 99,9 % Verdunkelungsschirme, aluminisierte Energieschirme, 600 Nm Zahnstangen-Getriebemotoren und MODBUS-Klimasteuerungen.",
+        "about": "Ihr B2B-Partner für Venlo- und Foliengewächshäuser: Verdunkelungsgewebe, Energieschirme, Zahnstangenantriebe und präzise Drehmomentauslegung.",
+        "contact": "Fordern Sie technische Daten, Drehmomentberechnungen und Projektpreise für Gewächshaus-Schirme und Zahnstangenantriebe innerhalb von 24–48 h an.",
+        "privacy": "Informationen dazu, wie VERDANT AUTOMATION geschäftliche Anfragedaten, Cookies und Datenschutzrechte auf 100shade.com verarbeitet.",
+        "terms": "Nutzungsbedingungen für 100shade.com sowie Grundlagen für technische Angaben, Projektangebote und Exportlieferungen durch VERDANT AUTOMATION."
       }
     },
     "schema": {
-      "orgDescription": "Hersteller von Beschattungssystemen, Verdunkelungsschirmmotoren, Getriebemotoren und Lösungen zur Klimaautomatisierung für Erwerbsgewächshäuser. Mit Sitz in Changzhou — dem globalen Produktionszentrum für Gewächshauskomponenten.",
+      "orgDescription": "B2B-Anbieter für kommerzielle Gewächshaus-Schirmsysteme: 99,9 % Verdunkelungsschirme, aluminisierte Energieschirme, IP65-Zahnstangen-Getriebemotoren und MODBUS-Klimasteuerungen.",
       "faq": [
         {
-          "question": "Welchen Motortyp benötige ich für einen Verdunkelungsschirm im Erwerbsgewächshaus?",
-          "answer": "Für Verdunkelungssysteme zur gezielten Lichtunterdrückung in Erwerbsgewächshäusern empfehlen wir unsere innenliegenden 24V DC Rohrmotoren mit 60NM Drehmoment. Diese Motoren verfügen über die Schutzart IP65, Antikondensationsheizungen und MODBUS RS485-Kommunikation zur Anbindung an Klimacomputer. Für größere Anlagen über 50 Meter liefern unsere 3-Phasen-Getriebemotoren mit 200NM für Antriebe mit Zahnstange & Ritzel die erforderliche Leistung im S1-Dauerbetrieb."
+          "question": "Wie verhindern 99,9 % Verdunkelungsschirme Streulicht im Erwerbsgewächshaus?",
+          "answer": "Professionelle Verdunkelungsschirme kombinieren ein dreilagiges Schwarz-Weiß-Aluminium-Gewebe mit lichtdichten Randabdichtungen und passgenauen Zugprofilen. Für lichtempfindliche Kurztagskulturen sind auch zweilagige Systeme realisierbar."
         },
         {
-          "question": "Wie berechne ich das erforderliche Drehmoment für meinen Gewächshaus-Beschattungsmotor?",
-          "answer": "Das erforderliche Drehmoment hängt von der Schirmbreite, dem Flächengewicht und dem Antriebsmechanismus ab. Als allgemeiner Richtwert gilt: Verdunkelungsschirme mit 200-300g/m2 in einem 50m langen Gewächshaus benötigen üblicherweise 50-80NM bei Aufrollsystemen und 150-200NM bei Antrieben mit Zahnstange & Ritzel. Unser Entwicklungsteam führt detaillierte Berechnungen anhand Ihrer konkreten Gewächshausabmessungen durch — kontaktieren Sie uns mit Ihren Projektdaten für eine kostenlose Beratung."
+          "question": "Welches Drehmoment benötigt ein Zahnstangenantrieb im Venlo-Gewächshaus?",
+          "answer": "Das benötigte Drehmoment hängt von der Schiffbreite (3,2 m, 4,0 m oder 4,8 m), der Antriebswellenlänge und dem Flächengewicht (120–285 g/m2) ab. Kleinere Felder nutzen 60–200 Nm, breite Venlo-Schub-Zug-Anlagen meist 450–600 Nm Drehstrom-Getriebemotoren."
         },
         {
-          "question": "Sind Ihre Gewächshausmotoren für den nordamerikanischen und europäischen Markt zertifiziert?",
-          "answer": "Ja. Alle VERDANT Motoren verfügen über eine CE-Zertifizierung für den europäischen Markt und eine UL-Listung für Nordamerika. Unsere Produkte entsprechen den RoHS-Richtlinien und werden von TUV Rheinland geprüft. Mit jeder Lieferung erhalten Sie vollständige Dokumentationsunterlagen einschließlich Konformitätserklärung, Prüfberichten und Materialzertifikaten."
+          "question": "Wie viel Heizenergie spart ein aluminisierter Energieschirm nachts ein?",
+          "answer": "Geschlossene aluminisierte Polyesterstreifen reflektieren langwellige Wärmestrahlung zurück in den Kulturraum und senken den nächtlichen Heizbedarf je nach Anlage typischerweise um 55 % bis 75 %."
         },
         {
-          "question": "Wie lang ist die übliche Lieferzeit für Gewächshaus-Beschattungssysteme?",
-          "answer": "Standardmotoren und Schirmsysteme werden innerhalb von 15-25 Tagen versandt. Kundenspezifische Drehmoment- und Drehzahlkonfigurationen erfordern eine technische Prüfung innerhalb von 48 Stunden. Große Projektaufträge für Erwerbsgewächshausanlagen werden als FCL ab Shanghai/Ningbo versandt; die durchschnittliche Haus-zu-Haus-Lieferzeit an die US-Westküste beträgt 25 Tage. Für volle Containerladungen bieten wir DDP-Lieferbedingungen an."
+          "question": "Sind Ihre Antriebe mit Priva-, Hoogendoorn- oder Ridder-Klimacomputern kompatibel?",
+          "answer": "Ja. Unsere Getriebemotoren unterstützen potenzialfreie Relaisansteuerung, integrierte Präzisions-Endschalter, optionale 0–10V-Positionsrückmeldung sowie RS485-MODBUS-Schnittstellen."
         },
         {
-          "question": "Lassen sich VERDANT Motoren in meinen vorhandenen Gewächshaus-Klimacomputer integrieren?",
-          "answer": "Ja. Unsere Motoren unterstützen das MODBUS RS485-Protokoll, analoge 0-10V-Ansteuerung und potenzialfreie Relaiseingänge — kompatibel mit führenden Klimacomputern von Priva, Hoogendoorn, Ridder und Argus. Für individuelle Integrationen stellt unser Entwicklungsteam Protokolldokumentationen und Schaltpläne bereit."
+          "question": "Welche Projektdaten benötigen Sie für eine genaue Stückliste und Angebotskalkulation?",
+          "answer": "Nennen Sie uns Gewächshaustyp (Venlo-Glas, Polycarbonat oder Folienhaus), Schiffbreite, Feldanzahl, Hauslänge, gewünschten Schattier- oder Verdunkelungsgrad sowie die Netzspannung (380–415V 3-Phasen oder 24V DC)."
         }
       ]
     },
     "home": {
       "hero": {
-        "h1a": "Intelligente",
-        "h1b": "Beschattungs- & Antriebs-",
-        "h1c": "systeme",
-        "sub": "Präzisionsgetriebemotoren, Verdunkelungsschirmsysteme und automatisierte Klimaregelung für Erwerbsgewächshäuser.",
-        "ctaQuote": "Angebot anfordern",
-        "ctaProducts": "Produkte entdecken"
+        "eyebrow": "Systeme für Venlo- & Mehrschiff-Gewächshäuser",
+        "h1a": "Präzise",
+        "h1b": "Verdunkelungs- &",
+        "h1c": "Energieschirm-Antriebe",
+        "sub": "Automatisierte 99,9 % Verdunkelungsschirme, aluminisierte Energieschirme und IP65-Zahnstangen-Getriebemotoren für den professionellen Erwerbsgartenbau.",
+        "ctaQuote": "Technisches Angebot anfordern",
+        "ctaProducts": "Alle 9 Systeme ansehen"
       },
       "visual": {
-        "title": "Verdunkelungsschirmsystem",
-        "sub": "Antrieb mit Zahnstange & Ritzel · IP65 · S1-Dauerbetrieb"
+        "title": "Aluminisierter Energieschirm & Schub-Zug-Zahnstangenantrieb",
+        "sub": "99,9 % Verdunkelung · 55–75 % Energieeinsparung · 200–600 Nm IP65",
+        "imageAlt": "Innenansicht eines modernen Gewächshauses mit automatisiertem aluminisiertem Energieschirm und Antriebstechnik"
       },
       "products": {
-        "h2": "Automatisierungskomponenten für den Gewächshauseinsatz",
-        "intro": "Von Verdunkelungsschirmmotoren bis zur vollständigen Klimaregelung — jede Komponente wird unter Last für den Gewächshausbetrieb bei hoher Luftfeuchtigkeit und Temperatur geprüft.",
-        "viewProduct": "Produkt ansehen",
-        "viewAll": "Gesamten Katalog ansehen"
+        "h2": "Schirmgewebe, Zahnstangenantriebe & Steuerung aus einer Hand",
+        "intro": "Abgestimmte Komponenten für Venlo-Glasgewächshäuser und Mehrschiff-Anlagen: photoperiodische Verdunkelungsgewebe, aluminisierte Energieschirme, drehmomentstarke Getriebemotoren und Mehrkreis-Steuerungen.",
+        "viewProduct": "Technische Daten",
+        "viewAll": "Alle 9 Gewächshaus-Systeme entdecken"
       },
       "technology": {
-        "h2": "Für jahrelangen Betrieb bei Hitze und Feuchtigkeit entwickelt",
-        "intro": "Jedes System wird vor dem Versand in unserem Werk in Changzhou gefertigt und unter Last geprüft.",
+        "h2": "Konzipiert für hohe Luftfeuchtigkeit im Dauerbetrieb",
+        "intro": "Jedes Getriebegehäuse, jede Zahnstange und jede Schirmlaminierung ist auf Kondenswasser, Temperaturschwankungen und den täglichen Gewächshausbetrieb ausgelegt.",
         "features": [
           {
-            "title": "Schrägverzahnte Getriebe",
-            "desc": "Leise Schrägverzahnung, 50,000 Stunden Lebensdauer und nach IP65 abgedichtete Gehäuse für Gewächshausumgebungen mit hoher Luftfeuchtigkeit."
+            "title": "Ölbad-Getriebe im IP65-Gehäuse",
+            "desc": "Laufruhige Getriebestufen mit abgedichtetem Gehäuse, doppelten mechanischen Endschaltern und optionaler Potenziometer-Rückmeldung."
           },
           {
-            "title": "Intelligente Motorsteuerung",
-            "desc": "RS485/MODBUS-Positionsrückmeldung, Sanftanlauf und Sanftstopp sowie Überlastschutz mit automatischer Rückstellung."
+            "title": "99,9 % Lichtabschluss für Kurztagskulturen",
+            "desc": "Dreilagige Schwarz-Weiß-Aluminium-Gewebe für präzise Photoperioden-Steuerung, wahlweise in schwer entflammbarer Ausführung."
           },
           {
-            "title": "Zertifiziert schimmelbeständige Gewebe",
-            "desc": "UV-stabilisiertes Polyester mit Aluminiumkaschierung für 100% Verdunkelung; schwer entflammbar gemäß M2/B1."
+            "title": "Aluminisierte Wärmereflexion",
+            "desc": "UV-stabilisierte Aluminiumstreifen reduzieren sommerliche Strahlungsspitzen und halten nachts langwellige Wärme im Bestand."
           },
           {
-            "title": "Mehrzonen-Klimaregelung",
-            "desc": "Integrierte Temperatur-, Feuchte- und PAR-Sensorik mit PID-geregelter Positionierung der Lüftungsklappen."
+            "title": "Nahtlose Klimacomputer-Anbindung",
+            "desc": "Relais-, 0–10V- oder RS485-MODBUS-Signale ermöglichen automatisches Öffnen und Schließen nach Strahlung, Temperatur und Luftfeuchte."
           }
         ]
       },
       "why": {
-        "h2": "Ein Lieferant für Motoren, Antriebe und Steuerungen",
-        "intro": "Wir liefern mehr als Motoren — wir entwickeln vollständige Beschattungs- und Antriebslösungen, die sich in jedes Gewächshaus-Managementsystem integrieren lassen.",
-        "cta": "Mit einem Ingenieur sprechen",
+        "h2": "Abgestimmte Antriebe, Zahnstangen und Schirme ohne Schnittstellenrisiko",
+        "intro": "Vermeiden Sie unterdimensionierte Motoren oder inkompatible Bahnbreiten: Sie erhalten den gesamten Antriebsstrang projektbezogen ausgelegt.",
+        "cta": "Mit Ingenieur sprechen",
         "reasons": [
           {
-            "title": "Produktionszentrum Changzhou",
-            "desc": "Am weltweit führenden Standort für Gewächshauskomponenten haben wir direkten Zugang zur weltweit größten Lieferkette für Gewächshausmotoren und Zubehör."
+            "title": "Projektbezogene Drehmomentauslegung",
+            "desc": "Auf Basis Ihrer Schiffbreite, Hauslänge und Gewebemasse berechnen wir Motordrehmoment, Ritzelabstände und Schubstangenbedarf vorab."
           },
           {
-            "title": "500+ realisierte Projekte",
-            "desc": "Von nordamerikanischen Cannabisanlagen bis zur Wüstenlandwirtschaft im Nahen Osten — unsere Motoren sind in 30+ Ländern im Einsatz."
+            "title": "Modular für Venlo & Mehrschiffhäuser",
+            "desc": "Passende Gewebebreiten für 3,2 m, 4,0 m und 4,8 m Binderabstände sowie feuerverzinkte M4-Zahnstangen und Antriebswellen."
           },
           {
-            "title": "Musterbereitstellung innerhalb von 7 Tagen",
-            "desc": "Eigene CNC-Bearbeitung und Motorwicklung. Kundenspezifische Drehmoment- und Drehzahlkonfigurationen mit technischer Prüfung innerhalb von 48 Stunden."
+            "title": "Last- & Endschalterprüfung vor Versand",
+            "desc": "Jede Motorencharge durchläuft vor der Exportverpackung Funktions-, Stromaufnahme-, Endschalter- und Dichtheitsprüfungen."
           },
           {
-            "title": "Komplette Systemlieferung",
-            "desc": "Motoren, Zahnstange & Ritzel, Kabel, Steuerungen und Gewebe — ein Lieferant, eine Garantie, ein Ansprechpartner."
+            "title": "Direkter Export- & Projektsupport",
+            "desc": "Ein zentraler Kontakt über sales@100shade.com und WhatsApp +1 (786) 408-2951 für Schaltpläne, Ersatzteilpakete und Logistik."
           }
         ]
       },
       "industries": {
-        "h2": "Bewährt in vielfältigen Bereichen des Erwerbsgartenbaus",
+        "h2": "Einsatzbereiche im professionellen Gartenbau",
         "items": [
-          "Cannabisanbau",
-          "Wüstenlandwirtschaft",
-          "Hydroponische Betriebe",
-          "Forschungsgewächshäuser",
-          "Gemüsebau",
-          "Zierpflanzenbau",
-          "Vertikale Landwirtschaft",
-          "Universitäre Forschung"
+          "Venlo-Gemüsegewächshäuser",
+          "Chrysanthemen & Weihnachtssterne",
+          "Medizinische Kurztagskulturen",
+          "Zierpflanzen & Jungpflanzenanzucht",
+          "Hydroponische Blattgemüse-Anlagen",
+          "Trocken- & Wüstengewächshäuser",
+          "Mehrschiff-Beeren- & Tomatenhäuser",
+          "Forschungs- & Universitätsgewächshäuser"
         ]
       },
       "cta": {
-        "h2": "Bereit für die Automatisierung Ihres Gewächshauses?",
-        "intro": "Teilen Sie uns Ihre Gewächshausabmessungen und Kulturart mit. Innerhalb von 48 Stunden erstellen wir ein vollständiges Konzept für Beschattung und Antrieb.",
-        "button": "Technische Prüfung anfordern",
+        "h2": "Planen Sie ein Schirm- oder Antriebsprojekt?",
+        "intro": "Senden Sie uns Schiffbreite, Feldanzahl und gewünschten Verdunkelungs- oder Energiespargrad. Sie erhalten innerhalb von 24–48 Stunden ein abgestimmtes Angebot.",
+        "button": "Technische Prüfung anfragen",
         "tel": "Tel.",
         "whatsapp": "WhatsApp",
-        "timezone": "GMT+8 (Peking)"
+        "timezone": "Antwort innerhalb von 24 h"
       }
     },
     "productsPage": {
       "h1a": "Gewächshaus-",
-      "h1b": "Automatisierungs-",
-      "h1c": "komponenten",
-      "intro": "Industrielle Motoren, Gewebe, Steuerungen und Antriebsbaugruppen für Erwerbsgewächshausprojekte weltweit.",
+      "h1b": "Schirme & Antriebe",
+      "h1c": "im Überblick",
+      "intro": "99,9 % Verdunkelungsschirme, aluminisierte Energieschirme, drehmomentstarke Zahnstangen-Getriebemotoren und Klimasteuerungen für Venlo- und Mehrschiff-Gewächshäuser.",
       "quoteButton": "Angebot anfordern",
+      "detailsButton": "Details & Daten",
+      "featuredBadge": "Kernlösung",
+      "filterAria": "Produkte nach Kategorie filtern",
+      "searchPlaceholder": "Suchen nach Drehmoment, Venlo, Energieschirm...",
+      "emptyState": "Keine Komponenten entsprechen Ihrer aktuellen Filterauswahl.",
+      "resetFilter": "Filter zurücksetzen",
+      "categories": {
+        "all": "Alle Systeme (9)",
+        "blackout": "Verdunkelungsschirme",
+        "energy-screen": "Alu-Energieschirme",
+        "rack-drive": "Zahnstangenantriebe",
+        "motors": "Rohr- & Aufrollmotoren",
+        "controls": "Klimasteuerung"
+      },
       "products": [
         {
-          "name": "24V DC Verdunkelungsschirmmotor",
-          "tag": "IP65 | 60NM | Leise",
-          "desc": "Innenliegender Rohrmotor für Verdunkelungs- und Energieschirmsysteme. Ermöglicht 100% Lichtausschluss. Mit Antikondensationsheizung.",
+          "name": "99,9 % Photoperioden-Verdunkelungsschirm",
+          "tag": "99,9 % VERDUNKELUNG | 3-LAGIG | FR-OPTION",
+          "desc": "Dreilagiger Schwarz-Weiß-Aluminium-Verdunkelungsschirm für Kurztagskulturen mit hoher Lichtdichtigkeit und bis zu 70 % nächtlicher Energieeinsparung. Zugehöriges Equipment: der <Link href=\"/products/multi-zone-climate-controller\">Mehrzonen-Gewächshaus-Klimasteuerung</Link>.",
+          "imageAlt": "Automatisierter 99,9 % Verdunkelungsschirm in einem Erwerbsgewächshaus",
+          "seoTitle": "99,9 % Gewächshaus-Verdunkelungsschirm (FR) | 100shade",
+          "seoDescription": "99,9 % lichtdichter Verdunkelungsschirm für Erwerbsgewächshäuser. Dreilagiges Schwarz-Weiß-Alu-Gewebe, DIN 4102 B1 / NTA 8825 Option, maßgeschneidert.",
+          "feat": [
+            {
+              "l": "Lichtabschluss",
+              "v": "99,9 %"
+            },
+            {
+              "l": "Energieersparnis",
+              "v": "Bis 70 %"
+            },
+            {
+              "l": "Breite",
+              "v": "3,2–5,3 m"
+            },
+            {
+              "l": "Brandschutz",
+              "v": "B1 / NTA 8825"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Verdunkelungsgrad",
+              "v": "99,9 % (Photoperioden-Qualität)"
+            },
+            {
+              "l": "Gewebeaufbau",
+              "v": "3-lagiges Schwarz / Weiß / Aluminium-Polyester"
+            },
+            {
+              "l": "Flächengewicht",
+              "v": "195 – 285 g/m2 (projektabhängig)"
+            },
+            {
+              "l": "Energieeinsparung nachts",
+              "v": "65 % – 70 % Wärmerückhalt"
+            },
+            {
+              "l": "Standard-Bahnbreiten",
+              "v": "3,2 m, 4,0 m, 4,3 m, 4,8 m, 5,3 m"
+            },
+            {
+              "l": "Schwerentflammbarkeit",
+              "v": "Standard oder FR (DIN 4102 B1 / NTA 8825 Klasse 1 Option)"
+            },
+            {
+              "l": "Antriebskompatibilität",
+              "v": "Schub-Zug-Zahnstange oder Drahtseilführung"
+            },
+            {
+              "l": "Umgebungsfeuchte",
+              "v": "Bis 95 % r. F. mit Kondensatablauf-Option"
+            }
+          ],
+          "applications": [
+            "Kurztag-Zierpflanzen (Chrysanthemen, Weihnachtssterne, Kalanchoe)",
+            "Lizenzierte medizinische Kulturen mit strenger Dunkelphasen-Steuerung",
+            "Zweilagige Venlo-Nachrüstungen für kombinierten Wärme- und Lichtschutz",
+            "Forschungsabteile für kontrollierte Photoperioden-Versuche"
+          ],
+          "integrationNotes": "Für einen lichtdichten Abschluss empfehlen wir Aluminium-Zugprofile, Randabdichtungs-Schürzen und Giebel-Verdunkelungsvorhänge. Bei der Antriebswahl sind 250–285 g/m2 Gewebelast einzurechnen. Zugehöriges Equipment: der <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Venlo 600 Nm Zahnstangen-Schirmgetriebemotor</Link>."
+        },
+        {
+          "name": "Aluminisierter Energieschirm (Venlo)",
+          "tag": "55–75 % ERSPARNIS | VENLO | UV-STABIL",
+          "desc": "Reflektierender aluminisierter Energieschirm für Venlo- und Mehrschiff-Gewächshäuser zur deutlichen Senkung von Heizkosten und sommerlicher Hitzelast. Zugehöriges Equipment: der <Link href=\"/products/three-phase-gear-motor-200nm\">3-Phasen-Lüftungs- und Schattierungsgetriebemotor 200 Nm</Link>.",
+          "imageAlt": "Aluminisierter Energieschirm in einem modernen Venlo-Glasgewächshaus",
+          "seoTitle": "Aluminisierter Energieschirm für Venlo-Gewächshäuser | 100shade",
+          "seoDescription": "Aluminisierter Klimaschirm für Venlo- und Mehrschiff-Gewächshäuser. 55–75 % nächtliche Heizkostenersparnis und 50–75 % Schattierung. Jetzt anfragen.",
+          "feat": [
+            {
+              "l": "Energieersparnis",
+              "v": "55–75 %"
+            },
+            {
+              "l": "Schattierung",
+              "v": "50 / 65 / 75 %"
+            },
+            {
+              "l": "Bindermaß",
+              "v": "3,2–4,8 m"
+            },
+            {
+              "l": "Temperatur",
+              "v": "-20 bis +70 °C"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Nächtliche Energieeinsparung",
+              "v": "55 % – 75 % (geschlossene Struktur)"
+            },
+            {
+              "l": "Schattierungsstufen",
+              "v": "50 %, 65 %, 75 % direkt oder diffus"
+            },
+            {
+              "l": "Materialaufbau",
+              "v": "UV-stabilisierte PE- & hochreflektierende Aluminiumstreifen"
+            },
+            {
+              "l": "Feuchtedurchlässigkeit",
+              "v": "Offene Belüftungs- oder geschlossene Wärmeschutz-Variante"
+            },
+            {
+              "l": "Venlo-Standardbreiten",
+              "v": "3,2 m, 4,0 m, 4,5 m, 4,8 m"
+            },
+            {
+              "l": "UV-Stabilisierung",
+              "v": "Hochwertiges UV-Additivpaket für mehrjährigen Einsatz"
+            },
+            {
+              "l": "Aufhängung",
+              "v": "Gleitbügel, Polyesterdrähte oder Schub-Zug-System"
+            },
+            {
+              "l": "Brandschutz",
+              "v": "Optionale FR-Ausführung für Gewächshausversicherungen"
+            }
+          ],
+          "applications": [
+            "Venlo-Glasgewächshäuser für Tomaten, Paprika, Gurken und Schnittblumen",
+            "Folien- und Polycarbonathäuser zur Senkung des winterlichen Heizenergiebedarfs",
+            "Doppelschirm-Anlagen aus oberem Schattierschirm und unterem Energieschirm",
+            "Jungpflanzenbetriebe mit Bedarf an gleichmäßigem diffusem Licht"
+          ],
+          "integrationNotes": "Wählen Sie eine offene Streifenstruktur bei hohem Entfeuchtungsbedarf tagsüber oder eine geschlossene Struktur für maximalen Wärmerückhalt in Winternächten. Zugehöriges Equipment: der <Link href=\"/products/galvanized-rack-pinion-assembly\">feuerverzinkte Zahnstangen-Ritzel-Antriebseinheit</Link>."
+        },
+        {
+          "name": "Venlo Zahnstangen-Schirmgetriebemotor",
+          "tag": "200–600 NM | 380V 3-PH | IP65",
+          "desc": "Drehmomentstarker Drehstrom-Getriebemotor für breite Schub-Zug-Zahnstangensysteme zum Antrieb von Energie- und Verdunkelungsschirmen in Venlo-Häusern. Zugehöriges Equipment: der <Link href=\"/products/galvanized-rack-pinion-assembly\">verzinkte Stahl-Zahnstangen-Ritzel-Antriebseinheit</Link>.",
+          "imageAlt": "Drehstrom-Zahnstangen-Getriebemotor mit IP65-Gehäuse für Gewächshaus-Schirmsysteme",
+          "seoTitle": "Venlo Zahnstangen-Getriebemotor 200–600 Nm IP65 | 100shade",
+          "seoDescription": "IP65 Drehstrom-Getriebemotor (200–600 Nm) für Zahnstangen-Schirmantriebe im Venlo-Gewächshaus. Doppel-Endschalter, 3–5 U/min. Angebot anfordern.",
           "feat": [
             {
               "l": "Drehmoment",
-              "v": "60NM"
+              "v": "200–600 Nm"
+            },
+            {
+              "l": "Spannung",
+              "v": "380–415V 3Ph"
+            },
+            {
+              "l": "Drehzahl",
+              "v": "3,0–5,0 U/min"
+            },
+            {
+              "l": "Schutzart",
+              "v": "IP65"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Nenndrehmoment",
+              "v": "200 Nm / 450 Nm / 600 Nm Baugrößen"
+            },
+            {
+              "l": "Stromversorgung",
+              "v": "380–415V 3-Phasen, 50/60 Hz (230V Option)"
+            },
+            {
+              "l": "Abtriebsdrehzahl",
+              "v": "3,0 – 5,0 U/min für ruhigen Schirmlauf"
+            },
+            {
+              "l": "Endschaltersystem",
+              "v": "Integrierte Betriebs- & Sicherheits-Drehendschalter"
+            },
+            {
+              "l": "Positionsrückmeldung",
+              "v": "Optionales 10-kOhm-Potenziometer oder RS485-Geber"
+            },
+            {
+              "l": "Gehäuse & Schmierung",
+              "v": "IP65 abgedichtet, wartungsarme Ölbad-Schmierung"
+            },
+            {
+              "l": "Max. Antriebswelle",
+              "v": "Bis 100 m Schub-Zug-Strang (nach Auslegung)"
+            },
+            {
+              "l": "Umgebungstemperatur",
+              "v": "-20 °C bis +60 °C, bis 95 % r. F."
+            }
+          ],
+          "applications": [
+            "Horizontale Energieschirm- und Schattiersystem-Antriebe in Venlo-Blöcken",
+            "Schwere 3-lagige Verdunkelungsschirme über mehrere Schiffe",
+            "Dachlüftungs- und First-Zahnstangenantriebe",
+            "Austauschantriebe für bestehende Gewächshaus-Schirmanlagen"
+          ],
+          "integrationNotes": "Die mittige Montage auf der Hauptantriebswelle über Kettenkupplungen minimiert Torsionsverzug über lange Gewächshausblöcke und erleichtert das Einmessen der Endlagen. Zugehöriges Equipment: der <Link href=\"/products/multi-zone-climate-controller\">Mehrzonen-Gewächshaus-Klimasteuerung</Link>."
+        },
+        {
+          "name": "24V DC Verdunkelungsschirm-Motor",
+          "tag": "IP65 | 60 NM | LEISE",
+          "desc": "Kompakter 24V DC Rohrmotor für innenliegende Verdunkelungs- und Energieschirme in kleineren Abteilen mit Schutzart IP65 und sicherer Kleinspannung. Zugehöriges Equipment: der <Link href=\"/products/photoperiod-blackout-screen-999\">99,9 % Photoperioden-Verdunkelungsschirm</Link>.",
+          "imageAlt": "24V DC Elektromotor mit IP65-Schutz für Gewächshaus-Verdunkelungsschirme",
+          "seoTitle": "24V DC Gewächshaus-Verdunkelungsmotor 60 Nm IP65 | 100shade",
+          "seoDescription": "Leiser 24V DC 60 Nm IP65 Motor für innenliegende Gewächshaus-Verdunkelungsschirme bis 50 m Länge. Präzise Endlagen, MODBUS-RS485-Option.",
+          "feat": [
+            {
+              "l": "Drehmoment",
+              "v": "60 Nm"
             },
             {
               "l": "Spannung",
@@ -222,26 +450,61 @@
             },
             {
               "l": "Drehzahl",
-              "v": "3.5 RPM"
+              "v": "3,5 U/min"
             },
             {
-              "l": "IP-Schutzart",
+              "l": "Schutzart",
               "v": "IP65"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Nenndrehmoment",
+              "v": "60 Nm"
+            },
+            {
+              "l": "Versorgungsspannung",
+              "v": "24V DC Schutzkleinspannung"
+            },
+            {
+              "l": "Drehzahl",
+              "v": "3,5 U/min"
+            },
+            {
+              "l": "Schutzart",
+              "v": "IP65 für feuchte Gewächshäuser"
+            },
+            {
+              "l": "Endlagenabschaltung",
+              "v": "Integrierte mechanische Präzisions-Endschalter"
+            },
+            {
+              "l": "Steuerung",
+              "v": "Relaiskontakt / optional MODBUS RS485"
+            }
+          ],
+          "applications": [
+            "Einzelschiff- und Folientunnel-Verdunkelungsanlagen bis 50 m",
+            "Forschungsabteile mit Bedarf an leiser 24V-DC-Ansteuerung",
+            "Nachrüstung ohne Drehstrom-Zuleitung am Binder"
+          ],
+          "integrationNotes": "Dimensionieren Sie das 24V-DC-Netzteil auf den gleichzeitigen Anlaufstrom aller gekoppelten Motoren einer Schirmgruppe. Zugehöriges Equipment: der <Link href=\"/products/aluminized-energy-climate-screen\">aluminisierter Energiespar-Klimaschirm</Link>."
         },
         {
-          "name": "3-Phasen-Getriebemotor 200NM",
-          "tag": "380V | 200NM | Industrieausführung",
-          "desc": "Hochbelastbarer Antriebsmotor für Zahnstange & Ritzel in großen Lüftungs- und Beschattungssystemen für Erwerbsgewächshäuser.",
+          "name": "3-Phasen-Getriebemotor 200 Nm",
+          "tag": "380V | 200 NM | S1-BETRIEB",
+          "desc": "Robuster 200-Nm-Drehstrom-Getriebemotor für Dachlüftungen, Zahnstangen-Beschattungen und mittelgroße Gewächshaus-Antriebsstränge im S1-Betrieb. Zugehöriges Equipment: der <Link href=\"/products/aluminized-energy-climate-screen\">aluminisierter Energiespar-Klimaschirm</Link>.",
+          "imageAlt": "3-Phasen 200 Nm Getriebemotor für Gewächshaus-Lüftung und Schattierung",
+          "seoTitle": "3-Phasen Gewächshaus-Getriebemotor 200 Nm IP65 | 100shade",
+          "seoDescription": "Industrieller 380V Drehstrom-Getriebemotor mit 200 Nm für Zahnstangen-Beschattung und Dachlüftung im Gewächshaus. S1-Betrieb, IP65, 1:800.",
           "feat": [
             {
               "l": "Drehmoment",
-              "v": "200NM"
+              "v": "200 Nm"
             },
             {
               "l": "Leistung",
-              "v": "0.75kW"
+              "v": "0,75 kW"
             },
             {
               "l": "Übersetzung",
@@ -251,62 +514,167 @@
               "l": "Betriebsart",
               "v": "S1 Dauerbetrieb"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Nenndrehmoment",
+              "v": "200 Nm"
+            },
+            {
+              "l": "Motorleistung",
+              "v": "0,75 kW, 380V 3-Phasen 50/60 Hz"
+            },
+            {
+              "l": "Übersetzung",
+              "v": "1:800"
+            },
+            {
+              "l": "Betriebsart",
+              "v": "S1 Dauerbetrieb / häufige Lüftungszyklen"
+            },
+            {
+              "l": "Schutzart",
+              "v": "IP65 abgedichtetes Gehäuse"
+            },
+            {
+              "l": "Endschalter",
+              "v": "Einstellbare Doppel-Nockenschalter"
+            }
+          ],
+          "applications": [
+            "Mittelgroße Zahnstangen-Schattier- und Energieschirmanlagen",
+            "Durchgehende First- und Dachlüftungen in Glas- und Stegplattenhäusern",
+            "Seitenwand-Zahnstangenlüftungen bei höherer Windlast"
+          ],
+          "integrationNotes": "Prüfen Sie vor Bestellung den Durchmesser der Antriebswelle (1 Zoll oder 1,25 Zoll verzinktes Rohr) für passende Wellenadapter. Zugehöriges Equipment: der <Link href=\"/products/galvanized-rack-pinion-assembly\">verzinkte Zahnstangen-Ritzel-Antriebseinheit</Link>."
         },
         {
-          "name": "Seitenwand-Aufrollmotor",
-          "tag": "120NM | Endschalter | Leise",
-          "desc": "Rohrmotor mit integrierten mechanischen Endschaltern für Seitenwand-Aufrollsysteme in Gewächshäusern.",
+          "name": "Seitenwand-Aufrollmotor 120 Nm",
+          "tag": "120 NM | ENDSCHALTER | LEISE",
+          "desc": "Kraftvoller Aufrollmotor mit integrierten mechanischen Endschaltern für Seitenwand-Folienlüftungen und seitliche Verdunkelungswände im Gewächshaus. Zugehöriges Equipment: der <Link href=\"/products/heavy-duty-blackout-fabric\">robuste Verdunkelungs- & Schattiernetz-Rollen</Link>.",
+          "imageAlt": "Elektrischer Seitenwand-Aufrollmotor für Foliengewächshäuser",
+          "seoTitle": "Seitenwand-Aufrollmotor 120 Nm für Gewächshäuser | 100shade",
+          "seoDescription": "120 Nm IP65 Gewächshaus-Aufrollmotor mit mechanischen Endschaltern für Seitenwandlüftung und Verdunkelungsfolien. Laufruhig <45 dB.",
           "feat": [
             {
               "l": "Drehmoment",
-              "v": "120NM"
+              "v": "120 Nm"
             },
             {
               "l": "Drehzahl",
-              "v": "12 RPM"
+              "v": "12 U/min"
             },
             {
-              "l": "Geräuschpegel",
-              "v": "<45dB"
+              "l": "Geräusch",
+              "v": "<45 dB"
             },
             {
-              "l": "Rohrdurchmesser",
-              "v": "60mm"
+              "l": "Wickelrohr",
+              "v": "25–60 mm"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Nenndrehmoment",
+              "v": "120 Nm"
+            },
+            {
+              "l": "Drehzahl",
+              "v": "12 U/min"
+            },
+            {
+              "l": "Schallpegel",
+              "v": "<45 dB"
+            },
+            {
+              "l": "Rohraufnahme",
+              "v": "25 mm – 60 mm verzinktes Stahlrohr"
+            },
+            {
+              "l": "Endschalterbereich",
+              "v": "Bis 40 Umdrehungen fein einstellbar"
+            },
+            {
+              "l": "Schutzart",
+              "v": "IP65 wetterfestes Druckgussgehäuse"
+            }
+          ],
+          "applications": [
+            "Seitenwand-Folienlüftungen bis 100 m Gewächshauslänge",
+            "Seitliche Verdunkelungs-Abschlusswände in Folientunneln",
+            "Natürliche Giebel- und Dach-Aufrolllüftungen"
+          ],
+          "integrationNotes": "Verwenden Sie stets ein Führungsrohr-Kit, damit das Wickelrohr über die volle Öffnungshöhe verdrehsicher geführt wird. Zugehöriges Equipment: der <Link href=\"/products/multi-zone-climate-controller\">Mehrzonen-Gewächshaus-Klimasteuerung</Link>."
         },
         {
-          "name": "Verdunkelungsgewebe",
-          "tag": "100% VERDUNKELUNG | UV | Schwer entflammbar",
-          "desc": "Aluminiumkaschiertes Polyestergewebe. Als schwer entflammbar gemäß M2/B1 zertifiziert. Schimmelbeständig und UV-stabilisiert.",
+          "name": "Verdunkelungs- & Schattiernetz-Rollen",
+          "tag": "UV-STABIL | ZUSCHNITT | FR-OPTION",
+          "desc": "UV-stabilisierte Schwarz-Weiß-Verdunkelungsfolien und gewirkte HDPE-Schattiernetze als Projektrollen für Dach, Giebel und Seitenwände. Zugehöriges Equipment: der <Link href=\"/products/rollup-sidewall-motor-120nm\">120 Nm Seitenwand-Aufrollmotor zur Lüftung</Link>.",
+          "imageAlt": "Schwarze Gewächshaus-Schattier- und Verdunkelungsgewebe auf Projektrollen",
+          "seoTitle": "Gewächshaus-Schattiernetz & Verdunkelungsgewebe | 100shade",
+          "seoDescription": "UV-stabilisierte Verdunkelungsgewebe und HDPE-Schattiernetz-Rollen für Gewächshäuser. Individuelle Bahnbreiten und FR-Optionen direkt anfragen.",
           "feat": [
             {
               "l": "Material",
-              "v": "PET+AL"
+              "v": "PET+AL / HDPE"
             },
             {
               "l": "Verdunkelung",
-              "v": "100%"
+              "v": "Bis 100 %"
             },
             {
-              "l": "Brandverhalten",
-              "v": "M2/B1"
+              "l": "Schutz",
+              "v": "UV-stabilisiert"
             },
             {
-              "l": "Garantie",
-              "v": "10 Jahre"
+              "l": "Lieferform",
+              "v": "Projektrollen"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Materialvarianten",
+              "v": "Alu-PET-Laminat / Schwarz-Weiß-PE / HDPE-Gewirk"
+            },
+            {
+              "l": "Schattiergrade",
+              "v": "30 % – 90 % Schattiernetz; 99,9–100 % Verdunkelung"
+            },
+            {
+              "l": "UV-Beständigkeit",
+              "v": "UV-stabilisierte Polymerformulierung"
+            },
+            {
+              "l": "Konfektion",
+              "v": "Zuschnitt nach Feldbreite mit verstärkten Rändern"
+            },
+            {
+              "l": "Brandschutz",
+              "v": "Optional DIN 4102 B1 / M2 schwer entflammbar"
+            },
+            {
+              "l": "Einsatzbereich",
+              "v": "Außenbeschattung, Innenschirm oder Giebelwand"
+            }
+          ],
+          "applications": [
+            "Außenbeschattungs-Gestelle zur Reduktion sommerlicher Strahlungshitze",
+            "Interne Trenn- und Giebel-Lichtschutzvorhänge",
+            "Baumschulen, Verkaufsgewächshäuser und Schattenhallen"
+          ],
+          "integrationNotes": "Geben Sie an, ob das Gewebe innen oder im Außenbereich mit Wind- und UV-Belastung eingesetzt wird, damit Kantenverstärkung und Luftdurchlässigkeit passen. Zugehöriges Equipment: der <Link href=\"/products/blackout-screen-motor-24v\">IP65 24V DC Verdunkelungsschirm-Motor</Link>."
         },
         {
-          "name": "Mehrzonen-Klimacomputer",
-          "tag": "IoT | MODBUS | Cloud",
-          "desc": "Integrierter Gewächshaus-Klimacomputer mit Temperatur-, Feuchte-, CO2- und PAR-Lichtsensorik. PID-Positionsregelung.",
+          "name": "Mehrzonen-Gewächshaus-Klimasteuerung",
+          "tag": "16 ZONEN | MODBUS RS485 | PID",
+          "desc": "Schaltschrank-Klimasteuerung zur Koordination von Verdunkelungszeiten, Energieschirmen und Lüftungen über Temperatur-, Feuchte-, CO2- und PAR-Sensoren. Zugehöriges Equipment: der <Link href=\"/products/photoperiod-blackout-screen-999\">99,9 % Photoperioden-Verdunkelungsschirm</Link>.",
+          "imageAlt": "Industrieller Mehrzonen-Klimasteuerungsschrank für moderne Erwerbsgewächshäuser",
+          "seoTitle": "Mehrzonen-Gewächshaus-Klimasteuerung MODBUS RS485 | 100shade",
+          "seoDescription": "16-Zonen MODBUS-RS485-Klimasteuerung für automatische Verdunkelungsschirme, Energieschirme und Lüftungen mit Temp-, RH-, CO2- & PAR-Sensoren.",
           "feat": [
             {
               "l": "Zonen",
-              "v": "Bis zu 16"
+              "v": "Bis 16"
             },
             {
               "l": "Protokoll",
@@ -314,22 +682,57 @@
             },
             {
               "l": "Sensoren",
-              "v": "Temperatur+rel. Feuchte+CO2"
+              "v": "Temp+RH+CO2+PAR"
             },
             {
-              "l": "Cloud",
-              "v": "Web + App"
+              "l": "Bedienung",
+              "v": "HMI + Web"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Steuerbare Zonen",
+              "v": "4 bis 16 unabhängige Gewächshausabteile"
+            },
+            {
+              "l": "Kommunikation",
+              "v": "RS485 MODBUS RTU + Ethernet-SCADA-Anbindung"
+            },
+            {
+              "l": "Sensoreingänge",
+              "v": "Temperatur, rel. Feuchte, CO2, Solar-PAR, Wind/Regen"
+            },
+            {
+              "l": "Schirmlogik",
+              "v": "Photoperioden-Timer + Strahlungs- & Nachttemperatur-Trigger"
+            },
+            {
+              "l": "Handbetrieb",
+              "v": "Hand-0-Automatik-Wahlschalter direkt am Schaltschrank"
+            },
+            {
+              "l": "Schrank-Schutzart",
+              "v": "IP54 pulverbeschichteter Stahlschrank"
+            }
+          ],
+          "applications": [
+            "Kombinierte Verdunkelungs- und Entfeuchtungssteuerung in Mehrschiff-Anlagen",
+            "Strahlungsabhängige Schattierung und nächtliches Energieschirm-Schließen",
+            "Zentrale Steuerung von Motoren, Umluftventilatoren und Dachlüftungen"
+          ],
+          "integrationNotes": "Empfohlen mit Außenwetterstation (Wind, Regen, Globalstrahlung) für automatisches Sturm-Schließen von Außenbeschattungen und Dachklappen. Zugehöriges Equipment: der <Link href=\"/products/three-phase-gear-motor-200nm\">3-Phasen-Lüftungs- und Schattierungsgetriebemotor 200 Nm</Link>."
         },
         {
-          "name": "Zahnstange & Ritzel als Baugruppe",
-          "tag": "Verzinkt | 2M Längen",
-          "desc": "Feuerverzinkte Stahlzahnstange mit passendem Ritzel für Lüftungs- und Beschattungsantriebe.",
+          "name": "Feuerverzinkte Zahnstangen-Ritzel-Einheit",
+          "tag": "FEUERVERZINKT | M4 | 2000 MM",
+          "desc": "Präzisionsgefertigte feuerverzinkte Stahlzahnstange (Modul M4) mit gehärtetem Ritzelgehäuse für Schub-Zug-Schirmsysteme und Gewächshaus-Dachlüftungen. Zugehöriges Equipment: der <Link href=\"/products/aluminized-energy-climate-screen\">aluminisierter Energiespar-Klimaschirm</Link>.",
+          "imageAlt": "Feuerverzinkte Stahl-Zahnstangen- und Ritzelbaugruppe für Gewächshaus-Schirmantriebe",
+          "seoTitle": "Verzinkte Gewächshaus-Zahnstange & Ritzel M4 2000mm | 100shade",
+          "seoDescription": "Feuerverzinkte M4-Zahnstangen (2000 mm) mit 20-Zahn-Ritzelgehäuse für Venlo-Schub-Zug-Schirmsysteme und Gewächshaus-Dachlüftungen.",
           "feat": [
             {
               "l": "Material",
-              "v": "Verzinkter Stahl"
+              "v": "Feuerverzinkt"
             },
             {
               "l": "Modul",
@@ -337,138 +740,243 @@
             },
             {
               "l": "Länge",
-              "v": "2000mm"
+              "v": "2000 mm"
             },
             {
               "l": "Ritzel",
               "v": "20 Zähne"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Werkstoff & Korrosionsschutz",
+              "v": "Kaltgewalzter Stahl, feuerverzinkt"
+            },
+            {
+              "l": "Verzahnungsmodul",
+              "v": "M4 Gewächshaus-Standard"
+            },
+            {
+              "l": "Standardlänge",
+              "v": "2000 mm (1200–4000 mm projektbezogen)"
+            },
+            {
+              "l": "Ritzelgehäuse",
+              "v": "Gehärtetes 20-Zahn-Ritzel im korrosionsfesten Sattel"
+            },
+            {
+              "l": "Wellenaufnahme",
+              "v": "32 mm / 33,7 mm (1 Zoll) oder 42 mm Antriebswelle"
+            },
+            {
+              "l": "Einsatzart",
+              "v": "Horizontale Schub-Zug-Schirme und Firstlüftungen"
+            }
+          ],
+          "applications": [
+            "Schub-Zug-Antriebsstränge für aluminisierte Energie- und Verdunkelungsschirme",
+            "Durchgehende Venlo-Dachlüftungsmechanismen",
+            "Ersatzteil-Kits für den laufenden Gewächshaus-Service"
+          ],
+          "integrationNotes": "Ordnen Sie die Zahnstangeneinheiten im Binderabstand von 3,2 m bis 4,8 m entlang der Antriebswelle an, um Durchbiegung der Schubstangen zu vermeiden. Zugehöriges Equipment: der <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">600 Nm Venlo Zahnstangen-Schirmgetriebemotor</Link>."
         }
-      ]
+      ],
+      "specTable": {
+        "h2": "Auswahlmatrix: Gewächshaus-Schirme & Antriebe",
+        "intro": "Stimmen Sie Schirmgewebe und Motordrehmoment auf Ihre Venlo- oder Mehrschiff-Geometrie ab. Für Felder über 60 m erstellen wir eine individuelle Lastberechnung.",
+        "cols": [
+          "System / Komponente",
+          "Kernleistung",
+          "Aufbau / Spannung",
+          "Schutz / Klasse",
+          "Empfohlener Einsatz"
+        ],
+        "rows": [
+          {
+            "slug": "photoperiod-blackout-screen-999",
+            "product": "99,9 % Verdunkelungsschirm",
+            "torque": "99,9 % lichtdicht",
+            "voltage": "3-lagig PET/Alu",
+            "ip": "FR B1 / NTA 8825 Opt.",
+            "bestFor": "Kurztag-Zierpflanzen & Lichtentzugskulturen"
+          },
+          {
+            "slug": "aluminized-energy-climate-screen",
+            "product": "Aluminisierter Energieschirm",
+            "torque": "55–75 % Ersparnis",
+            "voltage": "UV-PE + Alustreifen",
+            "ip": "50 / 65 / 75 % Schatt.",
+            "bestFor": "Venlo- & Mehrschiff-Heizkostenreduktion"
+          },
+          {
+            "slug": "rack-pinion-drive-gearmotor-600nm",
+            "product": "Venlo Zahnstangen-Getriebemotor",
+            "torque": "200–600 Nm",
+            "voltage": "380–415V 3-Phasen",
+            "ip": "IP65",
+            "bestFor": "Breite Venlo-Schub-Zug-Schirmanlagen"
+          },
+          {
+            "slug": "blackout-screen-motor-24v",
+            "product": "24V DC Verdunkelungsmotor",
+            "torque": "60 Nm",
+            "voltage": "24V DC",
+            "ip": "IP65",
+            "bestFor": "Einzelfeld-Verdunkelung bis 50 m Länge"
+          },
+          {
+            "slug": "three-phase-gear-motor-200nm",
+            "product": "3-Phasen-Getriebemotor 200 Nm",
+            "torque": "200 Nm",
+            "voltage": "380V 3-Phasen",
+            "ip": "IP65",
+            "bestFor": "Mittlere Schirmantriebe & Dachlüftungen"
+          },
+          {
+            "slug": "rollup-sidewall-motor-120nm",
+            "product": "Seitenwand-Aufrollmotor",
+            "torque": "120 Nm",
+            "voltage": "24V DC / 230V",
+            "ip": "IP65",
+            "bestFor": "Seitenwand-Folienlüftung & Giebelwände"
+          }
+        ]
+      }
+    },
+    "productDetail": {
+      "requestQuote": "Projektangebot anfordern",
+      "whatsappEngineer": "WhatsApp Technik",
+      "specsHeading": "Technische Spezifikationen",
+      "applicationsHeading": "Einsatzbereiche im Gewächshaus",
+      "integrationHeading": "Auslegungs- & Montagehinweise",
+      "relatedHeading": "Passende Gewächshaus-Komponenten",
+      "backToCatalog": "Alle Produkte"
     },
     "aboutPage": {
-      "h1a": "Gewächshaus-",
-      "h1b": "Automatisierung",
-      "h1c": "auf höchstem Niveau",
-      "intro": "Mit Sitz in Changzhou — dem weltweit führenden Zentrum für Gewächshauskomponenten. 12+ Jahre Erfahrung in der Fertigung von Präzisionsmotoren für Erwerbsgewächshausprojekte weltweit.",
+      "h1a": "Technik für",
+      "h1b": "Gewächshaus-Schirme",
+      "h1c": "& Antriebe",
+      "intro": "Spezialisierter B2B-Exportpartner für 99,9 % Verdunkelungsschirme, aluminisierte Energieschirme und IP65-Zahnstangenantriebe für Venlo- und Mehrschiff-Gewächshäuser.",
       "tech": {
-        "h2a": "Changzhou",
-        "h2b": "Produktions",
-        "h2c": "standort",
-        "intro": "Unser Werk mit 30,000 m2 Fläche umfasst die gesamte Motorenfertigung im eigenen Haus — von der Kupferdrahtwicklung bis zur Endmontage und Lastprüfung.",
+        "h2a": "Abgestimmte",
+        "h2b": "Antriebs- & Schirm-",
+        "h2c": "Auslegung",
+        "intro": "Aus dem Gewächshauskomponenten-Cluster Changzhou koordinieren wir Motordrehmoment, feuerverzinkte Zahnstangeneinheiten und maßkonfektionierte Schirmbahnen in einer geschlossenen Stückliste.",
         "capabilities": [
-          "CNC-Bearbeitung",
-          "Motorwickellinie",
-          "Zahnrad-Wälzfräsen",
-          "Montagelinie",
-          "Lastprüfstand",
-          "IP-Prüfkammer",
-          "Geräuschprüfraum",
-          "Qualitätslabor"
+          "Drehmoment- & Feldbreitenberechnung",
+          "Maßkonfektion von Schirmbahnen",
+          "IP65-Getriebelastprüfung",
+          "Endschalter-Feinjustierung",
+          "Feuerverzinkte M4-Zahnstangen",
+          "Klimacomputer-Schaltpläne",
+          "MODBUS-RS485-Steuerschränke",
+          "Export-Konsolidierung & Ersatzteile"
         ],
-        "factoryAlt": "Kommerzielle Gewächshaus-Produktionsanlage unter einem Sonnenschutznetz"
+        "factoryAlt": "Innenansicht eines modernen Venlo-Glasgewächshauses mit automatisiertem Energieschirm"
       },
       "solutions": {
-        "h2": "Ein Lieferant für jedes System",
+        "h2": "Durchgängige Teilsysteme für den Gewächshausbau",
         "items": [
           {
-            "title": "Beschattungsmotoren & Antriebe",
-            "desc": "24V DC Verdunkelungsschirmmotoren, 3-Phasen-Getriebemotoren mit 200NM und Baugruppen mit Zahnstange & Ritzel. Schutzart IP65 für Gewächshausumgebungen."
+            "title": "99,9 % Verdunkelungs- & Energieschirme",
+            "desc": "Dreilagige Verdunkelungsgewebe und aluminisierte Wärmeschutzstreifen passend für 3,2 m, 4,0 m und 4,8 m Binderabstände."
           },
           {
-            "title": "Schirmgewebe & Materialien",
-            "desc": "Aluminiumkaschierte PET-Gewebe für 100% Verdunkelung. UV-stabilisiert, als schwer entflammbar gemäß M2/B1 zertifiziert und schimmelbeständig. 10 Jahre Garantie."
+            "title": "Zahnstangen- & Rohrmotoren",
+            "desc": "200–600 Nm Venlo-Drehstrom-Getriebemotoren, 60 Nm 24V-DC-Motoren, 120 Nm Aufrollantriebe und verzinkte M4-Zahnstangen."
           },
           {
-            "title": "Klimacomputer & IoT",
-            "desc": "Mehrzonen-Automatisierung mit MODBUS RS485. PID-Lüftungsregelung. Cloud-Dashboard mit Temperatur-, Feuchte-, CO2- und PAR-Lichtsensorik."
+            "title": "Klimasteuerung & Integration",
+            "desc": "Mehrzonen-MODBUS-RS485-Steuerschränke sowie Relais-/0–10V-Schnittstellen für Priva, Hoogendoorn, Ridder und Argus."
           }
         ]
       },
       "faq": {
-        "h2a": "Gewächshausbeschattung",
-        "h2b": "Häufige Fragen",
+        "h2a": "Technische",
+        "h2b": "Fragen",
         "items": [
           {
-            "q": "Was unterscheidet einen Verdunkelungsschirmmotor von einem Standard-Aufrollmotor?",
-            "a": "Verdunkelungsschirmmotoren benötigen ein höheres Drehmoment (60NM+) und eine präzise Positionsregelung, da das Schirmgewebe schwerer ist (200-300g/m2 mit Aluminiumkaschierung) und 100% Lichtabschluss gewährleisten muss. Unsere Verdunkelungsmotoren verfügen über integrierte Endschalter, Sanftanlauf und Sanftstopp zum Schutz vor Geweberissen sowie eine optionale MODBUS-Rückmeldung zur Anbindung an Klimacomputer. Standard-Aufrollmotoren (60-120NM) sind für die Seitenwandlüftung und leichtere Beschattungsschirme ausgelegt."
+            "q": "Worin liegt der Unterschied zwischen Verdunkelungsschirm und aluminisiertem Energieschirm?",
+            "a": "Ein Verdunkelungsschirm erreicht durch eine lichtdichte dreilagige Schwarz-Weiß-Alu-Konstruktion 99,9 % Lichtabschluss für Kurztagskulturen. Ein aluminisierter Energieschirm kombiniert reflektierende Aluminium- und klare Polyesterstreifen für 50–75 % Tagesbeschattung und 55–75 % nächtliche Heizkostenersparnis."
           },
           {
-            "q": "Wie lange halten Gewächshaus-Getriebemotoren üblicherweise?",
-            "a": "VERDANT Motoren sind für 50,000+ Betriebsstunden ausgelegt — das entspricht 10+ Jahren in einem typischen Erwerbsgewächshaus. Entscheidende Faktoren für die Langlebigkeit sind das nach IP65 abgedichtete Gehäuse zum Schutz vor eindringender Feuchtigkeit, die Schrägverzahnung mit geringerer Reibung als bei Schneckengetrieben und der thermische Überlastschutz mit automatischer Rückstellung. Alle Motoren werden vor dem Versand einer 72-stündigen Dauerlastprüfung unterzogen."
+            "q": "Wie legen Sie einen Zahnstangen-Getriebemotor für ein Venlo-Gewächshaus aus?",
+            "a": "Wir ermitteln das Wellendrehmoment anhand von Schiffbreite (3,2–4,8 m), Zuglänge, Flächengewicht, gleichzeitigen Feldern je Welle und Reibungsreserve. Kompakte Blöcke laufen mit 200 Nm, breite Venlo-Anlagen typischerweise mit 450 oder 600 Nm."
           },
           {
-            "q": "Sind Ihre Systeme für Gewächshäuser unter Wüstenbedingungen geeignet?",
-            "a": "Ja. Unsere Motoren sind für den Betrieb bei Umgebungstemperaturen von -20°C bis +70°C ausgelegt. Für Gewächshausprojekte in den Wüstenregionen des Nahen Ostens setzen wir Hochtemperaturfett, besonders UV-beständige Kabelummantelungen und staubdichte Gehäuse ein. Unsere Verdunkelungsgewebe sind mit Aluminiumfolie kaschiert und reflektieren 95%+ der Sonnenstrahlung — entscheidend für die Klimaregelung unter Wüstenbedingungen."
+            "q": "Eignen sich Ihre Systeme für feuchte Gewächshäuser und heiße Klimazonen?",
+            "a": "Ja. Unsere Getriebemotoren sind nach IP65 gegen Kondenswasser und Spritzwasser abgedichtet. Aluminisierte Außenschichten reflektieren hohe Sonneneinstrahlung, während offene Gewebestrukturen gezielten Feuchteaustausch ermöglichen."
           },
           {
-            "q": "Bieten Sie Installationsunterstützung für Gewächshausprojekte im Ausland an?",
-            "a": "Mit jeder Bestellung liefern wir vollständige Installationsanleitungen, Schaltpläne und CAD-Layoutzeichnungen. Bei großen gewerblichen Projekten (20+ Motoren) können wir über unser Partnernetzwerk Unterstützung bei der Inbetriebnahme vor Ort organisieren. Für alle Bestellungen ist technische Unterstützung per Video verfügbar. Unser Entwicklungsteam spricht Englisch und kann Ihr örtliches Montageteam während Ihrer Geschäftszeiten per Videoanruf anleiten."
+            "q": "Liefern Sie Schaltpläne und Stücklisten für Montageteams vor Ort?",
+            "a": "Ja. Jedes Projektangebot umfasst eine abgestimmte Stückliste (Motoren, Zahnstangen, Ritzel, Kupplungen, Schirmrollen) sowie Anschlusspläne, Endschalter-Einstellhilfen und Remote-Video-Unterstützung."
           },
           {
-            "q": "Warum ist Changzhou ein geeigneter Produktionsstandort für Gewächshauskomponenten?",
-            "a": "Changzhou in der Provinz Jiangsu ist der weltweit größte Produktionscluster für Gewächshausmotoren, Getriebe und Schirmgewebe — von hier stammen über 70% der weltweiten Gewächshaus-Automatisierungskomponenten. Unser Standort bietet uns direkten Zugang zu den weltweit modernsten Motorwickelanlagen, CNC-Wälzfräsbetrieben und Gewebebeschichtungsanlagen, mit deutlich kürzeren Lieferketten und niedrigeren Kosten als bei europäischen Herstellern."
+            "q": "Lassen sich VERDANT Motoren in bestehende Priva-, Hoogendoorn- oder Ridder-Anlagen einbinden?",
+            "a": "Ja. Die Motoren unterstützen Standard-Rechts-/Linkslauf über potenzialfreie Kontakte mit integrierten Betriebs- und Sicherheits-Endschaltern sowie optionale Potenziometer- oder MODBUS-RS485-Rückmeldung."
           }
         ]
       }
     },
     "contactPage": {
-      "thankH1a": "Vielen",
-      "thankH1b": "Dank!",
-      "thankIntro": "Unser Entwicklungsteam antwortet innerhalb von 24 Stunden.",
-      "refPrefix": "REFERENZ:",
-      "h1a": "Angebot",
-      "h1b": "anfordern",
-      "intro": "Erzählen Sie uns von Ihrem Gewächshausprojekt. Unsere Ingenieure übermitteln Ihnen innerhalb von 24-48 Stunden technische Daten, Preise und Lieferzeiten.",
+      "thankH1a": "Anfrage",
+      "thankH1b": "erhalten",
+      "thankIntro": "Unser Technikteam prüft Ihre Projektdaten und meldet sich innerhalb von 24–48 Stunden bei Ihnen.",
+      "refPrefix": "REF:",
+      "h1a": "Technisches",
+      "h1b": "Angebot anfordern",
+      "intro": "Teilen Sie uns Ihre Gewächshausabmessungen, Schiffanzahl und Anforderungen an Verdunkelung oder Energieschirm mit. Sie erhalten binnen 24–48 Stunden eine konkrete Auslegung.",
       "form": {
         "nameLabel": "Name *",
-        "namePlaceholder": "Vollständiger Name",
-        "emailLabel": "E-Mail *",
-        "emailPlaceholder": "email@unternehmen.com",
-        "companyLabel": "Unternehmen",
-        "companyPlaceholder": "Unternehmensname",
-        "phoneLabel": "Telefon",
-        "phonePlaceholder": "+1 (555) 000-0000",
-        "messageLabel": "Projektdetails *",
-        "messagePlaceholder": "Gewächshausabmessungen, Kulturart, Klimazone, gewünschter Automatisierungsumfang...",
-        "submit": "Anfrage senden"
+        "namePlaceholder": "Ihr vollständiger Name",
+        "emailLabel": "Geschäftliche E-Mail *",
+        "emailPlaceholder": "name@unternehmen.de",
+        "companyLabel": "Unternehmen / Gartenbaubetrieb",
+        "companyPlaceholder": "Firmen- oder Betriebsname",
+        "phoneLabel": "Telefon / WhatsApp",
+        "phonePlaceholder": "+1 (786) 408-2951",
+        "productLabel": "Gewünschtes System",
+        "productPlaceholder": "Schirm, Getriebemotor oder Komplettsystem wählen (optional)",
+        "messageLabel": "Projektdaten & Abmessungen *",
+        "messagePlaceholder": "Beispiel: 4,0 m Venlo-Schiffe x 6 Felder x 80 m Länge, 99,9 % Verdunkelung + Alu-Energieschirm, 380V 3-Phasen...",
+        "validationHint": "Bitte füllen Sie alle Pflichtfelder mit einer gültigen E-Mail-Adresse und Ihren Projektdaten aus.",
+        "submit": "Technische Anfrage senden"
       },
-      "direct": "Direkter Kontakt",
-      "hq": "Hauptsitz Changzhou",
-      "whatsappTitle": "WhatsApp-Chat",
-      "whatsappSub": "Sofortige Antwort während der Geschäftszeiten",
+      "direct": "Direktkontakt Technik",
+      "hq": "Export- & Komponentenbasis",
+      "whatsappTitle": "WhatsApp Direktberatung",
+      "whatsappSub": "Schnelle Rückmeldung zu Auslegung & Mustern",
       "lines": {
         "items": [
           {
-            "title": "Beschattungsmotoren",
-            "desc": "24V DC bis 380V 3-Phasen. 60NM bis 200NM. Nach IP65 abgedichtet für Gewächshausumgebungen mit hoher Luftfeuchtigkeit."
+            "title": "Verdunkelungs- & Energieschirme",
+            "desc": "99,9 % Photoperioden-Verdunkelungsschirme und aluminisierte Energieschirme (55–75 % Ersparnis) in Venlo-Breiten."
           },
           {
-            "title": "Antriebskomponenten",
-            "desc": "Baugruppen mit Zahnstange & Ritzel, Endschalter und Seilzugsysteme. Verzinkter Stahl, modularer Aufbau."
+            "title": "Zahnstangen- & Rohrmotoren",
+            "desc": "200–600 Nm IP65 Drehstrom-Getriebemotoren, 24V DC Motoren, 120 Nm Aufrollantriebe und verzinkte M4-Zahnstangen."
           },
           {
-            "title": "Klimaregelung",
-            "desc": "Mehrzonen-IoT-Steuerungen. MODBUS RS485. Cloud-Dashboard. PID-Positionierung der Lüftungsklappen."
+            "title": "Klimasteuerung",
+            "desc": "Mehrzonen-MODBUS-RS485-Steuerschränke sowie Schnittstellen für gängige Klimacomputer."
           }
         ]
       },
       "faq": {
-        "h2a": "Bestellung &",
-        "h2b": "Versand",
+        "h2a": "Anfrage &",
+        "h2b": "Lieferung",
         "items": [
           {
-            "q": "Welche Angaben benötigen Sie für ein Angebot über Gewächshausmotoren?",
-            "a": "Für ein präzises Angebot benötigen wir folgende Angaben: Gewächshausabmessungen (Länge x Breite x Rinnenhöhe), Anzahl der Gewächshausschiffe, Kulturart, Klimazone und die gewünschte Funktion (Beschattung / Lüftung / Verdunkelung). Falls Sie eine Gewächshaus-Layoutzeichnung haben, hilft diese unseren Ingenieuren dabei, die optimale Motorkonfiguration und Stückzahl zu empfehlen."
+            "q": "Welche Angaben ermöglichen das schnellste Projektangebot?",
+            "a": "Bitte nennen Sie Gewächshaustyp (Venlo-Glas, Stegplatte oder Folie), Schiffbreite, Schiffanzahl, Hauslänge, gewünschte Verdunkelung/Schattierung sowie die örtliche Netzspannung (380–415V 3-Phasen oder 24V DC)."
           },
           {
-            "q": "Wie schnell kann ich eine Lieferung für mein Gewächshausprojekt erhalten?",
-            "a": "Standardmotoren und Gewebe werden innerhalb von 15-25 Tagen versandt. Kundenspezifische Drehmoment- und Drehzahlkonfigurationen erfordern zusätzlich 3-5 Tage für die technische Prüfung. Gewächshausprojekte mit vollen Containerladungen werden ab Shanghai/Ningbo versandt; die durchschnittliche Transportzeit an die US-Westküste beträgt 25 Tage. Wir stimmen uns mit Ihrem Bauzeitplan ab, damit die Komponenten vor Montagebeginn eintreffen."
+            "q": "Können vorab Gewebemuster und Mustermotoren geliefert werden?",
+            "a": "Ja. Musterbücher für aluminisierte Energieschirme und 99,9 % Verdunkelungsgewebe versenden wir per Expresskurier; auch Mustermotoren für Prüfstandstests sind vor Projektbestellung lieferbar."
           },
           {
-            "q": "Welche Garantie gilt für VERDANT Motoren?",
-            "a": "Für alle VERDANT Motoren gilt eine Garantie von 3 Jahren auf Herstellungsfehler. Die Getriebe sind für 50,000+ Stunden ausgelegt. Für Schirmgewebe gilt eine Garantie von 10 Jahren gegen UV-bedingte Materialschädigung. Wir halten Ersatzteile für alle aktuellen Modelle auf Lager und bieten während der gesamten Garantiezeit technischen Support per E-Mail, WhatsApp und Videoanruf."
+            "q": "Welche Lieferbedingungen und Ersatzteilpakete bieten Sie an?",
+            "a": "Wir kalkulieren je nach Zielhafen und Volumen nach EXW, FOB, CIF oder DDP und empfehlen ein 3–5 %-Ersatzteilpaket mit Endschaltern, Ritzeln und Kupplungen."
           }
         ]
       }
@@ -477,7 +985,7 @@
       "titleA": "Datenschutz",
       "titleB": "erklärung",
       "intro": "Diese Erklärung erläutert, welche personenbezogenen Daten wir erheben, wenn Sie diese Website nutzen oder uns kontaktieren, zu welchen Zwecken wir sie erheben und welche Wahlmöglichkeiten Sie haben.",
-      "updated": "6. Dezember 2026",
+      "updated": "29. Dezember 2026",
       "blocks": [
         {
           "h2": "1. Wer wir sind"
@@ -594,7 +1102,7 @@
       "titleA": "Nutzungs",
       "titleB": "bedingungen",
       "intro": "Diese Bedingungen regeln Ihre Nutzung dieser Website. Für den Verkauf von Produkten gelten das mit Ihnen vereinbarte Angebot und der Kaufvertrag.",
-      "updated": "6. Dezember 2026",
+      "updated": "29. Dezember 2026",
       "blocks": [
         {
           "h2": "1. Zustimmung zu diesen Bedingungen"

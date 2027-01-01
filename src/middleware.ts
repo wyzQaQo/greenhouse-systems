@@ -4,15 +4,25 @@ import { routing } from "./i18n/routing";
 
 const intlMiddleware = createMiddleware(routing);
 
+// Legacy non-target locales retired in favor of core commercial greenhouse markets (en/de/nl/es/fr)
+const RETIRED_LOCALES = new Set(["ru", "ar", "ja", "ko"]);
+
 export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // The /zh locale was removed from 100shade.com (English-first site).
-  // Send any legacy Chinese URL to its English equivalent with a permanent
-  // 301 so inbound links keep working instead of landing on /en/zh (404).
-  if (pathname === "/zh" || pathname.startsWith("/zh/")) {
-    const target =
-      pathname === "/zh" ? "/en" : "/en" + pathname.slice("/zh".length);
+  // Overseas-only compliance: /zh is strictly removed and must return 404
+  if (pathname === "/zh" || pathname.startsWith("/zh/") || pathname === "/zh-cn" || pathname.startsWith("/zh-cn/")) {
+    return new NextResponse("Not Found", {
+      status: 404,
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
+    });
+  }
+
+  // Redirect retired non-core locale URLs to English equivalents to preserve inbound equity
+  const seg = pathname.split("/")[1]?.toLowerCase();
+  if (seg && RETIRED_LOCALES.has(seg)) {
+    const rest = pathname.slice(1 + seg.length);
+    const target = `/en${rest}`;
     return NextResponse.redirect(new URL(target, request.url), 301);
   }
 

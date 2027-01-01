@@ -33,7 +33,7 @@ export default async function TermsPage({ params }: Props) {
       <LegalBlocks
         blocks={t.blocks}
         vars={{
-          address: companyInfo.address,
+          address: copy.brand.address,
           email: companyInfo.email,
           phone: companyInfo.phone,
         }}

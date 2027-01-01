@@ -1,8 +1,8 @@
 "use client";
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { companyInfo, stats } from "@/data/navigation";
-import { products } from "@/data/products";
+import { resolveLocalizedProducts } from "@/data/products";
 import { useCopy } from "@/lib/use-copy";
 
 export default function HomePage() {
@@ -20,24 +20,25 @@ export default function HomePage() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Hero — full-width, benefit-led, no 50/50 split, no KPI strip        */
+/* Hero — full-width commercial greenhouse shading & drive systems     */
 /* ------------------------------------------------------------------ */
 function HeroSection() {
   const c = useCopy();
   return (
     <section className="relative overflow-hidden bg-[#0A1A0F]">
-      {/* ambient texture (static) */}
-      <div aria-hidden className="pointer-events-none absolute inset-0">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 left-1/2 h-[560px] w-[880px] -translate-x-1/2 rounded-full bg-[#4CAF50]/10 blur-[160px]" />
         <div className="absolute bottom-[-20%] left-[-10%] h-[420px] w-[420px] rounded-full bg-[#F59E0B]/10 blur-[120px]" />
       </div>
 
-      {/* Centered monumental headline — full-width, not a 50/50 split */}
       <div className="relative mx-auto flex w-full max-w-[1400px] flex-col items-center px-6 pb-10 pt-36 text-center lg:pt-40">
-        <h1 className="max-w-[20ch] text-[clamp(2.75rem,6.5vw,5.5rem)] font-bold leading-[1.0] tracking-[-0.035em] text-[#E8F5E9]">
-          {c.home.hero.h1a} <span className="text-[#F59E0B]">{c.home.hero.h1b}</span> {c.home.hero.h1c}
+        <span className="section-tag mb-6">{c.home.hero.eyebrow}</span>
+        <h1 className="max-w-[20ch] text-[clamp(2.5rem,6vw,5.25rem)] font-bold leading-[1.02] tracking-[-0.035em] text-[#E8F5E9]">
+          {c.home.hero.h1a}{" "}
+          <span className="text-[#F59E0B]">{c.home.hero.h1b}</span>{" "}
+          {c.home.hero.h1c}
         </h1>
-        <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-[#81C784]">
+        <p className="mt-6 max-w-[56ch] text-lg leading-relaxed text-[#81C784]">
           {c.home.hero.sub}
         </p>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
@@ -50,7 +51,6 @@ function HeroSection() {
         </div>
       </div>
 
-      {/* Wide tactile stage — full-width preview below the fold */}
       <div className="relative mx-auto w-full max-w-[1400px] px-6 pb-20 lg:pb-24">
         <ShadeScreenVisual />
       </div>
@@ -58,22 +58,32 @@ function HeroSection() {
   );
 }
 
-/* Shade-screen visual — one-time "screen closes" gesture, honors reduced motion */
+/* Shade-screen hero stage with real commercial greenhouse shade screen photo */
 function ShadeScreenVisual() {
   const c = useCopy();
   return (
-    <div className="relative overflow-hidden rounded-3xl border border-white/10 shadow-[0_24px_80px_-24px_rgba(0,0,0,0.6)]">
-      <div className="relative h-[280px] w-full sm:h-[360px] lg:h-[440px]">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#122B1B] via-[#0F2415] to-[#0A1A0F]" />
-        <div className="shade-slats absolute inset-0" aria-hidden />
-        <div className="shade-sweep absolute inset-0" aria-hidden />
+    <div className="relative overflow-hidden rounded-3xl border border-white/10 shadow-[0_24px_80px_-24px_rgba(0,0,0,0.65)]">
+      <div className="relative h-[300px] w-full sm:h-[380px] lg:h-[460px]">
+        <img
+          src="/images/products/hero-greenhouse-shade-system.webp"
+          alt={c.home.visual.imageAlt}
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-[#0A1A0F] via-[#0A1A0F]/45 to-[#0A1A0F]/20"
+          aria-hidden="true"
+        />
+        <div className="shade-slats absolute inset-0" aria-hidden="true" />
+        <div className="shade-sweep absolute inset-0" aria-hidden="true" />
 
         <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 sm:bottom-6 sm:left-6 sm:right-6">
-          <div className="rounded-xl border border-white/10 bg-[#0A1A0F]/70 px-4 py-3 backdrop-blur">
+          <div className="rounded-xl border border-white/15 bg-[#0A1A0F]/80 px-4 py-3 backdrop-blur-md">
             <p className="text-sm font-semibold text-[#E8F5E9]">
               {c.home.visual.title}
             </p>
-            <p className="mt-0.5 text-sm text-[#7FA88C]">
+            <p className="mt-0.5 text-sm text-[#81C784]">
               {c.home.visual.sub}
             </p>
           </div>
@@ -85,18 +95,18 @@ function ShadeScreenVisual() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Stats — separate band below the hero                                */
+/* Stats — engineering performance specifications                     */
 /* ------------------------------------------------------------------ */
 function StatsBar() {
   const c = useCopy();
   return (
-    <section className="border-y border-white/5 bg-[#0F2415]/40">
+    <section className="defer-section border-y border-white/5 bg-[#0F2415]/40">
       <div className="mx-auto w-full max-w-[1400px] px-6 py-12">
         <div className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-4">
           {stats.map((s, i) => (
             <Reveal key={i} delay={i * 70} className="text-center">
               <div className="text-3xl font-semibold tabular-nums text-[#E8F5E9]">
-                <CountUp end={s.value} suffix={s.suffix} />
+                <CountUp prefix={s.prefix} end={s.value} suffix={s.suffix} />
               </div>
               <div className="mt-2 text-sm text-[#7FA88C]">{c.stats[i]?.label}</div>
             </Reveal>
@@ -108,49 +118,63 @@ function StatsBar() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Products — curated catalog cards with bespoke motifs                */
+/* Products — blue-ocean Venlo & photoperiod systems showcase         */
 /* ------------------------------------------------------------------ */
 function ProductShowcase() {
   const c = useCopy();
-  // Indices into the 6-item catalog: skip the fabric (3) and show 4 headline motors.
-  const featuredIdx = [0, 1, 2, 4];
-  const featured = featuredIdx.map((i) => products[i]);
-  const kind: Record<string, "motor" | "rack" | "rollup" | "controller"> = {
-    [products[0].name]: "motor",
-    [products[1].name]: "rack",
-    [products[2].name]: "rollup",
-    [products[4].name]: "controller",
-  };
+  const allProducts = resolveLocalizedProducts(c);
+  // Highlight the 3 high-intent blue-ocean SKUs + Multi-Zone Climate Controller
+  const featured = [allProducts[0], allProducts[1], allProducts[2], allProducts[7]];
 
   return (
-    <section className="py-20 md:py-28">
+    <section className="defer-section py-20 md:py-28">
       <div className="mx-auto w-full max-w-[1400px] px-6">
         <Reveal>
-          <h2 className="max-w-[22ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
+          <h2 className="max-w-[24ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
             {c.home.products.h2}
           </h2>
-          <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[#81C784]">
+          <p className="mt-4 max-w-[64ch] text-base leading-relaxed text-[#81C784]">
             {c.home.products.intro}
           </p>
         </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {featured.map((p, i) => (
-            <Reveal key={p.name} delay={i * 80} className="h-full">
+            <Reveal key={p.slug} delay={i * 70} className="h-full">
               <Link
-                href="/products"
-                className="group flex h-full flex-col rounded-2xl border border-white/10 bg-[#0F2415]/50 p-6 transition-[border-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:border-[#F59E0B]/40"
+                href={`/products/${p.slug}`}
+                className="cq-card group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#0F2415]/55 transition-[border-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:border-[#F59E0B]/45"
               >
-                <ProductMotif kind={kind[p.name]} />
-                <h3 className="mt-5 text-lg font-semibold text-[#E8F5E9] transition-colors duration-200 group-hover:text-[#F59E0B]">
-                  {c.productsPage.products[featuredIdx[i]]?.name}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#81C784]">
-                  {c.productsPage.products[featuredIdx[i]]?.desc}
-                </p>
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#F59E0B]">
-                  {c.home.products.viewProduct} <span aria-hidden>&rarr;</span>
-                </span>
+                <div className="relative h-48 w-full overflow-hidden">
+                  <img
+                    src={p.img}
+                    alt={p.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#0F2415] via-transparent to-transparent"
+                    aria-hidden="true"
+                  />
+                  {p.isBlueOcean && (
+                    <span className="absolute left-3 top-3 rounded-full bg-[#F59E0B] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#0A1A0F]">
+                      {c.productsPage.featuredBadge}
+                    </span>
+                  )}
+                </div>
+                <div className="flex flex-1 flex-col p-5">
+                  <span className="text-xs font-medium text-[#F59E0B]">{p.tag}</span>
+                  <h3 className="mt-1.5 text-lg font-semibold text-[#E8F5E9] transition-colors duration-200 group-hover:text-[#F59E0B]">
+                    {p.name}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#81C784]">
+                    {p.desc}
+                  </p>
+                  <span className="mt-auto pt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#F59E0B]">
+                    {c.home.products.viewProduct} <span aria-hidden="true">&rarr;</span>
+                  </span>
+                </div>
               </Link>
             </Reveal>
           ))}
@@ -161,7 +185,7 @@ function ProductShowcase() {
             href="/products"
             className="inline-flex min-h-11 items-center gap-2 py-3 text-[15px] font-semibold text-[#81C784] transition-colors duration-200 hover:text-[#F59E0B]"
           >
-            {c.home.products.viewAll} <span aria-hidden>&rarr;</span>
+            {c.home.products.viewAll} <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
       </div>
@@ -169,25 +193,14 @@ function ProductShowcase() {
   );
 }
 
-function ProductMotif({ kind }: { kind: "motor" | "rack" | "rollup" | "controller" }) {
-  return (
-    <div className="flex h-20 w-full items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-[#122B1B] to-[#0A1A0F]">
-      {kind === "motor" && <MotorIcon className="h-10 w-10 text-[#81C784]" />}
-      {kind === "rack" && <RackIcon className="h-10 w-10 text-[#81C784]" />}
-      {kind === "rollup" && <RollupIcon className="h-10 w-10 text-[#81C784]" />}
-      {kind === "controller" && <ControllerIcon className="h-10 w-10 text-[#81C784]" />}
-    </div>
-  );
-}
-
 /* ------------------------------------------------------------------ */
-/* Technology — benefit-led, no eyebrow, no emoji                      */
+/* Technology                                                          */
 /* ------------------------------------------------------------------ */
 function TechnologySection() {
   const c = useCopy();
   const icons = ["gear", "motor", "fabric", "climate"];
   return (
-    <section className="border-y border-white/5 bg-[#0F2415]/30 py-20 md:py-28">
+    <section className="defer-section border-y border-white/5 bg-[#0F2415]/30 py-20 md:py-28">
       <div className="mx-auto w-full max-w-[1400px] px-6">
         <Reveal>
           <h2 className="max-w-[24ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
@@ -201,7 +214,7 @@ function TechnologySection() {
         <div className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2">
           {c.home.technology.features.map((f, i) => (
             <Reveal key={i} delay={i * 70} className="h-full">
-              <div className="flex h-full gap-5 rounded-2xl border border-white/10 bg-[#0F2415]/50 p-6">
+              <div className="cq-card flex h-full gap-5 rounded-2xl border border-white/10 bg-[#0F2415]/50 p-6">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F59E0B]/10 text-[#F59E0B]">
                   <TechIcon kind={icons[i] ?? "climate"} className="h-6 w-6" />
                 </div>
@@ -219,12 +232,12 @@ function TechnologySection() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Why choose us — no decorative 01/02 numbering                       */
+/* Why choose us                                                       */
 /* ------------------------------------------------------------------ */
 function WhyChooseUs() {
   const c = useCopy();
   return (
-    <section className="py-20 md:py-28">
+    <section className="defer-section py-20 md:py-28">
       <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 gap-10 px-6 lg:grid-cols-2 lg:gap-16">
         <Reveal>
           <h2 className="max-w-[20ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
@@ -242,7 +255,7 @@ function WhyChooseUs() {
           {c.home.why.reasons.map((r, i) => (
             <Reveal key={i} delay={i * 70}>
               <li className="flex gap-4 rounded-2xl border border-white/10 bg-[#0F2415]/40 p-5">
-                <span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-[#F59E0B]" aria-hidden />
+                <span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-[#F59E0B]" aria-hidden="true" />
                 <div>
                   <h3 className="text-base font-semibold text-[#E8F5E9]">{r.title}</h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-[#81C784]">{r.desc}</p>
@@ -257,12 +270,12 @@ function WhyChooseUs() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Industries — sentence case, no capsule chips                        */
+/* Industries                                                          */
 /* ------------------------------------------------------------------ */
 function IndustriesSection() {
   const c = useCopy();
   return (
-    <section className="border-t border-white/5 py-20 md:py-24">
+    <section className="defer-section border-t border-white/5 py-20 md:py-24">
       <div className="mx-auto w-full max-w-[1400px] px-6">
         <Reveal>
           <h2 className="max-w-[26ch] text-[clamp(1.75rem,3.2vw,2.5rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
@@ -273,7 +286,7 @@ function IndustriesSection() {
           {c.home.industries.items.map((item, i) => (
             <Reveal key={i} delay={i * 40}>
               <li className="flex items-center gap-3 border-t border-white/10 pt-4 text-[15px] text-[#E8F5E9]">
-                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F59E0B]" aria-hidden />
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F59E0B]" aria-hidden="true" />
                 {item}
               </li>
             </Reveal>
@@ -290,7 +303,7 @@ function IndustriesSection() {
 function CTASection() {
   const c = useCopy();
   return (
-    <section className="border-t border-white/5 py-20 md:py-28">
+    <section className="defer-section border-t border-white/5 py-20 md:py-28">
       <div className="mx-auto w-full max-w-[820px] px-6 text-center">
         <Reveal>
           <h2 className="mx-auto max-w-[20ch] text-[clamp(1.75rem,3.6vw,2.75rem)] font-semibold tracking-[-0.02em] text-[#E8F5E9]">
@@ -299,16 +312,33 @@ function CTASection() {
           <p className="mx-auto mt-4 max-w-[52ch] text-base leading-relaxed text-[#81C784]">
             {c.home.cta.intro}
           </p>
-          <div className="mt-9 flex justify-center">
+          <div className="mt-9 flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="btn-glass btn-primary">
               {c.home.cta.button}
             </Link>
+            <a
+              href={companyInfo.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-glass"
+            >
+              WhatsApp {companyInfo.whatsapp}
+            </a>
           </div>
-          <div className="mt-12 flex flex-col items-center justify-center gap-3 text-[15px] text-[#81C784] sm:flex-row sm:gap-8">
-            <span>{c.home.cta.tel} {companyInfo.phone}</span>
-            <span className="hidden h-4 w-px bg-white/15 sm:block" aria-hidden />
-            <span>{c.home.cta.whatsapp} {companyInfo.whatsapp}</span>
-            <span className="hidden h-4 w-px bg-white/15 sm:block" aria-hidden />
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 text-[15px] text-[#81C784] sm:flex-row sm:gap-8">
+            <a href={companyInfo.emailHref} className="hover:text-[#F59E0B] transition-colors">
+              {companyInfo.email}
+            </a>
+            <span className="hidden h-4 w-px bg-white/15 sm:block" aria-hidden="true" />
+            <a
+              href={companyInfo.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#F59E0B] transition-colors"
+            >
+              {c.home.cta.whatsapp} {companyInfo.whatsapp}
+            </a>
+            <span className="hidden h-4 w-px bg-white/15 sm:block" aria-hidden="true" />
             <span>{c.home.cta.timezone}</span>
           </div>
         </Reveal>
@@ -318,9 +348,7 @@ function CTASection() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Motion — in-house equivalents of react-bits FadeContent / CountUp.  */
-/* No gsap/ScrollTrigger (keeps the Cloudflare Worker bundle lean and  */
-/* guarantees prefers-reduced-motion compliance).                      */
+/* Lightweight intersection-based reveal & count-up                    */
 /* ------------------------------------------------------------------ */
 function Reveal({
   children,
@@ -332,29 +360,21 @@ function Reveal({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
-  const [motion, setMotion] = useState(false);
+  const [visible, setVisible] = useState(true);
 
-  useLayoutEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) {
-      setVisible(true);
-      return;
-    }
-    setMotion(true);
+  useEffect(() => {
     const el = ref.current;
-    if (!el) {
-      setVisible(true);
-      return;
-    }
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     const io = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
+      ([entry]) => {
+        if (entry.isIntersecting) {
           setVisible(true);
           io.disconnect();
         }
       },
-      { threshold: 0.15 }
+      { threshold: 0.1 }
     );
     io.observe(el);
     return () => io.disconnect();
@@ -365,12 +385,9 @@ function Reveal({
       ref={ref}
       className={className}
       style={{
-        opacity: motion && !visible ? 0 : 1,
-        transform: motion && !visible ? "translateY(16px)" : "none",
-        filter: motion && !visible ? "blur(6px)" : "none",
-        transition: motion
-          ? `opacity 600ms cubic-bezier(0.22,1,0.36,1) ${delay}ms, transform 600ms cubic-bezier(0.22,1,0.36,1) ${delay}ms, filter 600ms cubic-bezier(0.22,1,0.36,1) ${delay}ms`
-          : "none",
+        opacity: visible ? 1 : 0,
+        transform: visible ? "none" : "translateY(14px)",
+        transition: `opacity 500ms cubic-bezier(0.22,1,0.36,1) ${delay}ms, transform 500ms cubic-bezier(0.22,1,0.36,1) ${delay}ms`,
       }}
     >
       {children}
@@ -378,27 +395,33 @@ function Reveal({
   );
 }
 
-function CountUp({ end, suffix = "" }: { end: number; suffix?: string }) {
-  const [value, setValue] = useState(0);
+function CountUp({
+  prefix = "",
+  end,
+  suffix = "",
+}: {
+  prefix?: string;
+  end: number;
+  suffix?: string;
+}) {
+  const [value, setValue] = useState(end);
   const ref = useRef<HTMLSpanElement>(null);
   const done = useRef(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) {
-      setValue(end);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       done.current = true;
       return;
     }
     const decimals = end % 1 !== 0 ? 1 : 0;
     const io = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting && !done.current) {
+      ([entry]) => {
+        if (entry.isIntersecting && !done.current) {
           done.current = true;
-          const steps = 40;
-          const dur = 1400;
+          const steps = 28;
+          const dur = 900;
           const inc = end / steps;
           let i = 0;
           const timer = setInterval(() => {
@@ -413,7 +436,7 @@ function CountUp({ end, suffix = "" }: { end: number; suffix?: string }) {
           io.disconnect();
         }
       },
-      { threshold: 0.4 }
+      { threshold: 0.35 }
     );
     io.observe(el);
     return () => io.disconnect();
@@ -421,18 +444,16 @@ function CountUp({ end, suffix = "" }: { end: number; suffix?: string }) {
 
   return (
     <span ref={ref}>
+      {prefix}
       {Number(value.toFixed(end % 1 !== 0 ? 1 : 0)).toLocaleString("en-US")}
       {suffix}
     </span>
   );
 }
 
-/* ------------------------------------------------------------------ */
-/* Icons — minimal line marks (no emoji, no fabricated imagery)        */
-/* ------------------------------------------------------------------ */
 function GearIcon({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
       <circle cx="12" cy="12" r="3.2" />
       <path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8" />
     </svg>
@@ -441,7 +462,7 @@ function GearIcon({ className = "" }: { className?: string }) {
 
 function MotorIcon({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
       <rect x="3" y="8" width="13" height="8" rx="2" />
       <path d="M16 10.5h2M16 13.5h2M18 12h3" />
       <circle cx="6.5" cy="12" r="1" />
@@ -449,41 +470,9 @@ function MotorIcon({ className = "" }: { className?: string }) {
   );
 }
 
-function RackIcon({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
-      <circle cx="9" cy="9" r="3.4" />
-      <path d="M9 3v2M9 13v2M3 9h2M13 9h2M4.8 4.8l1.4 1.4M11.8 11.8l1.4 1.4M13.2 4.8l-1.4 1.4M6.2 11.8l-1.4 1.4" />
-      <path d="M5 16.5h14M5 19h14M5 21.5h14" />
-    </svg>
-  );
-}
-
-function RollupIcon({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
-      <circle cx="12" cy="6.5" r="2.5" />
-      <path d="M5 12h14" />
-      <path d="M6 12v5M18 12v5" />
-      <path d="M4 17h16" />
-    </svg>
-  );
-}
-
-function ControllerIcon({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
-      <rect x="4" y="4" width="16" height="12" rx="2" />
-      <path d="M7 9h6M7 12h4" />
-      <circle cx="15.5" cy="10.5" r="1.5" />
-      <path d="M8 16v3M16 16v3" />
-    </svg>
-  );
-}
-
 function FabricIcon({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
       <rect x="3" y="4" width="18" height="5" rx="1" />
       <path d="M5 9v6M19 9v6" />
       <path d="M5 15h14" />
@@ -494,7 +483,7 @@ function FabricIcon({ className = "" }: { className?: string }) {
 
 function ClimateIcon({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
       <circle cx="8" cy="9" r="2.5" />
       <path d="M14 6.5h6M14 9h4M14 11.5h6" />
       <path d="M5 16h6M5 18.5h9" />

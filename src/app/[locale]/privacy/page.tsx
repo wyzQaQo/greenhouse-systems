@@ -33,7 +33,7 @@ export default async function PrivacyPage({ params }: Props) {
       <LegalBlocks
         blocks={p.blocks}
         vars={{
-          address: companyInfo.address,
+          address: copy.brand.address,
           email: companyInfo.email,
           phone: companyInfo.phone,
         }}

@@ -4,39 +4,38 @@
     "products": "Produits",
     "solutions": "Solutions",
     "technology": "Technologie",
-    "projects": "Réalisations",
+    "projects": "FAQ & Projets",
     "contact": "Contact",
-    "requestQuote": "Demander"
+    "requestQuote": "Demander un devis"
   },
   "footer": {
     "navigation": "Navigation",
     "contact": "Contact",
-    "certifications": "Certifications",
+    "certifications": "Normes techniques",
     "rights": "Tous droits réservés",
     "privacy": "Confidentialité",
-    "terms": "Conditions d’utilisation",
-    "imageCredits": "Crédits photo"
+    "terms": "Conditions"
   },
   "section": {
     "catalog": "CATALOGUE PRODUITS",
     "about": "À PROPOS DE VERDANT",
     "faq": "QUESTIONS FRÉQUENTES",
     "getInTouch": "CONTACTEZ-NOUS",
-    "faqOrdering": "QUESTIONS SUR LES COMMANDES",
-    "explore": "DÉCOUVREZ NOS SYSTÈMES",
-    "productLines": "NOS GAMMES DE PRODUITS"
+    "faqOrdering": "COMMANDES ET LIVRAISON",
+    "explore": "NOS SYSTÈMES",
+    "productLines": "GAMMES DE PRODUITS"
   },
   "copy": {
     "brand": {
-      "tagline": "Systèmes d’ombrage & d’entraînement pour serres professionnelles",
+      "tagline": "Écrans d’occultation et motoréducteurs pour serres",
       "footerBrandSub": "Automatisation",
-      "address": "N° 168, route Taihu Est, Changzhou, Jiangsu, China — Pôle mondial des composants pour serres",
-      "footerCertLine": "Moteurs certifiés CE & UL pour les projets de serres dans le monde entier.",
+      "address": "Wujin, Changzhou, Jiangsu, Chine — Pôle d’exportation d’écrans et motorisations pour serres",
+      "footerCertLine": "Écrans d’occultation 99,9 %, écrans thermiques aluminisés et motoréducteurs IP65 à crémaillère pour serres Venlo.",
       "certifications": [
-        "Certification CE",
-        "Moteurs homologués UL",
-        "ISO 9001:2015",
-        "Étanchéité IP65"
+        "Motorisations étanches IP65",
+        "Options ignifugées B1 / NTA 8825",
+        "Intégration MODBUS RS485 & 0–10V",
+        "Compatibilité Venlo & multichapelles"
       ]
     },
     "a11y": {
@@ -44,177 +43,406 @@
       "openMenu": "Ouvrir le menu",
       "closeMenu": "Fermer le menu"
     },
+    "quickInquiry": {
+      "triggerLabel": "Demande rapide",
+      "triggerAria": "Ouvrir les options de contact technique rapide",
+      "title": "Échangez avec un ingénieur serre",
+      "subtitle": "Transmettez vos largeurs de chapelle Venlo ou multichapelle pour le calcul de couple, les échantillons et le devis.",
+      "closeAria": "Fermer le panneau de demande",
+      "whatsappLabel": "WhatsApp Direct",
+      "emailLabel": "E-mail Ingénierie",
+      "rfqButton": "Ouvrir le formulaire RFQ"
+    },
     "stats": [
       {
-        "label": "Années d’expérience"
+        "label": "Occultation photopériodique"
       },
       {
-        "label": "Site de production"
+        "label": "Économie thermique nocturne"
       },
       {
-        "label": "Projets de serres"
+        "label": "Couple max. crémaillère"
       },
       {
-        "label": "Fiabilité des moteurs"
+        "label": "Indice d’étanchéité"
       }
     ],
     "seo": {
-      "title": "VERDANT AUTOMATION | Fabricant de systèmes d’ombrage & d’entraînement pour serres professionnelles",
-      "description": "Moteurs d’écrans occultants, entraînements à pignon & crémaillère, moteurs d’enroulement de parois latérales et régulateurs climatiques de qualité industrielle pour serres. Certifications CE & UL. Plus de 500 projets de serres professionnelles. Fabricant basé à Changzhou.",
+      "title": "Écrans d’occultation et moteurs de serre Venlo | 100shade",
+      "description": "Écrans d’occultation 99,9 %, écrans thermiques aluminisés et motoréducteurs IP65 à crémaillère (200–600 Nm) pour serres Venlo et multichapelles.",
       "keywords": [
-        "fabricant de systèmes d’ombrage pour serres",
-        "motoréducteur pour automatisation de serres",
-        "kits d’occultation pour serres",
-        "vente en gros de moteurs d’enroulement pour serres",
-        "moteur tubulaire interne 24V DC pour écran occultant de serre professionnelle",
-        "systèmes d’entraînement pour serres professionnelles",
-        "fournisseur de moteurs de ventilation pour serres",
-        "prix de gros des motoréducteurs pour serres"
+        "écran d'occultation serre 99,9%",
+        "écran thermique aluminisé serre Venlo",
+        "motoréducteur crémaillère pignon serre",
+        "système d'ombrage serre professionnelle",
+        "moteur 24V DC écran occultation",
+        "écran économie d'énergie serre",
+        "crémaillère galvanisée serre"
       ],
-      "ogTitle": "VERDANT AUTOMATION | Systèmes d’ombrage & d’entraînement pour serres professionnelles",
-      "ogDescription": "Motoréducteurs de précision, systèmes d’écrans occultants et automatisation de la régulation climatique pour les serres professionnelles de nouvelle génération. Certifications CE & UL.",
+      "ogTitle": "Écrans d’occultation et moteurs de serre Venlo | 100shade",
+      "ogDescription": "Écrans d’occultation 99,9 %, écrans thermiques aluminisés et motoréducteurs IP65 à crémaillère pour serres Venlo et multichapelles.",
       "titles": {
-        "home": "VERDANT AUTOMATION | Fabricant de systèmes d’ombrage & d’entraînement pour serres professionnelles",
-        "products": "Produits | VERDANT AUTOMATION",
-        "about": "À propos | VERDANT AUTOMATION",
-        "contact": "Contact | VERDANT AUTOMATION",
+        "home": "Écrans d’occultation et moteurs de serre Venlo | 100shade",
+        "products": "Écrans, moteurs et crémaillères de serre | 100shade",
+        "about": "Ingénierie d’écrans et motorisations de serre | VERDANT",
+        "contact": "Demander un devis écrans et moteurs serre | 100shade",
         "privacy": "Politique de confidentialité | VERDANT AUTOMATION",
         "terms": "Conditions d’utilisation | VERDANT AUTOMATION"
       },
       "descriptions": {
-        "products": "Moteurs, toiles occultantes, ensembles d’entraînement et régulateurs climatiques de qualité industrielle pour les projets de serres professionnelles dans le monde entier.",
-        "about": "Fabricant basé à Changzhou de systèmes d’ombrage et d’entraînement pour serres professionnelles : motoréducteurs, ensembles à pignon & crémaillère, toiles occultantes et régulateurs climatiques.",
-        "contact": "Demandez un devis pour vos systèmes d’ombrage et d’entraînement de serre. Caractéristiques techniques, prix et délais sous 24-48 heures.",
-        "privacy": "Comment VERDANT AUTOMATION collecte, utilise, conserve et protège les données personnelles transmises via 100shade.com, notamment les formulaires de demande, les e-mails et les données d’analyse.",
-        "terms": "Conditions régissant l’utilisation de 100shade.com et les modalités selon lesquelles VERDANT AUTOMATION fournit des devis, des produits et une assistance pour les systèmes d’ombrage et d’entraînement de serres professionnelles."
+        "products": "Découvrez nos écrans d’occultation 99,9 %, écrans thermiques aluminisés, motoréducteurs 600 Nm à crémaillère et régulateurs climatiques MODBUS.",
+        "about": "Partenaire technique B2B pour serres Venlo et multichapelles : écrans occultants, toiles thermiques aluminisées, crémaillères et calcul de couple.",
+        "contact": "Demandez sous 24–48 h vos spécifications, calculs de couple et prix export pour écrans d’occultation et motoréducteurs de serre.",
+        "privacy": "Découvrez comment VERDANT AUTOMATION traite les données de demandes B2B, cookies et droits de confidentialité sur 100shade.com.",
+        "terms": "Consultez les conditions d’utilisation de 100shade.com ainsi que les modalités de devis techniques et de livraison export."
       }
     },
     "schema": {
-      "orgDescription": "Fabricant de systèmes d’ombrage pour serres professionnelles, de moteurs d’écrans occultants, de motoréducteurs et de solutions d’automatisation climatique. Basé à Changzhou — pôle mondial de fabrication de composants pour serres.",
+      "orgDescription": "Fournisseur B2B d’écrans et motorisations pour serres professionnelles : écrans d’occultation 99,9 %, écrans thermiques aluminisés, motoréducteurs IP65 à crémaillère et régulation MODBUS.",
       "faq": [
         {
-          "question": "Quel type de moteur choisir pour un écran occultant de serre professionnelle ?",
-          "answer": "Pour les systèmes d’occultation totale des serres professionnelles, nous recommandons nos moteurs tubulaires internes 24V DC avec un couple de 60NM. Ces moteurs présentent un indice de protection IP65, des résistances chauffantes anticondensation et une communication MODBUS RS485 pour l’intégration aux régulateurs climatiques. Pour les installations plus grandes, dépassant 50 mètres, nos motoréducteurs triphasés de 200NM à pignon & crémaillère fournissent la puissance nécessaire en service continu S1."
+          "question": "Comment un écran d’occultation à 99,9 % évite-t-il les fuites de lumière en serre ?",
+          "answer": "Il associe un tissu tricouche noir/blanc/aluminisé à des profils de tirage étanches, des jupes périphériques bloque-lumière et des rideaux de pignon. Un double écran peut être installé pour les cultures de jours courts très sensibles."
         },
         {
-          "question": "Comment calculer le couple nécessaire pour mon moteur d’ombrage de serre ?",
-          "answer": "Le couple nécessaire dépend de la largeur de l’écran, de sa masse par mètre carré et du mécanisme d’entraînement. À titre indicatif, les écrans occultants de 200-300g/m2 installés dans une serre de 50m nécessitent généralement 50-80NM pour les systèmes à enroulement et 150-200NM pour les entraînements à pignon & crémaillère. Notre équipe d’ingénierie réalise des calculs détaillés selon les dimensions précises de votre serre — contactez-nous avec les caractéristiques de votre projet pour bénéficier d’une consultation gratuite."
+          "question": "Quel couple prévoir pour un motoréducteur à crémaillère en serre Venlo ?",
+          "answer": "Le couple dépend de la largeur de chapelle (3,2 m, 4,0 m ou 4,8 m), de la longueur d’arbre et du grammage (120–285 g/m2). Les travées compactes utilisent 60–200 Nm ; les grands blocs Venlo requièrent généralement 450–600 Nm en triphasé."
         },
         {
-          "question": "Vos moteurs pour serres sont-ils certifiés pour les marchés nord-américain et européen ?",
-          "answer": "Oui. Tous les moteurs VERDANT bénéficient de la certification CE pour le marché européen et de l’homologation UL pour l’Amérique du Nord. Nos produits sont conformes aux directives RoHS et sont testés par TUV Rheinland. Chaque expédition comprend un dossier documentaire complet avec déclaration de conformité, rapports d’essais et certificats des matériaux."
+          "question": "Quelle économie de chauffage procure un écran thermique aluminisé ?",
+          "answer": "Les bandelettes aluminisées à structure fermée réfléchissent le rayonnement infrarouge vers la culture la nuit, réduisant généralement les besoins de chauffage hivernal de 55 % à 75 %."
         },
         {
-          "question": "Quel est le délai habituel pour les systèmes d’ombrage de serre ?",
-          "answer": "Les moteurs et systèmes d’écrans standard sont expédiés sous 15-25 jours. Les configurations de couple et de vitesse sur mesure nécessitent une étude technique sous 48 heures. Les commandes pour les grands projets de serres professionnelles sont expédiées en conteneurs complets FCL depuis Shanghai/Ningbo, avec un délai moyen de 25 jours de porte à porte vers la côte ouest des États-Unis. Nous proposons des conditions DDP pour les chargements en conteneur complet."
+          "question": "Vos motoréducteurs sont-ils compatibles avec les ordinateurs climatiques Priva, Hoogendoorn ou Ridder ?",
+          "answer": "Oui. Nos moteurs prennent en charge la commande par relais à contacts secs, les fins de course rotatifs intégrés, le retour potentiométrique 0–10V en option et l’interface RS485 MODBUS."
         },
         {
-          "question": "Les moteurs VERDANT peuvent-ils s’intégrer à mon régulateur climatique de serre existant ?",
-          "answer": "Oui. Nos moteurs prennent en charge le protocole MODBUS RS485, la commande analogique 0-10V et les entrées relais à contacts secs — ils sont compatibles avec les principaux régulateurs climatiques, notamment Priva, Hoogendoorn, Ridder et Argus. Pour les intégrations spécifiques, notre équipe d’ingénierie peut fournir la documentation du protocole et les schémas de câblage."
+          "question": "Quelles dimensions faut-il transmettre pour obtenir une nomenclature et un devis précis ?",
+          "answer": "Indiquez le type de serre (Venlo verre, polycarbonate ou multichapelle), la largeur de chapelle, le nombre de nefs, la longueur, le taux d’ombrage ou d’occultation souhaité et la tension (380–415V triphasé ou 24V DC)."
         }
       ]
     },
     "home": {
       "hero": {
-        "h1a": "Systèmes intelligents",
-        "h1b": "d’ombrage &",
-        "h1c": "d’entraînement",
-        "sub": "Motoréducteurs de précision, systèmes d’écrans occultants et automatisation de la régulation climatique pour serres professionnelles.",
-        "ctaQuote": "Obtenir un devis",
-        "ctaProducts": "Découvrir les produits"
+        "eyebrow": "Systèmes pour serres Venlo et multichapelles",
+        "h1a": "Motorisations",
+        "h1b": "d’occultation et",
+        "h1c": "d’écrans thermiques",
+        "sub": "Écrans d’occultation photopériodique 99,9 %, toiles thermiques aluminisées et motoréducteurs IP65 à crémaillère et pignon conçus pour les serres professionnelles.",
+        "ctaQuote": "Demander un devis technique",
+        "ctaProducts": "Explorer les 9 systèmes"
       },
       "visual": {
-        "title": "Système d’écran occultant",
-        "sub": "Entraînement à pignon & crémaillère · IP65 · Service S1"
+        "title": "Écran thermique aluminisé et entraînement à crémaillère",
+        "sub": "Occultation 99,9 % · Économie 55–75 % · Motorisations 200–600 Nm IP65",
+        "imageAlt": "Intérieur d’une serre commerciale Venlo équipée d’un écran thermique aluminisé automatisé"
       },
       "products": {
-        "h2": "Des composants d’automatisation conçus pour les conditions en serre",
-        "intro": "Des moteurs d’écrans occultants à la régulation climatique complète — chaque composant est testé en charge pour fonctionner dans les conditions de forte humidité et de température élevée des serres.",
-        "viewProduct": "Voir le produit",
-        "viewAll": "Voir le catalogue complet"
+        "h2": "Écrans, motoréducteurs et régulation climatique coordonnés",
+        "intro": "Sous-ensembles dimensionnés pour serres Venlo en verre et multichapelles : écrans d’occultation photopériodique, toiles thermiques aluminisées, motoréducteurs à fort couple et coffrets multizones.",
+        "viewProduct": "Voir les données techniques",
+        "viewAll": "Parcourir les 9 systèmes de serre"
       },
       "technology": {
-        "h2": "Conçus pour fonctionner pendant des années dans la chaleur et l’humidité",
-        "intro": "Chaque système est fabriqué et testé en charge dans notre usine de Changzhou avant son expédition.",
+        "h2": "Conçus pour fonctionner durablement en atmosphère humide",
+        "intro": "Chaque carter moteur, crémaillère galvanisée et toile laminée résiste à la condensation, aux cycles thermiques et aux contraintes horticoles.",
         "features": [
           {
-            "title": "Réducteurs à engrenages hélicoïdaux",
-            "desc": "Engrenages hélicoïdaux silencieux, durée de vie de 50,000 heures et carters étanches IP65 conçus pour les environnements de serre très humides."
+            "title": "Réducteurs IP65 à bain d’huile",
+            "desc": "Engrenages silencieux sous carter étanche IP65 avec doubles fins de course rotatifs et option potentiomètre de recopie."
           },
           {
-            "title": "Commande intelligente des moteurs",
-            "desc": "Retour de position RS485/MODBUS, démarrage et arrêt progressifs et protection contre les surcharges avec réarmement automatique."
+            "title": "Occultation photopériodique 99,9 %",
+            "desc": "Toiles tricouches noir/blanc/aluminium pour l’induction florale et la privation de lumière, avec qualités ignifugées en option."
           },
           {
-            "title": "Toiles certifiées antimoisissures",
-            "desc": "Polyester stabilisé aux UV avec contrecollage d’aluminium pour une occultation de 100% ; classement de réaction au feu M2/B1."
+            "title": "Rétention infrarouge aluminisée",
+            "desc": "Bandelettes d’aluminium stabilisées UV qui limitent l’excès de rayonnement diurne et retiennent la chaleur la nuit."
           },
           {
-            "title": "Régulation climatique multizone",
-            "desc": "Mesure intégrée de la température, de l’humidité et du PAR avec positionnement des ouvrants par régulation PID."
+            "title": "Compatibilité ordinateur climatique",
+            "desc": "Pilotage relais, 0–10V ou RS485 MODBUS pour l’ouverture et la fermeture automatiques selon rayonnement, température et hygrométrie."
           }
         ]
       },
       "why": {
-        "h2": "Un fournisseur unique pour les moteurs, les entraînements et les commandes",
-        "intro": "Au-delà des moteurs — nous concevons des solutions complètes d’ombrage et d’entraînement qui s’intègrent à tout système de gestion de serre.",
-        "cta": "Échanger avec un ingénieur",
+        "h2": "Écrans, crémaillères et motoréducteurs fournis par un seul interlocuteur",
+        "intro": "Évitez les moteurs sous-dimensionnés et les laizes inadaptées en sourçant l’ensemble de la chaîne d’ombrage avec un calcul cohérent.",
+        "cta": "Consulter un ingénieur",
         "reasons": [
           {
-            "title": "Pôle industriel de Changzhou",
-            "desc": "Implantés dans la capitale mondiale des composants pour serres, nous bénéficions d’un accès direct à la plus grande chaîne d’approvisionnement mondiale en moteurs et accessoires pour serres."
+            "title": "Calcul de couple et d’entraxe",
+            "desc": "À partir de vos largeurs de chapelle, longueurs et grammages, nous calculons le couple moteur, le pas des pignons et les tubes pousser-tirer."
           },
           {
-            "title": "Plus de 500 projets livrés",
-            "desc": "Des sites de culture de cannabis en Amérique du Nord aux exploitations agricoles en milieu désertique au Moyen-Orient — nos moteurs fonctionnent dans plus de 30 pays."
+            "title": "Modularité Venlo et multichapelle",
+            "desc": "Laizes standard de 3,2 m, 4,0 m et 4,8 m associées aux crémaillères M4 galvanisées à chaud et arbres de torsion."
           },
           {
-            "title": "Échantillons prêts sous 7 jours",
-            "desc": "Usinage CNC et bobinage des moteurs en interne. Configurations de couple et de vitesse sur mesure avec étude technique sous 48 heures."
+            "title": "Contrôle en charge avant expédition",
+            "desc": "Chaque lot de motoréducteurs fait l’objet de tests de couple, d’intensité, de répétabilité des fins de course et d’étanchéité."
           },
           {
-            "title": "Fourniture de systèmes complets",
-            "desc": "Moteurs, ensembles à pignon & crémaillère, câbles, régulateurs et toiles — un seul fournisseur, une seule garantie, un seul interlocuteur."
+            "title": "Support technique et export direct",
+            "desc": "Contact direct via sales@100shade.com et WhatsApp +1 (786) 408-2951 pour schémas électriques, pièces de rechange et logistique."
           }
         ]
       },
       "industries": {
-        "h2": "La confiance des professionnels de toutes les filières de culture sous serre",
+        "h2": "Applications en horticulture professionnelle sous serre",
         "items": [
-          "Culture de cannabis",
-          "Agriculture en milieu désertique",
-          "Exploitations hydroponiques",
-          "Serres de recherche",
-          "Production maraîchère",
-          "Floriculture",
-          "Agriculture verticale",
-          "Recherche universitaire"
+          "Serres Venlo maraîchères",
+          "Floriculture jours courts (chrysanthème)",
+          "Cultures médicales à photopériode",
+          "Pépinières et multiplication",
+          "Serres hydroponiques de jeunes pousses",
+          "Serres en climat chaud et aride",
+          "Multichapelles fruits rouges et tomates",
+          "Serres expérimentales et universitaires"
         ]
       },
       "cta": {
-        "h2": "Prêt à automatiser votre serre ?",
-        "intro": "Indiquez-nous les dimensions de votre serre et le type de culture. Nous vous fournirons une proposition complète d’ombrage et d’entraînement sous 48 heures.",
+        "h2": "Vous préparez un projet d’écran de serre ?",
+        "intro": "Communiquez la largeur de chapelle, le nombre de nefs et le niveau d’ombrage ou d’occultation recherché. Nous répondons sous 24–48 heures.",
         "button": "Demander une étude technique",
         "tel": "Tél.",
         "whatsapp": "WhatsApp",
-        "timezone": "GMT+8 (Pékin)"
+        "timezone": "Réponse sous 24 h"
       }
     },
     "productsPage": {
-      "h1a": "Composants",
-      "h1b": "d’automatisation",
-      "h1c": "pour serres",
-      "intro": "Moteurs, toiles, régulateurs et ensembles d’entraînement de qualité industrielle pour les projets de serres professionnelles dans le monde entier.",
-      "quoteButton": "Demander un devis",
+      "h1a": "Catalogue",
+      "h1b": "Écrans & Moteurs",
+      "h1c": "de Serre",
+      "intro": "Écrans d’occultation photopériodique 99,9 %, écrans thermiques aluminisés, motoréducteurs IP65 à crémaillère et pignon et régulateurs climatiques multizones.",
+      "quoteButton": "Devis",
+      "detailsButton": "Fiche technique",
+      "featuredBadge": "Système Phare",
+      "filterAria": "Filtrer les produits par catégorie",
+      "searchPlaceholder": "Rechercher couple, Venlo, occultation...",
+      "emptyState": "Aucun composant ne correspond à votre filtre actuel.",
+      "resetFilter": "Réinitialiser les filtres",
+      "categories": {
+        "all": "Tous les systèmes (9)",
+        "blackout": "Écrans d’occultation",
+        "energy-screen": "Écrans aluminisés",
+        "rack-drive": "Crémaillère & pignon",
+        "motors": "Moteurs tubulaires",
+        "controls": "Régulation climatique"
+      },
       "products": [
         {
-          "name": "Moteur d’écran occultant 24V DC",
-          "tag": "IP65 | 60NM | Silencieux",
-          "desc": "Moteur tubulaire interne pour systèmes d’écrans occultants et thermiques. Occultation totale de 100%. Résistance chauffante anticondensation.",
+          "name": "Écran d’occultation photopériodique 99,9 %",
+          "tag": "99,9 % OCCULTATION | 3 COUCHES | OPTION FR",
+          "desc": "Toile tricouche noir/blanc/aluminisée dédiée à la privation de lumière des cultures photopériodiques, avec étanchéité périphérique et jusqu’à 70 % d’économie thermique. Équipement associé: le <Link href=\"/products/multi-zone-climate-controller\">régulateur climatique multizone pour serre</Link>.",
+          "imageAlt": "Écran d’occultation photopériodique automatisé à 99,9 % dans une serre commerciale",
+          "seoTitle": "Écran d’occultation 99,9 % serre Venlo | 100shade",
+          "seoDescription": "Écran d’occultation photopériodique 99,9 % pour serres professionnelles. Toile tricouche noir/blanc/aluminium, option ignifugée B1 / NTA 8825.",
+          "feat": [
+            {
+              "l": "Occultation",
+              "v": "99,9 %"
+            },
+            {
+              "l": "Économie",
+              "v": "Jusqu’à 70 %"
+            },
+            {
+              "l": "Laize",
+              "v": "3,2–5,3 m"
+            },
+            {
+              "l": "Feu",
+              "v": "B1 / NTA 8825"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Taux d’occultation",
+              "v": "99,9 % (qualité photopériodique)"
+            },
+            {
+              "l": "Structure de toile",
+              "v": "Polyester tricouche noir / blanc / aluminisé"
+            },
+            {
+              "l": "Grammage",
+              "v": "195 – 285 g/m2 selon projet"
+            },
+            {
+              "l": "Économie d’énergie nocturne",
+              "v": "65 % – 70 % de rétention thermique"
+            },
+            {
+              "l": "Laizes standard",
+              "v": "3,2 m, 4,0 m, 4,3 m, 4,8 m, 5,3 m"
+            },
+            {
+              "l": "Réaction au feu",
+              "v": "Standard ou ignifugée (DIN 4102 B1 / NTA 8825 option)"
+            },
+            {
+              "l": "Entraînement compatible",
+              "v": "Pousser-tirer à crémaillère ou suspension sur fils"
+            },
+            {
+              "l": "Hygrométrie admissible",
+              "v": "Jusqu’à 95 % HR avec option drainage condensats"
+            }
+          ],
+          "applications": [
+            "Floriculture de jours courts (chrysanthème, poinsettia, kalanchoé)",
+            "Cultures médicales réglementées exigeant une obscurité stricte",
+            "Rénovations Venlo à double écran combinant occultation et réflexion solaire",
+            "Compartiments expérimentaux de contrôle photopériodique"
+          ],
+          "integrationNotes": "Pour garantir une étanchéité lumineuse à 99,9 %, associez la toile à des profils de tirage aluminium, des jupes latérales anti-lumière et des rideaux de pignon. Équipement associé: le <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">motoréducteur d’écran à crémaillère 600 Nm pour serre Venlo</Link>."
+        },
+        {
+          "name": "Écran thermique aluminisé d’économie d’énergie",
+          "tag": "55–75 % ÉCONOMIE | VENLO | STABLE UV",
+          "desc": "Écran à bandelettes aluminisées réfléchissantes pour serres Venlo et multichapelles afin de réduire les dépenses de chauffage hivernal et limiter le stress thermique. Équipement associé: le <Link href=\"/products/three-phase-gear-motor-200nm\">motoréducteur triphasé 200 Nm pour ventilation et ombrage</Link>.",
+          "imageAlt": "Écran thermique aluminisé installé sous la toiture d’une serre Venlo commerciale",
+          "seoTitle": "Écran thermique aluminisé serre Venlo | 100shade",
+          "seoDescription": "Écran thermique aluminisé pour serres Venlo et multichapelles. Réduisez de 55–75 % le chauffage nocturne avec ombrage diurne 50–75 %.",
+          "feat": [
+            {
+              "l": "Économie",
+              "v": "55–75 %"
+            },
+            {
+              "l": "Ombrage",
+              "v": "50 / 65 / 75 %"
+            },
+            {
+              "l": "Chapelle",
+              "v": "3,2–4,8 m"
+            },
+            {
+              "l": "Température",
+              "v": "-20 à +70 °C"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Économie thermique nocturne",
+              "v": "55 % – 75 % (structure fermée)"
+            },
+            {
+              "l": "Niveaux d’ombrage",
+              "v": "50 %, 65 %, 75 % direct ou diffus"
+            },
+            {
+              "l": "Composition",
+              "v": "Bandelettes PE transparentes stabilisées UV et aluminium"
+            },
+            {
+              "l": "Perméabilité vapeur",
+              "v": "Structure ouverte respirante ou fermée thermique"
+            },
+            {
+              "l": "Laizes Venlo standard",
+              "v": "3,2 m, 4,0 m, 4,5 m, 4,8 m"
+            },
+            {
+              "l": "Stabilisation UV",
+              "v": "Formulation anti-UV longue durée"
+            },
+            {
+              "l": "Système de pose",
+              "v": "Crochets glissants, fils polyester ou pousser-tirer"
+            },
+            {
+              "l": "Ignifugation",
+              "v": "Version ignifugée disponible pour assurances serres"
+            }
+          ],
+          "applications": [
+            "Serres Venlo en verre pour tomates, poivrons, concombres et fleurs coupées",
+            "Serres multichapelles plastique ou polycarbonate en zones froides",
+            "Installations double écran (ombrage supérieur + isolation nocturne inférieure)",
+            "Pépinières nécessitant une lumière diffuse homogène"
+          ],
+          "integrationNotes": "Privilégiez une structure ouverte si l’évacuation d’humidité diurne est prioritaire, ou fermée pour maximiser la rétention de chaleur infrarouge nocturne. Équipement associé: le <Link href=\"/products/galvanized-rack-pinion-assembly\">ensemble d’entraînement crémaillère et pignon galvanisé à chaud</Link>."
+        },
+        {
+          "name": "Motoréducteur à crémaillère serre Venlo",
+          "tag": "200–600 NM | 380V 3PH | IP65",
+          "desc": "Motoréducteur triphasé à fort couple dédié aux lignes pousser-tirer à crémaillère et pignon pour écrans thermiques et occultants grande portée. Équipement associé: le <Link href=\"/products/galvanized-rack-pinion-assembly\">ensemble d’entraînement crémaillère et pignon en acier galvanisé</Link>.",
+          "imageAlt": "Motoréducteur triphasé IP65 à crémaillère et pignon pour écrans de serre Venlo",
+          "seoTitle": "Motoréducteur crémaillère serre Venlo 200–600 Nm | 100shade",
+          "seoDescription": "Motoréducteur triphasé IP65 200–600 Nm pour écrans à crémaillère en serre Venlo. Doubles fins de course rotatifs, 3–5 tr/min.",
           "feat": [
             {
               "l": "Couple",
-              "v": "60NM"
+              "v": "200–600 Nm"
+            },
+            {
+              "l": "Tension",
+              "v": "380–415V 3Ph"
+            },
+            {
+              "l": "Vitesse",
+              "v": "3,0–5,0 tr/min"
+            },
+            {
+              "l": "Étanchéité",
+              "v": "IP65"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Couple nominal",
+              "v": "Versions 200 Nm / 450 Nm / 600 Nm"
+            },
+            {
+              "l": "Alimentation",
+              "v": "380–415V triphasé, 50/60 Hz (option 230V)"
+            },
+            {
+              "l": "Vitesse de sortie",
+              "v": "3,0 – 5,0 tr/min pour un déplacement régulier"
+            },
+            {
+              "l": "Fins de course",
+              "v": "Double fin de course rotatif service et sécurité"
+            },
+            {
+              "l": "Recopie de position",
+              "v": "Potentiomètre 10 kOhm ou codeur RS485 en option"
+            },
+            {
+              "l": "Carter et lubrification",
+              "v": "Carter étanche IP65, lubrification bain d’huile"
+            },
+            {
+              "l": "Longueur max. d’arbre",
+              "v": "Jusqu’à 100 m de ligne pousser-tirer (selon étude)"
+            },
+            {
+              "l": "Température ambiante",
+              "v": "-20 °C à +60 °C, jusqu’à 95 % HR"
+            }
+          ],
+          "applications": [
+            "Entraînement principal d’écrans thermiques et d’ombrage en blocs Venlo",
+            "Écrans lourds d’occultation tricouche sur plusieurs nefs",
+            "Motorisation d’ouvrants de toiture à crémaillère",
+            "Remplacement de motorisations sur installations existantes"
+          ],
+          "integrationNotes": "Installez le motoréducteur au centre de l’arbre principal avec accouplements à chaîne afin d’équilibrer la torsion sur toute la largeur du bloc. Équipement associé: le <Link href=\"/products/multi-zone-climate-controller\">régulateur climatique multizone pour serre</Link>."
+        },
+        {
+          "name": "Moteur d’écran d’occultation 24V DC",
+          "tag": "IP65 | 60 NM | SILENCIEUX",
+          "desc": "Moteur tubulaire interne 24V DC de 60 Nm pour écrans d’occultation et d’économie d’énergie sur travées compactes, avec étanchéité IP65. Équipement associé: le <Link href=\"/products/photoperiod-blackout-screen-999\">écran d’occultation photopériodique 99,9 %</Link>.",
+          "imageAlt": "Moteur électrique 24V DC IP65 pour écran d’occultation de serre",
+          "seoTitle": "Moteur 24V DC écran d’occultation 60 Nm IP65 | 100shade",
+          "seoDescription": "Moteur silencieux 24V DC 60 Nm IP65 pour écrans d’occultation en serre jusqu’à 50 m. Fins de course intégrés et option MODBUS RS485.",
+          "feat": [
+            {
+              "l": "Couple",
+              "v": "60 Nm"
             },
             {
               "l": "Tension",
@@ -222,26 +450,79 @@
             },
             {
               "l": "Vitesse",
-              "v": "3.5 RPM"
+              "v": "3,5 tr/min"
             },
             {
-              "l": "Indice de protection IP",
+              "l": "Étanchéité",
               "v": "IP65"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Couple nominal",
+              "v": "60 Nm"
+            },
+            {
+              "l": "Alimentation",
+              "v": "24V DC très basse tension de sécurité"
+            },
+            {
+              "l": "Vitesse",
+              "v": "3,5 tr/min"
+            },
+            {
+              "l": "Protection",
+              "v": "IP65 adapté aux serres humides"
+            },
+            {
+              "l": "Fins de course",
+              "v": "Interrupteurs de fin de course intégrés"
+            },
+            {
+              "l": "Commande",
+              "v": "Relais contact sec / option MODBUS RS485"
+            }
+          ],
+          "applications": [
+            "Kits d’occultation pour tunnels et chapelles jusqu’à 50 m",
+            "Compartiments de recherche nécessitant une commande 24V DC silencieuse",
+            "Écrans horizontaux sans alimentation triphasée en hauteur"
+          ],
+          "integrationNotes": "Dimensionnez l’alimentation 24V DC sur rail DIN en tenant compte du courant d’appel simultané de tous les moteurs du secteur. Équipement associé: le <Link href=\"/products/aluminized-energy-climate-screen\">écran thermique aluminisé d’économie d’énergie</Link>."
         },
         {
-          "name": "Motoréducteur triphasé 200NM",
-          "tag": "380V | 200NM | Industriel",
-          "desc": "Moteur renforcé d’entraînement à pignon & crémaillère pour les systèmes de ventilation et d’ombrage des grandes serres professionnelles.",
+          "name": "Motoréducteur triphasé 200 Nm",
+          "tag": "380V | 200 NM | SERVICE S1",
+          "desc": "Motoréducteur triphasé robuste de 200 Nm pour ouvrants de toiture, entraînements à crémaillère et écrans de serre moyenne portée en service S1. Équipement associé: le <Link href=\"/products/aluminized-energy-climate-screen\">écran thermique aluminisé d’économie d’énergie</Link>.",
+          "imageAlt": "Motoréducteur triphasé 200 Nm pour aération et ombrage de serre",
+          "seoTitle": "Motoréducteur triphasé 200 Nm serre IP65 | 100shade",
+          "seoDescription": "Motoréducteur industriel 380V triphasé 200 Nm pour aération et écrans de serre à crémaillère. Service S1, IP65, réduction 1:800.",
           "feat": [
             {
               "l": "Couple",
-              "v": "200NM"
+              "v": "200 Nm"
             },
             {
               "l": "Puissance",
-              "v": "0.75kW"
+              "v": "0,75 kW"
+            },
+            {
+              "l": "Rapport",
+              "v": "1:800"
+            },
+            {
+              "l": "Service",
+              "v": "S1 Continu"
+            }
+          ],
+          "specs": [
+            {
+              "l": "Couple nominal",
+              "v": "200 Nm"
+            },
+            {
+              "l": "Puissance moteur",
+              "v": "0,75 kW, 380V triphasé 50/60 Hz"
             },
             {
               "l": "Rapport de réduction",
@@ -249,60 +530,147 @@
             },
             {
               "l": "Service",
-              "v": "S1 continu"
+              "v": "S1 continu / cycles fréquents d’aération"
+            },
+            {
+              "l": "Étanchéité",
+              "v": "Carter étanche IP65"
+            },
+            {
+              "l": "Fins de course",
+              "v": "Doubles cames réglables intégrées"
             }
-          ]
+          ],
+          "applications": [
+            "Écrans à crémaillère de portée intermédiaire",
+            "Aération faîtière continue en serres verre et polycarbonate",
+            "Ouvrants latéraux à crémaillère en zones exposées au vent"
+          ],
+          "integrationNotes": "Vérifiez le diamètre du tube d’entraînement (1 pouce ou 1,25 pouce galvanisé) avant commande des manchons d’accouplement. Équipement associé: le <Link href=\"/products/galvanized-rack-pinion-assembly\">ensemble d’entraînement crémaillère et pignon galvanisé</Link>."
         },
         {
-          "name": "Moteur d’enroulement de paroi latérale",
-          "tag": "120NM | Fin de course | Silencieux",
-          "desc": "Moteur tubulaire avec interrupteurs de fin de course mécaniques intégrés pour les systèmes d’enroulement des parois latérales de serre.",
+          "name": "Moteur d’enroulement latéral 120 Nm",
+          "tag": "120 NM | FIN DE COURSE | SILENCIEUX",
+          "desc": "Moteur d’enroulement à fort couple avec fins de course mécaniques intégrés pour ouvrants latéraux film et parois d’occultation en serre. Équipement associé: le <Link href=\"/products/heavy-duty-blackout-fabric\">rouleaux de toile occultante et filet d’ombrage haute résistance</Link>.",
+          "imageAlt": "Moteur électrique d’enroulement latéral 120 Nm pour ventilation de serre",
+          "seoTitle": "Moteur d’enroulement latéral 120 Nm serre | 100shade",
+          "seoDescription": "Moteur d’enroulement IP65 120 Nm avec fins de course mécaniques pour aération latérale et rideaux d’occultation en serre. Silencieux <45 dB.",
           "feat": [
             {
               "l": "Couple",
-              "v": "120NM"
+              "v": "120 Nm"
             },
             {
               "l": "Vitesse",
-              "v": "12 RPM"
+              "v": "12 tr/min"
             },
             {
-              "l": "Niveau sonore",
-              "v": "<45dB"
+              "l": "Bruit",
+              "v": "<45 dB"
             },
             {
               "l": "Tube",
-              "v": "60mm"
+              "v": "25–60 mm"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Couple nominal",
+              "v": "120 Nm"
+            },
+            {
+              "l": "Vitesse de sortie",
+              "v": "12 tr/min"
+            },
+            {
+              "l": "Niveau sonore",
+              "v": "<45 dB"
+            },
+            {
+              "l": "Compatibilité tube",
+              "v": "Tube acier galvanisé 25 mm – 60 mm"
+            },
+            {
+              "l": "Plage fin de course",
+              "v": "Jusqu’à 40 tours réglables avec précision"
+            },
+            {
+              "l": "Protection",
+              "v": "Corps moulé étanche IP65"
+            }
+          ],
+          "applications": [
+            "Aération latérale enroulable jusqu’à 100 m de longueur",
+            "Parois latérales d’occultation sur tunnels horticoles",
+            "Ouvrants naturels de pignon et de toiture"
+          ],
+          "integrationNotes": "Montez impérativement avec tube guide anti-torsion afin de maintenir un enroulement régulier sur toute la hauteur. Équipement associé: le <Link href=\"/products/multi-zone-climate-controller\">régulateur climatique multizone pour serre</Link>."
         },
         {
-          "name": "Toile d’écran occultant",
-          "tag": "OCCULTATION 100% | UV | IGNIFUGÉE",
-          "desc": "Toile polyester contrecollée d’aluminium. Classement de réaction au feu M2/B1 certifié. Traitement antimoisissures et stabilisation aux UV.",
+          "name": "Rouleaux de toile occultante et filet d’ombrage",
+          "tag": "STABLE UV | SUR MESURE | OPTION FR",
+          "desc": "Rouleaux professionnels de film occultant noir/blanc et filet d’ombrage HDPE stabilisé UV pour toitures, pignons et parois de serres. Équipement associé: le <Link href=\"/products/rollup-sidewall-motor-120nm\">moteur de ventilation à enroulement latéral 120 Nm</Link>.",
+          "imageAlt": "Rouleaux professionnels de toile occultante et filet d’ombrage pour serre",
+          "seoTitle": "Toile occultante et filet d’ombrage de serre | 100shade",
+          "seoDescription": "Rouleaux de toile d’occultation et filet d’ombrage HDPE traités UV pour serres professionnelles. Largeurs sur mesure et options ignifugées.",
           "feat": [
             {
               "l": "Matériau",
-              "v": "PET+AL"
+              "v": "PET+AL / HDPE"
             },
             {
               "l": "Occultation",
-              "v": "100%"
+              "v": "Jusqu’à 100 %"
             },
             {
-              "l": "Classement au feu",
-              "v": "M2/B1"
+              "l": "Traitement",
+              "v": "Stabilisé UV"
             },
             {
-              "l": "Garantie",
-              "v": "10 ans"
+              "l": "Format",
+              "v": "Rouleaux projet"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Matériaux proposés",
+              "v": "Laminé PET+Al / PE noir-blanc / HDPE tricoté"
+            },
+            {
+              "l": "Taux d’ombrage",
+              "v": "30 % – 90 % filet ; 99,9–100 % occultation"
+            },
+            {
+              "l": "Protection UV",
+              "v": "Formulation polymère stabilisée UV"
+            },
+            {
+              "l": "Confection",
+              "v": "Découpe à la largeur de nef avec lisières renforcées"
+            },
+            {
+              "l": "Option ignifugée",
+              "v": "Qualités DIN 4102 B1 / M2 sur demande"
+            },
+            {
+              "l": "Zone d’emploi",
+              "v": "Ombrage extérieur, écran intérieur ou pignon"
+            }
+          ],
+          "applications": [
+            "Ombrières extérieures réduisant la charge solaire en climat chaud",
+            "Rideaux de pignon et cloisons anti-lumière internes",
+            "Pépinières et aires d’acclimatation extérieure"
+          ],
+          "integrationNotes": "Précisez si la toile est posée en intérieur ou en extérieur (vent et UV) afin d’adapter le renfort de bordure et la porosité. Équipement associé: le <Link href=\"/products/blackout-screen-motor-24v\">moteur d’écran d’occultation 24V DC IP65</Link>."
         },
         {
-          "name": "Régulateur climatique multizone",
-          "tag": "IoT | MODBUS | Infonuagique",
-          "desc": "Régulateur climatique intégré pour serres avec mesure de la température, de l’humidité, du CO2 et du rayonnement PAR. Régulation de position PID.",
+          "name": "Régulateur climatique multizone MODBUS",
+          "tag": "16 ZONES | MODBUS RS485 | PID",
+          "desc": "Armoire de régulation climatique coordonnant programmes d’occultation, écrans thermiques et ouvrants via capteurs température, HR, CO2 et PAR. Équipement associé: le <Link href=\"/products/photoperiod-blackout-screen-999\">écran d’occultation photopériodique 99,9 %</Link>.",
+          "imageAlt": "Armoire industrielle de régulation climatique multizone pour serres professionnelles",
+          "seoTitle": "Régulateur climatique multizone serre MODBUS | 100shade",
+          "seoDescription": "Armoire de régulation climatique MODBUS RS485 16 zones pour écrans occultants, écrans thermiques et aération avec sondes Temp, HR, CO2 et PAR.",
           "feat": [
             {
               "l": "Zones",
@@ -314,18 +682,53 @@
             },
             {
               "l": "Capteurs",
-              "v": "Température+humidité relative+CO2"
+              "v": "Temp+HR+CO2+PAR"
             },
             {
-              "l": "Accès infonuagique",
-              "v": "Web + application"
+              "l": "Accès",
+              "v": "IHM + Web"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Zones pilotées",
+              "v": "4 à 16 compartiments de serre indépendants"
+            },
+            {
+              "l": "Bus de terrain",
+              "v": "RS485 MODBUS RTU + liaison Ethernet SCADA"
+            },
+            {
+              "l": "Entrées capteurs",
+              "v": "Température, humidité relative, CO2, PAR solaire, vent/pluie"
+            },
+            {
+              "l": "Logique d’écran",
+              "v": "Horloge photopériodique + consignes rayonnement et nuit"
+            },
+            {
+              "l": "Commande locale",
+              "v": "Sélecteurs Manu-0-Auto en façade d’armoire"
+            },
+            {
+              "l": "Enveloppe",
+              "v": "Coffret acier thermolaqué IP54"
+            }
+          ],
+          "applications": [
+            "Pilotage coordonné occultation et déshumidification sur blocs multizones",
+            "Ombrage automatique sur rayonnement et fermeture thermique nocturne",
+            "Centralisation des moteurs, brasseurs d’air et ouvrants de toiture"
+          ],
+          "integrationNotes": "Associez une station météo extérieure (vent, pluie, rayonnement) pour déclencher la fermeture de sécurité tempête des écrans extérieurs et ouvrants. Équipement associé: le <Link href=\"/products/three-phase-gear-motor-200nm\">motoréducteur triphasé 200 Nm pour ventilation et ombrage</Link>."
         },
         {
-          "name": "Ensemble à pignon & crémaillère",
-          "tag": "Galvanisé | Longueurs de 2M",
-          "desc": "Crémaillère en acier galvanisé à chaud et pignon assorti pour les systèmes d’entraînement des ouvrants et des écrans d’ombrage.",
+          "name": "Ensemble crémaillère et pignon galvanisé",
+          "tag": "GALV. À CHAUD | M4 | 2000 MM",
+          "desc": "Crémaillère en acier galvanisé à chaud (module M4) avec boîtier pignon cémenté 20 dents pour lignes pousser-tirer d’écrans et ouvrants faîtiers. Équipement associé: le <Link href=\"/products/aluminized-energy-climate-screen\">écran thermique aluminisé d’économie d’énergie</Link>.",
+          "imageAlt": "Ensemble crémaillère et pignon M4 en acier galvanisé à chaud pour serre",
+          "seoTitle": "Crémaillère et pignon galvanisé serre M4 2000mm | 100shade",
+          "seoDescription": "Ensembles crémaillère et pignon M4 en acier galvanisé à chaud (2000 mm) pour écrans de serre Venlo et ouvrants de toiture.",
           "feat": [
             {
               "l": "Matériau",
@@ -337,138 +740,243 @@
             },
             {
               "l": "Longueur",
-              "v": "2000mm"
+              "v": "2000 mm"
             },
             {
               "l": "Pignon",
               "v": "20 dents"
             }
-          ]
+          ],
+          "specs": [
+            {
+              "l": "Matériau et finition",
+              "v": "Acier laminé à froid, galvanisation à chaud"
+            },
+            {
+              "l": "Module de denture",
+              "v": "M4 standard serre professionnelle"
+            },
+            {
+              "l": "Longueur standard",
+              "v": "2000 mm (1200–4000 mm sur projet)"
+            },
+            {
+              "l": "Boîtier pignon",
+              "v": "Pignon trempé 20 dents sous chape anticorrosion"
+            },
+            {
+              "l": "Alésage d’arbre",
+              "v": "Tube 32 mm / 33,7 mm (1\") ou 42 mm"
+            },
+            {
+              "l": "Application",
+              "v": "Lignes horizontales pousser-tirer et ouvrants de toit"
+            }
+          ],
+          "applications": [
+            "Lignes pousser-tirer pour écrans thermiques aluminisés et occultants",
+            "Mécanismes d’ouverture continue des ouvrants Venlo",
+            "Kits de maintenance pour installateurs de serres"
+          ],
+          "integrationNotes": "Espacez les ensembles crémaillère et pignon tous les 3,2 m à 4,8 m dans l’axe des fermes afin d’éviter tout flambage des tringles. Équipement associé: le <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">motoréducteur d’écran à crémaillère 600 Nm pour serre Venlo</Link>."
         }
-      ]
+      ],
+      "specTable": {
+        "h2": "Matrice de choix : écrans et motorisations",
+        "intro": "Adaptez la toile et le couple moteur à la géométrie de votre serre Venlo ou multichapelle. Nous réalisons des calculs sur mesure au-delà de 60 m.",
+        "cols": [
+          "Système / Composant",
+          "Performance clé",
+          "Structure / Tension",
+          "Classe / Option",
+          "Usage recommandé"
+        ],
+        "rows": [
+          {
+            "slug": "photoperiod-blackout-screen-999",
+            "product": "Écran d’occultation 99,9 %",
+            "torque": "99,9 % occultation",
+            "voltage": "3 couches PET/Al",
+            "ip": "Option FR B1/NTA 8825",
+            "bestFor": "Floriculture jours courts et privation de lumière"
+          },
+          {
+            "slug": "aluminized-energy-climate-screen",
+            "product": "Écran thermique aluminisé",
+            "torque": "55–75 % économie",
+            "voltage": "PE UV + bandes Al",
+            "ip": "50 / 65 / 75 % ombrage",
+            "bestFor": "Réduction du chauffage en serre Venlo et multichapelle"
+          },
+          {
+            "slug": "rack-pinion-drive-gearmotor-600nm",
+            "product": "Motoréducteur crémaillère Venlo",
+            "torque": "200–600 Nm",
+            "voltage": "380–415V triphasé",
+            "ip": "IP65",
+            "bestFor": "Grandes lignes pousser-tirer Venlo et écrans lourds"
+          },
+          {
+            "slug": "blackout-screen-motor-24v",
+            "product": "Moteur occultation 24V DC",
+            "torque": "60 Nm",
+            "voltage": "24V DC",
+            "ip": "IP65",
+            "bestFor": "Écrans d’occultation sur chapelles jusqu’à 50 m"
+          },
+          {
+            "slug": "three-phase-gear-motor-200nm",
+            "product": "Motoréducteur triphasé 200 Nm",
+            "torque": "200 Nm",
+            "voltage": "380V triphasé",
+            "ip": "IP65",
+            "bestFor": "Ombrage moyenne portée et ouvrants faîtiers continus"
+          },
+          {
+            "slug": "rollup-sidewall-motor-120nm",
+            "product": "Moteur d’enroulement latéral",
+            "torque": "120 Nm",
+            "voltage": "24V DC / 230V",
+            "ip": "IP65",
+            "bestFor": "Aération latérale film et parois occultantes enroulables"
+          }
+        ]
+      }
+    },
+    "productDetail": {
+      "requestQuote": "Demander un devis projet",
+      "whatsappEngineer": "WhatsApp Ingénierie",
+      "specsHeading": "Spécifications techniques",
+      "applicationsHeading": "Applications en serre professionnelle",
+      "integrationHeading": "Conseils de dimensionnement et pose",
+      "relatedHeading": "Composants associés",
+      "backToCatalog": "Tous les produits"
     },
     "aboutPage": {
-      "h1a": "L’excellence",
-      "h1b": "de l’automatisation",
-      "h1c": "des serres",
-      "intro": "Basés à Changzhou — capitale mondiale des composants pour serres. Plus de 12 ans de fabrication de moteurs de précision pour les projets de serres professionnelles dans le monde entier.",
+      "h1a": "Ingénierie",
+      "h1b": "Écrans & Moteurs",
+      "h1c": "de Serre",
+      "intro": "Fournisseur B2B spécialisé dans les écrans d’occultation 99,9 %, les écrans thermiques aluminisés et les motoréducteurs IP65 à crémaillère pour serres Venlo et multichapelles.",
       "tech": {
-        "h2a": "Site",
-        "h2b": "de production",
-        "h2c": " de Changzhou",
-        "intro": "Notre site de 30,000 mètres carrés assure l’intégralité de la production des moteurs en interne — du bobinage du fil de cuivre à l’assemblage final et aux essais en charge.",
+        "h2a": "Ingénierie coordonnée",
+        "h2b": "Écrans &",
+        "h2c": "Motorisations",
+        "intro": "Depuis le bassin industriel des composants de serre de Changzhou, nous coordonnons le calcul de couple, les crémaillères galvanisées à chaud et la confection sur mesure des toiles dans une nomenclature unique.",
         "capabilities": [
-          "Usinage CNC",
-          "Ligne de bobinage des moteurs",
-          "Taillage des engrenages à la fraise-mère",
-          "Ligne d’assemblage",
-          "Banc d’essais en charge",
-          "Enceinte d’essais IP",
-          "Salle d’essais acoustiques",
-          "Laboratoire qualité"
+          "Calcul de couple et d’entraxe",
+          "Confection de toiles sur mesure",
+          "Essais en charge réducteurs IP65",
+          "Réglage doubles fins de course",
+          "Crémaillères M4 galvanisées à chaud",
+          "Schémas pour ordinateurs climatiques",
+          "Armoires de commande MODBUS RS485",
+          "Consolidation export et pièces détachées"
         ],
-        "factoryAlt": "Site de production en serre commerciale sous un filet d'ombrage"
+        "factoryAlt": "Intérieur d’une serre Venlo en verre équipée d’un écran thermique automatisé"
       },
       "solutions": {
-        "h2": "Un fournisseur unique pour tous vos systèmes",
+        "h2": "Sous-ensembles coordonnés pour constructeurs de serres",
         "items": [
           {
-            "title": "Moteurs & entraînements d’ombrage",
-            "desc": "Moteurs d’écrans occultants 24V DC, motoréducteurs triphasés de 200NM et ensembles à pignon & crémaillère. Indice de protection IP65 adapté aux environnements de serre."
+            "title": "Écrans occultants 99,9 % et thermiques",
+            "desc": "Toiles photopériodiques tricouches et écrans thermiques aluminisés aux largeurs Venlo 3,2 m, 4,0 m et 4,8 m."
           },
           {
-            "title": "Toiles & matériaux pour écrans",
-            "desc": "Toiles PET contrecollées d’aluminium offrant une occultation de 100%. Stabilisation aux UV, classement de réaction au feu M2/B1 certifié et traitement antimoisissures. Garantie de 10 ans."
+            "title": "Motorisations crémaillère et tubulaires",
+            "desc": "Motoréducteurs Venlo 200–600 Nm, moteurs 24V DC 60 Nm, enrouleurs 120 Nm et crémaillères M4 galvanisées."
           },
           {
-            "title": "Régulateurs climatiques & IoT",
-            "desc": "Automatisation multizone avec MODBUS RS485. Régulation PID des ouvrants. Tableau de bord infonuagique avec mesure de la température, de l’humidité, du CO2 et du rayonnement PAR."
+            "title": "Régulation climatique et intégration",
+            "desc": "Armoires multizones MODBUS RS485 et interfaces relais/0–10V prêtes pour Priva, Hoogendoorn, Ridder et Argus."
           }
         ]
       },
       "faq": {
-        "h2a": "Ombrage des serres",
-        "h2b": "Questions fréquentes",
+        "h2a": "Questions",
+        "h2b": "techniques",
         "items": [
           {
-            "q": "Quelle est la différence entre un moteur d’écran occultant et un moteur d’enroulement standard ?",
-            "a": "Les moteurs d’écrans occultants nécessitent un couple plus élevé (60NM+) et un positionnement précis, car la toile est plus lourde (200-300g/m2 avec contrecollage d’aluminium) et doit assurer une étanchéité à la lumière de 100%. Nos moteurs d’occultation intègrent des interrupteurs de fin de course, un démarrage et un arrêt progressifs pour éviter les déchirures de la toile, ainsi qu’un retour d’information MODBUS en option pour l’intégration à un régulateur climatique. Les moteurs d’enroulement standard (60-120NM) sont conçus pour la ventilation latérale et les écrans d’ombrage plus légers."
+            "q": "Quelle est la différence entre un écran d’occultation et un écran thermique aluminisé ?",
+            "a": "L’écran d’occultation utilise un complexe opaque tricouche noir/blanc/aluminium atteignant 99,9 % de coupure lumineuse pour les cultures photopériodiques. L’écran thermique aluminisé associe bandelettes réfléchissantes et transparentes pour 50–75 % d’ombrage diurne et 55–75 % d’économie de chauffage nocturne."
           },
           {
-            "q": "Quelle est la durée de vie habituelle des motoréducteurs pour serres ?",
-            "a": "Les moteurs VERDANT sont conçus pour plus de 50,000 heures de fonctionnement — soit plus de 10 ans dans une serre professionnelle typique. Les principaux facteurs de longévité sont le carter étanche IP65, qui empêche la pénétration d’humidité, les engrenages hélicoïdaux, qui génèrent moins de frottements que les engrenages à vis sans fin, et la protection contre les surcharges thermiques avec réarmement automatique. Tous les moteurs sont soumis à 72 heures d’essais en charge continus avant expédition."
+            "q": "Comment dimensionnez-vous un motoréducteur à crémaillère pour serre Venlo ?",
+            "a": "Nous calculons le couple d’arbre à partir de la largeur de chapelle (3,2–4,8 m), de la course, du grammage, du nombre de nefs entraînées et de la marge de frottement. Les petites zones utilisent 200 Nm ; les grands blocs Venlo recourent en général à 450 ou 600 Nm."
           },
           {
-            "q": "Vos systèmes sont-ils adaptés aux conditions des serres en milieu désertique ?",
-            "a": "Oui. Nos moteurs sont conçus pour fonctionner à une température ambiante comprise entre -20°C et +70°C. Pour les projets de serres en milieu désertique au Moyen-Orient, nous préconisons une graisse haute température, des gaines de câbles renforcées et stabilisées aux UV, ainsi que des boîtiers étanches à la poussière. Nos toiles occultantes comprennent une feuille d’aluminium contrecollée qui réfléchit plus de 95% du rayonnement solaire — un élément essentiel pour la régulation climatique en milieu désertique."
+            "q": "Vos équipements résistent-ils aux serres très humides ou aux climats chauds ?",
+            "a": "Oui. Nos carters moteur sont étanches IP65 contre la condensation, et les faces aluminisées réfléchissent le fort rayonnement solaire. En culture humide, une toile ouverte ou une séquence de déshumidification évite le gouttage."
           },
           {
-            "q": "Proposez-vous une assistance à l’installation pour les projets de serres à l’étranger ?",
-            "a": "Chaque commande comprend des manuels d’installation complets, des schémas de câblage et des plans d’implantation CAD. Pour les grands projets professionnels de plus de 20 moteurs, nous pouvons organiser une assistance à la mise en service sur site par l’intermédiaire de notre réseau de partenaires. Une assistance vidéo à distance est disponible pour toutes les commandes. Notre équipe d’ingénierie parle anglais et peut guider votre équipe d’installation locale par appel vidéo pendant vos heures ouvrées."
+            "q": "Fournissez-vous les schémas de câblage et nomenclatures pour nos installateurs ?",
+            "a": "Oui. Chaque devis projet inclut une nomenclature complète (moteurs, crémaillères, pignons, accouplements, rouleaux d’écran) avec schémas électriques, guide de réglage des fins de course et assistance vidéo à distance."
           },
           {
-            "q": "Pourquoi Changzhou est-elle un emplacement privilégié pour la fabrication de composants pour serres ?",
-            "a": "Changzhou, dans la province de Jiangsu, est le plus grand pôle mondial de fabrication de moteurs, de réducteurs et de toiles d’écrans pour serres — il fournit plus de 70% des composants d’automatisation de serres à l’échelle mondiale. Notre implantation nous donne un accès direct aux installations de bobinage de moteurs, aux ateliers de taillage d’engrenages CNC et aux lignes d’enduction de toiles parmi les plus avancés au monde, avec des chaînes d’approvisionnement nettement plus courtes et des coûts inférieurs à ceux des fabricants européens."
+            "q": "Les moteurs VERDANT s’intègrent-ils aux ordinateurs Priva, Hoogendoorn ou Ridder ?",
+            "a": "Oui. Ils supportent la commande standard ouverture/fermeture par contacts secs avec fins de course mécaniques service et sécurité, ainsi que le retour potentiométrique 10 kOhm ou MODBUS RS485 en option."
           }
         ]
       }
     },
     "contactPage": {
-      "thankH1a": "Merci",
-      "thankH1b": "à vous !",
-      "thankIntro": "Notre équipe d’ingénierie vous répondra sous 24 heures.",
-      "refPrefix": "RÉF. :",
-      "h1a": "Demandez un",
-      "h1b": "devis",
-      "intro": "Présentez-nous votre projet de serre. Nos ingénieurs vous communiqueront les caractéristiques techniques, les prix et les délais sous 24-48 heures.",
+      "thankH1a": "Demande",
+      "thankH1b": "enregistrée",
+      "thankIntro": "Notre bureau technique étudie vos paramètres et vous répond sous 24–48 heures.",
+      "refPrefix": "RÉF. :",
+      "h1a": "Demander un",
+      "h1b": "devis technique",
+      "intro": "Indiquez les dimensions de votre serre, le nombre de chapelles et le taux d’ombrage ou d’occultation souhaité. Nous établissons une proposition coordonnée sous 24–48 heures.",
       "form": {
         "nameLabel": "Nom *",
-        "namePlaceholder": "Nom complet",
-        "emailLabel": "E-mail *",
-        "emailPlaceholder": "email@entreprise.com",
-        "companyLabel": "Entreprise",
-        "companyPlaceholder": "Nom de l’entreprise",
-        "phoneLabel": "Téléphone",
-        "phonePlaceholder": "+1 (555) 000-0000",
-        "messageLabel": "Détails du projet *",
-        "messagePlaceholder": "Dimensions de la serre, type de culture, zone climatique, besoins en automatisation...",
-        "submit": "Envoyer la demande"
+        "namePlaceholder": "Votre nom complet",
+        "emailLabel": "E-mail professionnel *",
+        "emailPlaceholder": "nom@entreprise.fr",
+        "companyLabel": "Entreprise / Exploitation",
+        "companyPlaceholder": "Constructeur de serres ou producteur",
+        "phoneLabel": "Téléphone / WhatsApp",
+        "phonePlaceholder": "+1 (786) 408-2951",
+        "productLabel": "Système souhaité",
+        "productPlaceholder": "Sélectionnez un écran, un moteur ou un ensemble (optionnel)",
+        "messageLabel": "Dimensions et besoins du projet *",
+        "messagePlaceholder": "Exemple : chapelles Venlo 4,0 m x 6 nefs x 80 m, occultation 99,9 % + écran thermique aluminisé, 380V triphasé...",
+        "validationHint": "Veuillez renseigner tous les champs obligatoires avec une adresse e-mail valide et les détails du projet.",
+        "submit": "Envoyer la demande technique"
       },
-      "direct": "Contact direct",
-      "hq": "Siège de Changzhou",
-      "whatsappTitle": "Discussion WhatsApp",
-      "whatsappSub": "Réponse immédiate pendant les heures ouvrées",
+      "direct": "Contact direct ingénierie",
+      "hq": "Pôle approvisionnement & export",
+      "whatsappTitle": "Assistance WhatsApp",
+      "whatsappSub": "Réponse rapide pour calcul et échantillons",
       "lines": {
         "items": [
           {
-            "title": "Moteurs d’ombrage",
-            "desc": "De 24V DC à 380V triphasé. De 60NM à 200NM. Étanchéité IP65 pour les environnements de serre très humides."
+            "title": "Écrans d’occultation et thermiques",
+            "desc": "Occultation photopériodique 99,9 % et écrans thermiques aluminisés (55–75 % d’économie) en laizes Venlo."
           },
           {
-            "title": "Composants d’entraînement",
-            "desc": "Ensembles à pignon & crémaillère, interrupteurs de fin de course, systèmes à câbles. Acier galvanisé, conception modulaire."
+            "title": "Crémaillères et motorisations",
+            "desc": "Motoréducteurs IP65 200–600 Nm, moteurs 24V DC, enrouleurs 120 Nm et crémaillères M4 galvanisées."
           },
           {
             "title": "Régulation climatique",
-            "desc": "Régulateurs IoT multizones. MODBUS RS485. Tableau de bord infonuagique. Positionnement des ouvrants par régulation PID."
+            "desc": "Armoires multizones RS485 MODBUS et interfaces relais/0–10V pour ordinateurs climatiques."
           }
         ]
       },
       "faq": {
-        "h2a": "Commandes &",
-        "h2b": "expédition",
+        "h2a": "Devis et",
+        "h2b": "livraison",
         "items": [
           {
-            "q": "Quelles informations dois-je fournir pour obtenir un devis de moteurs pour serre ?",
-            "a": "Pour obtenir un devis précis, veuillez indiquer les dimensions de la serre (longueur x largeur x hauteur sous chéneau), le nombre de travées, le type de culture, la zone climatique et la fonction recherchée (ombrage / ventilation / occultation). Si vous disposez d’un plan d’implantation de la serre, le joindre à votre demande aidera nos ingénieurs à recommander la configuration et le nombre de moteurs les mieux adaptés."
+            "q": "Quelles informations accélèrent l’établissement du devis ?",
+            "a": "Précisez le type de serre (Venlo verre, polycarbonate ou multichapelle), la largeur de chapelle, le nombre de nefs, la longueur, le taux d’ombrage ou d’occultation visé et la tension (380–415V triphasé ou 24V DC)."
           },
           {
-            "q": "Sous quel délai puis-je recevoir les équipements pour mon projet de serre ?",
-            "a": "Les moteurs et toiles standard sont expédiés sous 15-25 jours. Les configurations de couple et de vitesse sur mesure nécessitent 3-5 jours supplémentaires d’étude technique. Les équipements des projets de serres en conteneur complet sont expédiés depuis Shanghai/Ningbo, avec un temps de transit moyen de 25 jours vers la côte ouest des États-Unis. Nous coordonnons les livraisons avec votre calendrier de construction pour que les composants arrivent avant le début de l’installation."
+            "q": "Pouvez-vous expédier des échantillons de toile et un moteur d’essai avant commande ?",
+            "a": "Oui. Nos classeurs d’échantillons d’écrans aluminisés et d’occultation 99,9 % partent par messagerie express, et un moteur d’évaluation peut être fourni avant l’expédition complète."
           },
           {
-            "q": "Quelle garantie couvre les moteurs VERDANT ?",
-            "a": "Tous les moteurs VERDANT bénéficient d’une garantie de 3 ans contre les défauts de fabrication. Les réducteurs sont conçus pour plus de 50,000 heures de fonctionnement. Les toiles d’écrans bénéficient d’une garantie de 10 ans contre la dégradation due aux UV. Nous maintenons un stock de pièces de rechange pour tous les modèles actuels et fournissons une assistance technique pendant toute la période de garantie par e-mail, WhatsApp et appel vidéo."
+            "q": "Quels Incoterms et lots de pièces de rechange proposez-vous ?",
+            "a": "Nous cotons en EXW, FOB, CIF ou DDP selon le port et le volume, et conseillons un kit de 3–5 % de pièces de rechange (fins de course, pignons et accouplements)."
           }
         ]
       }
@@ -477,13 +985,13 @@
       "titleA": "Politique de",
       "titleB": "confidentialité",
       "intro": "Cette politique explique quelles données personnelles nous collectons lorsque vous utilisez ce site ou nous contactez, les raisons de cette collecte et les choix dont vous disposez.",
-      "updated": "6 décembre 2026",
+      "updated": "29 décembre 2026",
       "blocks": [
         {
-          "h2": "1. Qui sommes-nous ?"
+          "h2": "1. Qui sommes-nous ?"
         },
         {
-          "p": "Ce site est exploité par VERDANT AUTOMATION (« nous », « notre », « nos »), fabricant de systèmes d’ombrage et d’entraînement pour serres professionnelles. Notre siège est situé à l’adresse suivante : {address}. Pour toute question relative à la confidentialité, vous pouvez nous joindre à {email} ou au {phone}."
+          "p": "Ce site est exploité par VERDANT AUTOMATION (« nous », « notre », « nos »), fabricant de systèmes d’ombrage et d’entraînement pour serres professionnelles. Notre siège est situé à l’adresse suivante : {address}. Pour toute question relative à la confidentialité, vous pouvez nous joindre à {email} ou au {phone}."
         },
         {
           "h2": "2. Données que nous collectons"
@@ -531,13 +1039,13 @@
           "h2": "4. Bases juridiques du traitement"
         },
         {
-          "p": "Lorsque des lois sur la protection des données telles que le GDPR s’appliquent, nous traitons les données personnelles sur les bases suivantes : votre consentement, par exemple lorsque vous soumettez une demande ou acceptez de recevoir des communications commerciales ; l’exécution d’un contrat ou de mesures précontractuelles prises à votre demande ; le respect de nos obligations légales ; et nos intérêts légitimes à exploiter et améliorer notre activité, après mise en balance avec vos droits."
+          "p": "Lorsque des lois sur la protection des données telles que le GDPR s’appliquent, nous traitons les données personnelles sur les bases suivantes : votre consentement, par exemple lorsque vous soumettez une demande ou acceptez de recevoir des communications commerciales ; l’exécution d’un contrat ou de mesures précontractuelles prises à votre demande ; le respect de nos obligations légales ; et nos intérêts légitimes à exploiter et améliorer notre activité, après mise en balance avec vos droits."
         },
         {
           "h2": "5. Cookies et analyse d’audience"
         },
         {
-          "p": "Ce site peut utiliser des cookies et des technologies similaires pour mémoriser vos préférences et mesurer la fréquentation au moyen de services d’analyse. Les données d’analyse sont utilisées sous forme agrégée pour comprendre comment les visiteurs utilisent le site. Vous pouvez bloquer ou supprimer les cookies dans les paramètres de votre navigateur ; certaines fonctionnalités pourraient alors ne pas fonctionner comme prévu."
+          "p": "Ce site peut utiliser des cookies et des technologies similaires pour mémoriser vos préférences et mesurer la fréquentation au moyen de services d’analyse. Les données d’analyse sont utilisées sous forme agrégée pour comprendre comment les visiteurs utilisent le site. Vous pouvez bloquer ou supprimer les cookies dans les paramètres de votre navigateur ; certaines fonctionnalités pourraient alors ne pas fonctionner comme prévu."
         },
         {
           "h2": "6. Partage des données"
@@ -549,7 +1057,7 @@
           "h2": "7. Transferts internationaux"
         },
         {
-          "p": "Nous exerçons notre activité à l’international ; vos données peuvent donc être conservées ou traitées dans d’autres pays que le vôtre, notamment en China, où notre entreprise est établie. Lorsque cela est requis, nous prenons des mesures visant à assurer que les transferts bénéficient de garanties appropriées."
+          "p": "Nous exerçons notre activité à l’international ; vos données peuvent donc être conservées ou traitées dans d’autres pays que le vôtre, notamment en Chine, où notre entreprise est établie. Lorsque cela est requis, nous prenons des mesures visant à assurer que les transferts bénéficient de garanties appropriées."
         },
         {
           "h2": "8. Conservation"
@@ -594,7 +1102,7 @@
       "titleA": "Conditions",
       "titleB": "d’utilisation",
       "intro": "Les présentes conditions régissent votre utilisation de ce site. Les ventes de produits sont régies par le devis et le contrat de vente convenus avec vous.",
-      "updated": "6 décembre 2026",
+      "updated": "29 décembre 2026",
       "blocks": [
         {
           "h2": "1. Acceptation des présentes conditions"
@@ -639,7 +1147,7 @@
           "h2": "6. Expédition et livraison"
         },
         {
-          "p": "Les conditions de livraison, notamment les Incoterms, les ports et le transfert des risques, sont précisées dans le devis ou le contrat applicable. Les dates de livraison sont estimatives ; lorsqu’un retard résulte d’événements échappant à notre contrôle raisonnable, le délai de livraison est prolongé en conséquence."
+          "p": "Les conditions de livraison, notamment les Incoterms, les ports et le transfert des risques, sont précisées dans le devis ou le contrat applicable. Les dates de livraison sont estimatives ; lorsqu’un retard résulte d’événements échappant à notre contrôle raisonnable, le délai de livraison est prolongé en conséquence."
         },
         {
           "h2": "7. Garantie"
@@ -669,7 +1177,7 @@
           "h2": "11. Droit applicable et litiges"
         },
         {
-          "p": "Les présentes conditions sont régies par le droit applicable au lieu de notre établissement, sauf stipulation contraire dans un contrat de vente signé. Les litiges relatifs à une vente sont réglés conformément aux dispositions de règlement des litiges du contrat de vente applicable ; les litiges concernant uniquement l’utilisation de ce site peuvent être portés devant les tribunaux compétents du lieu de notre établissement."
+          "p": "Les présentes conditions sont régies par le droit applicable au lieu de notre établissement, sauf stipulation contraire dans un contrat de vente signé. Les litiges relatifs à une vente sont réglés conformément aux dispositions de règlement des litiges du contrat de vente applicable ; les litiges concernant uniquement l’utilisation de ce site peuvent être portés devant les tribunaux compétents du lieu de notre établissement."
         },
         {
           "h2": "12. Modifications des présentes conditions"
