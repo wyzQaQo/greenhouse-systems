@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -18,6 +19,36 @@ import {
   buildBreadcrumbSchema,
   renderJSONLD,
 } from "@/lib/seo-schema";
+
+/**
+ * Render a localized paragraph string that may carry editorial internal links
+ * written as literal `<Link href="/products/<slug>">anchor text</Link>` tags.
+ * Tags are split into alternating text and <Link> segments so the href stays
+ * locale-prefixed through next-intl's Link while the surrounding copy is plain.
+ */
+function renderBodyText(text: string) {
+  const parts = text.split(/(<Link href="\/products\/[^"]+">[^<]*<\/Link>)/);
+  const out: Array<string | ReactNode> = [];
+  let key = 0;
+  for (const part of parts) {
+    if (!part) continue;
+    const m = part.match(/^<Link href="\/products\/([^"]+)">([^<]*)<\/Link>$/);
+    if (m) {
+      out.push(
+        <Link
+          key={`body-link-${key++}`}
+          href={`/products/${m[1]}`}
+          className="text-[#F59E0B] underline underline-offset-2 hover:text-[#FFB347]"
+        >
+          {m[2]}
+        </Link>
+      );
+    } else {
+      out.push(part);
+    }
+  }
+  return out;
+}
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
@@ -152,7 +183,7 @@ export default async function ProductDetailPage({ params }: Props) {
               </h1>
 
               <p className="mt-5 text-base leading-relaxed text-[#81C784]">
-                {product.desc}
+                {renderBodyText(product.desc)}
               </p>
 
               <dl className="mt-6 grid grid-cols-2 gap-3">
@@ -249,7 +280,7 @@ export default async function ProductDetailPage({ params }: Props) {
                 </span>
               </summary>
               <p className="mt-3 pt-3 border-t border-white/10 text-sm leading-relaxed text-[#81C784]">
-                {product.integrationNotes}
+                {renderBodyText(product.integrationNotes)}
               </p>
             </details>
           </div>

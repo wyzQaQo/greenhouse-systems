@@ -234,7 +234,7 @@
         {
           "name": "Écran d’occultation photopériodique 99,9 %",
           "tag": "99,9 % OCCULTATION | 3 COUCHES | OPTION FR",
-          "desc": "Toile tricouche noir/blanc/aluminisée dédiée à la privation de lumière des cultures photopériodiques, avec étanchéité périphérique et jusqu’à 70 % d’économie thermique.",
+          "desc": "Toile tricouche noir/blanc/aluminisée dédiée à la privation de lumière des cultures photopériodiques, avec étanchéité périphérique et jusqu’à 70 % d’économie thermique. Équipement associé: le <Link href=\"/products/multi-zone-climate-controller\">régulateur climatique multizone pour serre</Link>.",
           "imageAlt": "Écran d’occultation photopériodique automatisé à 99,9 % dans une serre commerciale",
           "seoTitle": "Écran d’occultation 99,9 % serre Venlo | 100shade",
           "seoDescription": "Écran d’occultation photopériodique 99,9 % pour serres professionnelles. Toile tricouche noir/blanc/aluminium, option ignifugée B1 / NTA 8825.",
@@ -296,12 +296,12 @@
             "Rénovations Venlo à double écran combinant occultation et réflexion solaire",
             "Compartiments expérimentaux de contrôle photopériodique"
           ],
-          "integrationNotes": "Pour garantir une étanchéité lumineuse à 99,9 %, associez la toile à des profils de tirage aluminium, des jupes latérales anti-lumière et des rideaux de pignon."
+          "integrationNotes": "Pour garantir une étanchéité lumineuse à 99,9 %, associez la toile à des profils de tirage aluminium, des jupes latérales anti-lumière et des rideaux de pignon. Équipement associé: le <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">motoréducteur d’écran à crémaillère 600 Nm pour serre Venlo</Link>."
         },
         {
           "name": "Écran thermique aluminisé d’économie d’énergie",
           "tag": "55–75 % ÉCONOMIE | VENLO | STABLE UV",
-          "desc": "Écran à bandelettes aluminisées réfléchissantes pour serres Venlo et multichapelles afin de réduire les dépenses de chauffage hivernal et limiter le stress thermique.",
+          "desc": "Écran à bandelettes aluminisées réfléchissantes pour serres Venlo et multichapelles afin de réduire les dépenses de chauffage hivernal et limiter le stress thermique. Équipement associé: le <Link href=\"/products/three-phase-gear-motor-200nm\">motoréducteur triphasé 200 Nm pour ventilation et ombrage</Link>.",
           "imageAlt": "Écran thermique aluminisé installé sous la toiture d’une serre Venlo commerciale",
           "seoTitle": "Écran thermique aluminisé serre Venlo | 100shade",
           "seoDescription": "Écran thermique aluminisé pour serres Venlo et multichapelles. Réduisez de 55–75 % le chauffage nocturne avec ombrage diurne 50–75 %.",
@@ -363,12 +363,12 @@
             "Installations double écran (ombrage supérieur + isolation nocturne inférieure)",
             "Pépinières nécessitant une lumière diffuse homogène"
           ],
-          "integrationNotes": "Privilégiez une structure ouverte si l’évacuation d’humidité diurne est prioritaire, ou fermée pour maximiser la rétention de chaleur infrarouge nocturne."
+          "integrationNotes": "Privilégiez une structure ouverte si l’évacuation d’humidité diurne est prioritaire, ou fermée pour maximiser la rétention de chaleur infrarouge nocturne. Équipement associé: le <Link href=\"/products/galvanized-rack-pinion-assembly\">ensemble d’entraînement crémaillère et pignon galvanisé à chaud</Link>."
         },
         {
           "name": "Motoréducteur à crémaillère serre Venlo",
           "tag": "200–600 NM | 380V 3PH | IP65",
-          "desc": "Motoréducteur triphasé à fort couple dédié aux lignes pousser-tirer à crémaillère et pignon pour écrans thermiques et occultants grande portée.",
+          "desc": "Motoréducteur triphasé à fort couple dédié aux lignes pousser-tirer à crémaillère et pignon pour écrans thermiques et occultants grande portée. Équipement associé: le <Link href=\"/products/galvanized-rack-pinion-assembly\">ensemble d’entraînement crémaillère et pignon en acier galvanisé</Link>.",
           "imageAlt": "Motoréducteur triphasé IP65 à crémaillère et pignon pour écrans de serre Venlo",
           "seoTitle": "Motoréducteur crémaillère serre Venlo 200–600 Nm | 100shade",
           "seoDescription": "Motoréducteur triphasé IP65 200–600 Nm pour écrans à crémaillère en serre Venlo. Doubles fins de course rotatifs, 3–5 tr/min.",
@@ -430,12 +430,12 @@
             "Motorisation d’ouvrants de toiture à crémaillère",
             "Remplacement de motorisations sur installations existantes"
           ],
-          "integrationNotes": "Installez le motoréducteur au centre de l’arbre principal avec accouplements à chaîne afin d’équilibrer la torsion sur toute la largeur du bloc."
+          "integrationNotes": "Installez le motoréducteur au centre de l’arbre principal avec accouplements à chaîne afin d’équilibrer la torsion sur toute la largeur du bloc. Équipement associé: le <Link href=\"/products/multi-zone-climate-controller\">régulateur climatique multizone pour serre</Link>."
         },
         {
           "name": "Moteur d’écran d’occultation 24V DC",
           "tag": "IP65 | 60 NM | SILENCIEUX",
-          "desc": "Moteur tubulaire interne 24V DC de 60 Nm pour écrans d’occultation et d’économie d’énergie sur travées compactes, avec étanchéité IP65.",
+          "desc": "Moteur tubulaire interne 24V DC de 60 Nm pour écrans d’occultation et d’économie d’énergie sur travées compactes, avec étanchéité IP65. Équipement associé: le <Link href=\"/products/photoperiod-blackout-screen-999\">écran d’occultation photopériodique 99,9 %</Link>.",
           "imageAlt": "Moteur électrique 24V DC IP65 pour écran d’occultation de serre",
           "seoTitle": "Moteur 24V DC écran d’occultation 60 Nm IP65 | 100shade",
           "seoDescription": "Moteur silencieux 24V DC 60 Nm IP65 pour écrans d’occultation en serre jusqu’à 50 m. Fins de course intégrés et option MODBUS RS485.",
@@ -488,12 +488,12 @@
             "Compartiments de recherche nécessitant une commande 24V DC silencieuse",
             "Écrans horizontaux sans alimentation triphasée en hauteur"
           ],
-          "integrationNotes": "Dimensionnez l’alimentation 24V DC sur rail DIN en tenant compte du courant d’appel simultané de tous les moteurs du secteur."
+          "integrationNotes": "Dimensionnez l’alimentation 24V DC sur rail DIN en tenant compte du courant d’appel simultané de tous les moteurs du secteur. Équipement associé: le <Link href=\"/products/aluminized-energy-climate-screen\">écran thermique aluminisé d’économie d’énergie</Link>."
         },
         {
           "name": "Motoréducteur triphasé 200 Nm",
           "tag": "380V | 200 NM | SERVICE S1",
-          "desc": "Motoréducteur triphasé robuste de 200 Nm pour ouvrants de toiture, entraînements à crémaillère et écrans de serre moyenne portée en service S1.",
+          "desc": "Motoréducteur triphasé robuste de 200 Nm pour ouvrants de toiture, entraînements à crémaillère et écrans de serre moyenne portée en service S1. Équipement associé: le <Link href=\"/products/aluminized-energy-climate-screen\">écran thermique aluminisé d’économie d’énergie</Link>.",
           "imageAlt": "Motoréducteur triphasé 200 Nm pour aération et ombrage de serre",
           "seoTitle": "Motoréducteur triphasé 200 Nm serre IP65 | 100shade",
           "seoDescription": "Motoréducteur industriel 380V triphasé 200 Nm pour aération et écrans de serre à crémaillère. Service S1, IP65, réduction 1:800.",
@@ -546,12 +546,12 @@
             "Aération faîtière continue en serres verre et polycarbonate",
             "Ouvrants latéraux à crémaillère en zones exposées au vent"
           ],
-          "integrationNotes": "Vérifiez le diamètre du tube d’entraînement (1 pouce ou 1,25 pouce galvanisé) avant commande des manchons d’accouplement."
+          "integrationNotes": "Vérifiez le diamètre du tube d’entraînement (1 pouce ou 1,25 pouce galvanisé) avant commande des manchons d’accouplement. Équipement associé: le <Link href=\"/products/galvanized-rack-pinion-assembly\">ensemble d’entraînement crémaillère et pignon galvanisé</Link>."
         },
         {
           "name": "Moteur d’enroulement latéral 120 Nm",
           "tag": "120 NM | FIN DE COURSE | SILENCIEUX",
-          "desc": "Moteur d’enroulement à fort couple avec fins de course mécaniques intégrés pour ouvrants latéraux film et parois d’occultation en serre.",
+          "desc": "Moteur d’enroulement à fort couple avec fins de course mécaniques intégrés pour ouvrants latéraux film et parois d’occultation en serre. Équipement associé: le <Link href=\"/products/heavy-duty-blackout-fabric\">rouleaux de toile occultante et filet d’ombrage haute résistance</Link>.",
           "imageAlt": "Moteur électrique d’enroulement latéral 120 Nm pour ventilation de serre",
           "seoTitle": "Moteur d’enroulement latéral 120 Nm serre | 100shade",
           "seoDescription": "Moteur d’enroulement IP65 120 Nm avec fins de course mécaniques pour aération latérale et rideaux d’occultation en serre. Silencieux <45 dB.",
@@ -604,12 +604,12 @@
             "Parois latérales d’occultation sur tunnels horticoles",
             "Ouvrants naturels de pignon et de toiture"
           ],
-          "integrationNotes": "Montez impérativement avec tube guide anti-torsion afin de maintenir un enroulement régulier sur toute la hauteur."
+          "integrationNotes": "Montez impérativement avec tube guide anti-torsion afin de maintenir un enroulement régulier sur toute la hauteur. Équipement associé: le <Link href=\"/products/multi-zone-climate-controller\">régulateur climatique multizone pour serre</Link>."
         },
         {
           "name": "Rouleaux de toile occultante et filet d’ombrage",
           "tag": "STABLE UV | SUR MESURE | OPTION FR",
-          "desc": "Rouleaux professionnels de film occultant noir/blanc et filet d’ombrage HDPE stabilisé UV pour toitures, pignons et parois de serres.",
+          "desc": "Rouleaux professionnels de film occultant noir/blanc et filet d’ombrage HDPE stabilisé UV pour toitures, pignons et parois de serres. Équipement associé: le <Link href=\"/products/rollup-sidewall-motor-120nm\">moteur de ventilation à enroulement latéral 120 Nm</Link>.",
           "imageAlt": "Rouleaux professionnels de toile occultante et filet d’ombrage pour serre",
           "seoTitle": "Toile occultante et filet d’ombrage de serre | 100shade",
           "seoDescription": "Rouleaux de toile d’occultation et filet d’ombrage HDPE traités UV pour serres professionnelles. Largeurs sur mesure et options ignifugées.",
@@ -662,12 +662,12 @@
             "Rideaux de pignon et cloisons anti-lumière internes",
             "Pépinières et aires d’acclimatation extérieure"
           ],
-          "integrationNotes": "Précisez si la toile est posée en intérieur ou en extérieur (vent et UV) afin d’adapter le renfort de bordure et la porosité."
+          "integrationNotes": "Précisez si la toile est posée en intérieur ou en extérieur (vent et UV) afin d’adapter le renfort de bordure et la porosité. Équipement associé: le <Link href=\"/products/blackout-screen-motor-24v\">moteur d’écran d’occultation 24V DC IP65</Link>."
         },
         {
           "name": "Régulateur climatique multizone MODBUS",
           "tag": "16 ZONES | MODBUS RS485 | PID",
-          "desc": "Armoire de régulation climatique coordonnant programmes d’occultation, écrans thermiques et ouvrants via capteurs température, HR, CO2 et PAR.",
+          "desc": "Armoire de régulation climatique coordonnant programmes d’occultation, écrans thermiques et ouvrants via capteurs température, HR, CO2 et PAR. Équipement associé: le <Link href=\"/products/photoperiod-blackout-screen-999\">écran d’occultation photopériodique 99,9 %</Link>.",
           "imageAlt": "Armoire industrielle de régulation climatique multizone pour serres professionnelles",
           "seoTitle": "Régulateur climatique multizone serre MODBUS | 100shade",
           "seoDescription": "Armoire de régulation climatique MODBUS RS485 16 zones pour écrans occultants, écrans thermiques et aération avec sondes Temp, HR, CO2 et PAR.",
@@ -720,12 +720,12 @@
             "Ombrage automatique sur rayonnement et fermeture thermique nocturne",
             "Centralisation des moteurs, brasseurs d’air et ouvrants de toiture"
           ],
-          "integrationNotes": "Associez une station météo extérieure (vent, pluie, rayonnement) pour déclencher la fermeture de sécurité tempête des écrans extérieurs et ouvrants."
+          "integrationNotes": "Associez une station météo extérieure (vent, pluie, rayonnement) pour déclencher la fermeture de sécurité tempête des écrans extérieurs et ouvrants. Équipement associé: le <Link href=\"/products/three-phase-gear-motor-200nm\">motoréducteur triphasé 200 Nm pour ventilation et ombrage</Link>."
         },
         {
           "name": "Ensemble crémaillère et pignon galvanisé",
           "tag": "GALV. À CHAUD | M4 | 2000 MM",
-          "desc": "Crémaillère en acier galvanisé à chaud (module M4) avec boîtier pignon cémenté 20 dents pour lignes pousser-tirer d’écrans et ouvrants faîtiers.",
+          "desc": "Crémaillère en acier galvanisé à chaud (module M4) avec boîtier pignon cémenté 20 dents pour lignes pousser-tirer d’écrans et ouvrants faîtiers. Équipement associé: le <Link href=\"/products/aluminized-energy-climate-screen\">écran thermique aluminisé d’économie d’énergie</Link>.",
           "imageAlt": "Ensemble crémaillère et pignon M4 en acier galvanisé à chaud pour serre",
           "seoTitle": "Crémaillère et pignon galvanisé serre M4 2000mm | 100shade",
           "seoDescription": "Ensembles crémaillère et pignon M4 en acier galvanisé à chaud (2000 mm) pour écrans de serre Venlo et ouvrants de toiture.",
@@ -778,7 +778,7 @@
             "Mécanismes d’ouverture continue des ouvrants Venlo",
             "Kits de maintenance pour installateurs de serres"
           ],
-          "integrationNotes": "Espacez les ensembles crémaillère et pignon tous les 3,2 m à 4,8 m dans l’axe des fermes afin d’éviter tout flambage des tringles."
+          "integrationNotes": "Espacez les ensembles crémaillère et pignon tous les 3,2 m à 4,8 m dans l’axe des fermes afin d’éviter tout flambage des tringles. Équipement associé: le <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">motoréducteur d’écran à crémaillère 600 Nm pour serre Venlo</Link>."
         }
       ],
       "specTable": {

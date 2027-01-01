@@ -234,7 +234,7 @@
         {
           "name": "Pantalla de Oscurecimiento Fotoperiódico 99,9 %",
           "tag": "99,9 % OSCURECIMIENTO | 3 CAPAS | OPCIÓN FR",
-          "desc": "Pantalla tricapa negro/blanco/aluminizada para privación de luz en cultivos de fotoperíodo, con cierre estanco y hasta 70 % de ahorro térmico.",
+          "desc": "Pantalla tricapa negro/blanco/aluminizada para privación de luz en cultivos de fotoperíodo, con cierre estanco y hasta 70 % de ahorro térmico. Equipo complementario: el <Link href=\"/products/multi-zone-climate-controller\">controlador climático multizona para invernadero</Link>.",
           "imageAlt": "Pantalla automatizada de oscurecimiento fotoperiódico 99,9 % en invernadero comercial",
           "seoTitle": "Pantalla de Oscurecimiento 99,9 % Invernadero | 100shade",
           "seoDescription": "Pantalla de oscurecimiento fotoperiódico 99,9 % para invernaderos comerciales. Tejido tricapa negro/blanco/aluminio, opción ignífuga B1/NTA 8825.",
@@ -296,12 +296,12 @@
             "Sistemas dobles en invernaderos Venlo combinando oscurecimiento y reflexión solar",
             "Compartimentos de investigación fotoperiódica y mejora vegetal"
           ],
-          "integrationNotes": "Para lograr un sellado real del 99,9 %, combine el tejido con perfiles frontales de aluminio, faldones laterales bloqueadores de luz y cortinas en los testeros."
+          "integrationNotes": "Para lograr un sellado real del 99,9 %, combine el tejido con perfiles frontales de aluminio, faldones laterales bloqueadores de luz y cortinas en los testeros. Equipo complementario: el <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">motorreductor de cremallera y piñón Venlo de 600 Nm para pantallas</Link>."
         },
         {
           "name": "Pantalla Térmica Aluminizada Ahorro Energético",
           "tag": "55–75 % AHORRO | VENLO | ESTABLE UV",
-          "desc": "Pantalla de tiras de aluminio reflectante para invernaderos Venlo y multitúnel que reduce el gasto invernal en calefacción y evita el estrés térmico estival.",
+          "desc": "Pantalla de tiras de aluminio reflectante para invernaderos Venlo y multitúnel que reduce el gasto invernal en calefacción y evita el estrés térmico estival. Equipo complementario: el <Link href=\"/products/three-phase-gear-motor-200nm\">motorreductor trifásico de 200 Nm para ventilación y sombreo</Link>.",
           "imageAlt": "Pantalla térmica aluminizada instalada en el techo interior de un invernadero comercial",
           "seoTitle": "Pantalla Térmica Aluminizada Invernadero Venlo | 100shade",
           "seoDescription": "Pantalla térmica aluminizada para invernaderos Venlo y multitúnel. Ahorre 55–75 % de calefacción nocturna con sombreo diurno del 50–75 %.",
@@ -363,12 +363,12 @@
             "Instalaciones de doble pantalla (sombreo superior + pantalla térmica inferior)",
             "Semilleros que requieren luz difusa homogénea y temperatura estable"
           ],
-          "integrationNotes": "Seleccione estructura abierta cuando necesite evacuar humedad durante el día, o tiras cerradas para maximizar la retención de calor infrarrojo nocturno."
+          "integrationNotes": "Seleccione estructura abierta cuando necesite evacuar humedad durante el día, o tiras cerradas para maximizar la retención de calor infrarrojo nocturno. Equipo complementario: el <Link href=\"/products/galvanized-rack-pinion-assembly\">conjunto de accionamiento de cremallera y piñón galvanizado en caliente</Link>."
         },
         {
           "name": "Motorreductor Cremallera y Piñón Venlo",
           "tag": "200–600 NM | 380V 3F | IP65",
-          "desc": "Motorreductor trifásico de alto par diseñado para líneas empuje-tracción de cremallera y piñón en pantallas térmicas y de oscurecimiento de gran luz.",
+          "desc": "Motorreductor trifásico de alto par diseñado para líneas empuje-tracción de cremallera y piñón en pantallas térmicas y de oscurecimiento de gran luz. Equipo complementario: el <Link href=\"/products/galvanized-rack-pinion-assembly\">conjunto de accionamiento de cremallera y piñón de acero galvanizado</Link>.",
           "imageAlt": "Motorreductor trifásico IP65 de cremallera y piñón para pantallas de invernadero",
           "seoTitle": "Motorreductor Cremallera Invernadero 200–600 Nm | 100shade",
           "seoDescription": "Motorreductor trifásico IP65 de 200–600 Nm para accionamientos de cremallera y piñón en invernaderos Venlo. Finales de carrera dobles, 3–5 rpm.",
@@ -430,12 +430,12 @@
             "Accionamientos de ventilación cenital por cremallera y piñón",
             "Repuestos directos para renovación de líneas de pantallas comerciales"
           ],
-          "integrationNotes": "Instale el motorreductor centrado en el eje principal con acoplamientos de cadena para equilibrar la torsión a lo largo de todas las naves."
+          "integrationNotes": "Instale el motorreductor centrado en el eje principal con acoplamientos de cadena para equilibrar la torsión a lo largo de todas las naves. Equipo complementario: el <Link href=\"/products/multi-zone-climate-controller\">controlador climático multizona para invernadero</Link>."
         },
         {
           "name": "Motor de Pantalla de Oscurecimiento 24V DC",
           "tag": "IP65 | 60 NM | SILENCIOSO",
-          "desc": "Motor tubular interno de 24V DC y 60 Nm para pantallas de oscurecimiento y ahorro energético en naves compactas con protección estanca IP65.",
+          "desc": "Motor tubular interno de 24V DC y 60 Nm para pantallas de oscurecimiento y ahorro energético en naves compactas con protección estanca IP65. Equipo complementario: el <Link href=\"/products/photoperiod-blackout-screen-999\">pantalla de oscurecimiento fotoperiódico del 99,9 %</Link>.",
           "imageAlt": "Motor eléctrico 24V DC IP65 para pantalla de oscurecimiento de invernadero",
           "seoTitle": "Motor 24V DC Pantalla Oscurecimiento 60 Nm IP65 | 100shade",
           "seoDescription": "Motor silencioso 24V DC de 60 Nm e IP65 para pantallas de oscurecimiento en invernaderos de hasta 50 m. Finales de carrera integrados y opción MODBUS.",
@@ -488,12 +488,12 @@
             "Invernaderos de investigación con mando silencioso en 24V DC",
             "Pantallas horizontales donde no hay acometida trifásica"
           ],
-          "integrationNotes": "Dimensione la fuente de 24V DC en carril DIN considerando la corriente de arranque simultáneo de todos los motores de la zona."
+          "integrationNotes": "Dimensione la fuente de 24V DC en carril DIN considerando la corriente de arranque simultáneo de todos los motores de la zona. Equipo complementario: el <Link href=\"/products/aluminized-energy-climate-screen\">pantalla térmica aluminizada de ahorro energético</Link>."
         },
         {
           "name": "Motorreductor Trifásico 200 Nm",
           "tag": "380V | 200 NM | SERVICIO S1",
-          "desc": "Motorreductor trifásico robusto de 200 Nm para ventilación cenital, accionamientos de cremallera y piñón y pantallas comerciales de luz media.",
+          "desc": "Motorreductor trifásico robusto de 200 Nm para ventilación cenital, accionamientos de cremallera y piñón y pantallas comerciales de luz media. Equipo complementario: el <Link href=\"/products/aluminized-energy-climate-screen\">pantalla térmica aluminizada de ahorro energético</Link>.",
           "imageAlt": "Motorreductor trifásico de 200 Nm para ventilación y sombreo de invernaderos",
           "seoTitle": "Motorreductor Trifásico 200 Nm Invernadero IP65 | 100shade",
           "seoDescription": "Motorreductor industrial 380V trifásico de 200 Nm para ventilación y pantallas de invernadero. Servicio S1, protección IP65, relación 1:800.",
@@ -546,12 +546,12 @@
             "Ventilación cenital continua en invernaderos de vidrio y policarbonato",
             "Ventanas laterales accionadas por cremallera en zonas ventosas"
           ],
-          "integrationNotes": "Confirme el diámetro del tubo de torsión (1 pulgada o 1,25 pulgadas galvanizado) antes de solicitar los acoplamientos de eje."
+          "integrationNotes": "Confirme el diámetro del tubo de torsión (1 pulgada o 1,25 pulgadas galvanizado) antes de solicitar los acoplamientos de eje. Equipo complementario: el <Link href=\"/products/galvanized-rack-pinion-assembly\">conjunto de accionamiento de cremallera y piñón galvanizado</Link>."
         },
         {
           "name": "Motor Enrollador Lateral 120 Nm",
           "tag": "120 NM | FIN DE CARRERA | SILENCIOSO",
-          "desc": "Motor enrollador de alto par con finales de carrera mecánicos integrados para ventilación lateral de película y paredes de oscurecimiento.",
+          "desc": "Motor enrollador de alto par con finales de carrera mecánicos integrados para ventilación lateral de película y paredes de oscurecimiento. Equipo complementario: el <Link href=\"/products/heavy-duty-blackout-fabric\">rollos de tejido de oscurecimiento y malla de sombra de alta resistencia</Link>.",
           "imageAlt": "Motor eléctrico enrollador lateral de 120 Nm para ventilación de invernaderos",
           "seoTitle": "Motor Enrollador Lateral 120 Nm Invernadero | 100shade",
           "seoDescription": "Motor enrollador IP65 de 120 Nm con finales de carrera mecánicos para ventilación lateral y cortinas de oscurecimiento en invernaderos.",
@@ -604,12 +604,12 @@
             "Cierres perimetrales enrollables en túneles de privación de luz",
             "Ventilación natural en cumbreras y testeros"
           ],
-          "integrationNotes": "Instale siempre con tubo guía telescópico para evitar la torsión del eje enrollador durante toda la carrera vertical."
+          "integrationNotes": "Instale siempre con tubo guía telescópico para evitar la torsión del eje enrollador durante toda la carrera vertical. Equipo complementario: el <Link href=\"/products/multi-zone-climate-controller\">controlador climático multizona para invernadero</Link>."
         },
         {
           "name": "Rollos de Tejido de Oscurecimiento y Malla",
           "tag": "ESTABLE UV | ROLLO A MEDIDA | OPCIÓN FR",
-          "desc": "Rollos comerciales de lámina de oscurecimiento negro/blanco y malla de sombreo HDPE estabilizada UV para cubiertas, testeros y laterales.",
+          "desc": "Rollos comerciales de lámina de oscurecimiento negro/blanco y malla de sombreo HDPE estabilizada UV para cubiertas, testeros y laterales. Equipo complementario: el <Link href=\"/products/rollup-sidewall-motor-120nm\">motor enrollador lateral de ventilación de 120 Nm</Link>.",
           "imageAlt": "Rollos industriales de malla de sombreo y tejido de oscurecimiento para invernadero",
           "seoTitle": "Malla de Sombreo y Tejido Oscurecimiento Agrícola | 100shade",
           "seoDescription": "Rollos de tejido de oscurecimiento y malla de sombreo HDPE con protección UV para invernaderos comerciales. Anchos a medida y opciones ignífugas.",
@@ -662,12 +662,12 @@
             "Cortinas internas de partición y bloqueo de luz en testeros",
             "Viveros de sombra y mesas de aclimatación exterior"
           ],
-          "integrationNotes": "Indique si la instalación será interior o exterior (viento y UV) para adecuar el refuerzo lateral y la porosidad del tejido."
+          "integrationNotes": "Indique si la instalación será interior o exterior (viento y UV) para adecuar el refuerzo lateral y la porosidad del tejido. Equipo complementario: el <Link href=\"/products/blackout-screen-motor-24v\">motor de pantalla de oscurecimiento 24V DC IP65</Link>."
         },
         {
           "name": "Controlador Climático Multizona MODBUS",
           "tag": "16 ZONAS | MODBUS RS485 | PID",
-          "desc": "Cuadro eléctrico de control climático que coordina ciclos de oscurecimiento, pantallas térmicas y ventanas mediante sensores de temperatura, HR, CO2 y PAR.",
+          "desc": "Cuadro eléctrico de control climático que coordina ciclos de oscurecimiento, pantallas térmicas y ventanas mediante sensores de temperatura, HR, CO2 y PAR. Equipo complementario: el <Link href=\"/products/photoperiod-blackout-screen-999\">pantalla de oscurecimiento fotoperiódico del 99,9 %</Link>.",
           "imageAlt": "Cuadro de control climático industrial multizona para invernaderos comerciales",
           "seoTitle": "Controlador Climático Multizona Invernadero | 100shade",
           "seoDescription": "Controlador climático MODBUS RS485 de 16 zonas para pantallas de oscurecimiento, pantallas térmicas y ventilación con sensores de Temp, HR, CO2 y PAR.",
@@ -720,12 +720,12 @@
             "Sombreo automático por radiación solar y cierre térmico nocturno",
             "Mando centralizado de motores, ventiladores y ventanas cenitales"
           ],
-          "integrationNotes": "Se recomienda incluir estación meteorológica exterior (viento, lluvia y radiación) para cierre automático de seguridad ante tormentas."
+          "integrationNotes": "Se recomienda incluir estación meteorológica exterior (viento, lluvia y radiación) para cierre automático de seguridad ante tormentas. Equipo complementario: el <Link href=\"/products/three-phase-gear-motor-200nm\">motorreductor trifásico de 200 Nm para ventilación y sombreo</Link>."
         },
         {
           "name": "Conjunto de Cremallera y Piñón Galvanizado",
           "tag": "GALV. CALIENTE | M4 | 2000 MM",
-          "desc": "Cremallera de acero galvanizado en caliente (módulo M4) con caja de piñón endurecido de 20 dientes para pantallas empuje-tracción y ventilación cenital.",
+          "desc": "Cremallera de acero galvanizado en caliente (módulo M4) con caja de piñón endurecido de 20 dientes para pantallas empuje-tracción y ventilación cenital. Equipo complementario: el <Link href=\"/products/aluminized-energy-climate-screen\">pantalla térmica aluminizada de ahorro energético</Link>.",
           "imageAlt": "Conjunto galvanizado en caliente de cremallera y piñón M4 para invernadero",
           "seoTitle": "Cremallera y Piñón Galvanizado Invernadero M4 | 100shade",
           "seoDescription": "Cremallera y piñón M4 en acero galvanizado en caliente (2000 mm) para pantallas de sombreo y ventilación de invernaderos Venlo y multitúnel.",
@@ -778,7 +778,7 @@
             "Mecanismos continuos de apertura de ventanas Venlo",
             "Kits de repuesto para mantenimiento de invernaderos comerciales"
           ],
-          "integrationNotes": "Distribuya los conjuntos de cremallera y piñón cada 3,2 m a 4,8 m alineados con las cerchas para evitar pandeo en las barras de empuje."
+          "integrationNotes": "Distribuya los conjuntos de cremallera y piñón cada 3,2 m a 4,8 m alineados con las cerchas para evitar pandeo en las barras de empuje. Equipo complementario: el <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">motorreductor de cremallera y piñón Venlo de 600 Nm para pantallas</Link>."
         }
       ],
       "specTable": {
