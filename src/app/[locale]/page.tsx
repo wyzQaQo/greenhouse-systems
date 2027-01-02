@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { companyInfo, stats } from "@/data/navigation";
 import { resolveLocalizedProducts } from "@/data/products";
 import { useCopy } from "@/lib/use-copy";
-import { stripBodyLinks } from "@/lib/body-text";
+import { renderBodyText, stripBodyLinks } from "@/lib/body-text";
 
 export default function HomePage() {
   return (
@@ -40,7 +40,7 @@ function HeroSection() {
           {c.home.hero.h1c}
         </h1>
         <p className="mt-6 max-w-[56ch] text-lg leading-relaxed text-[#81C784]">
-          {c.home.hero.sub}
+          {renderBodyText(c.home.hero.sub)}
         </p>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
           <Link href="/contact" className="btn-glass btn-primary">

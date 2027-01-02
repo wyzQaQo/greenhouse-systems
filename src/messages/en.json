@@ -130,7 +130,7 @@
         "h1a": "Precision",
         "h1b": "blackout & energy",
         "h1c": "screen drives",
-        "sub": "Automated 99.9% photoperiod blackout screens, aluminized thermal climate curtains, and IP65 rack-and-pinion drive gearmotors engineered for commercial greenhouses.",
+        "sub": "Automated 99.9% photoperiod blackout screens, aluminized thermal climate curtains, and IP65 rack-and-pinion drive gearmotors engineered for commercial greenhouses, including the <Link href=\"/products/aluminized-energy-climate-screen\">Aluminized Energy-Saving Climate Screen</Link>.",
         "ctaQuote": "Request engineering quote",
         "ctaProducts": "Explore 9 systems"
       },
@@ -858,7 +858,7 @@
       "h1a": "Greenhouse",
       "h1b": "Shading & Drive",
       "h1c": "Engineering",
-      "intro": "Specialized B2B export supplier of 99.9% photoperiod blackout screens, aluminized climate curtains, and IP65 rack-and-pinion drive systems for commercial Venlo and multi-span greenhouses.",
+      "intro": "Specialized B2B export supplier of 99.9% photoperiod blackout screens, aluminized climate curtains, and IP65 rack-and-pinion drive systems for commercial Venlo and multi-span greenhouses. Our <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Venlo Rack-and-Pinion Screen Gearmotor</Link> is sized for wide-span push-pull installations.",
       "tech": {
         "h2a": "Coordinated",
         "h2b": "Drive & Screen",
@@ -899,23 +899,23 @@
         "items": [
           {
             "q": "What is the difference between a photoperiod blackout screen and an aluminized energy screen?",
-            "a": "A photoperiod blackout screen uses opaque 3-layer black/white/aluminized lamination engineered to reach 99.9% light deprivation for flower induction, whereas an aluminized energy screen uses reflective aluminum and clear polyester strips to balance daytime solar shading (50-75%) with nighttime radiant heat savings (55-75%)."
+            "a": "A photoperiod blackout screen uses opaque 3-layer black/white/aluminized lamination engineered to reach 99.9% light deprivation for flower induction, whereas an aluminized energy screen uses reflective aluminum and clear polyester strips to balance daytime solar shading (50-75%) with nighttime radiant heat savings (55-75%). The <Link href=\"/products/aluminized-energy-climate-screen\">Aluminized Energy-Saving Climate Screen</Link> delivers that reflective thermal balance in standard Venlo widths."
           },
           {
             "q": "How do you size a rack-and-pinion gearmotor for a Venlo greenhouse?",
-            "a": "We calculate total push-pull shaft torque from bay width (3.2-4.8 m), total pull length, fabric gram weight, simultaneous bay count per shaft, and friction safety margin. Small zones use 200 Nm units, while wide Venlo blocks typically specify 450 Nm or 600 Nm three-phase gearmotors."
+            "a": "We calculate total push-pull shaft torque from bay width (3.2-4.8 m), total pull length, fabric gram weight, simultaneous bay count per shaft, and friction safety margin. Small zones use 200 Nm units, while wide Venlo blocks typically specify 450 Nm or 600 Nm three-phase gearmotors - our <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Venlo Rack-and-Pinion Screen Gearmotor</Link> covers the wide-block range."
           },
           {
             "q": "Can your screens and drives handle high-humidity or desert greenhouse climates?",
-            "a": "Yes. Drive enclosures are sealed to IP65 against condensation and washdown, while aluminized outer surfaces reflect high solar loads in arid regions. For high-humidity crops, open-strip thermal screens or dual-layer venting sequences prevent condensation drip."
+            "a": "Yes. Drive enclosures are sealed to IP65 against condensation and washdown, while aluminized outer surfaces reflect high solar loads in arid regions. For high-humidity crops, open-strip thermal screens or dual-layer venting sequences prevent condensation drip - the same IP65 sealing applies to our <Link href=\"/products/blackout-screen-motor-24v\">24V DC Blackout Screen Motor</Link>."
           },
           {
             "q": "Do you supply complete wiring diagrams and BOM lists for overseas installers?",
-            "a": "Yes. Every project quotation includes a matched bill of materials (motors, racks, pinions, couplings, screen rolls, edge profiles) along with motor wiring schematics, limit-switch adjustment guides, and remote video commissioning support."
+            "a": "Yes. Every project quotation includes a matched bill of materials (motors, racks, pinions, couplings, screen rolls, edge profiles) along with motor wiring schematics, limit-switch adjustment guides, and remote video commissioning support. Ask for the <Link href=\"/products/galvanized-rack-pinion-assembly\">Galvanized Rack & Pinion Drive Assembly</Link> in your BOM for coordinated push-pull sizing."
           },
           {
             "q": "Can VERDANT motors integrate with existing Priva, Hoogendoorn, or Ridder computers?",
-            "a": "Yes. Our gearmotors support standard forward/reverse dry-contact control with internal mechanical operating and safety limit switches, plus optional 10 kOhm potentiometer feedback or RS485 MODBUS modules."
+            "a": "Yes. Our gearmotors support standard forward/reverse dry-contact control with internal mechanical operating and safety limit switches, plus optional 10 kOhm potentiometer feedback or RS485 MODBUS modules. Control them zone by zone with the <Link href=\"/products/multi-zone-climate-controller\">Multi-Zone Greenhouse Climate Controller</Link>."
           }
         ]
       }
@@ -970,15 +970,15 @@
         "items": [
           {
             "q": "What project dimensions help you prepare the fastest quotation?",
-            "a": "Provide greenhouse type (Venlo glass, polycarbonate, or multi-span film), bay width, number of bays, house length, target blackout or shading rate, and local voltage (380-415V 3-phase or 24V DC)."
+            "a": "Provide greenhouse type (Venlo glass, polycarbonate, or multi-span film), bay width, number of bays, house length, target blackout or shading rate, and local voltage (380-415V 3-phase or 24V DC). Start your spec with the <Link href=\"/products/photoperiod-blackout-screen-999\">99.9% Photoperiod Blackout Screen</Link> to set the light-deprivation target."
           },
           {
             "q": "Can you supply fabric swatches and sample gearmotors before a full project order?",
-            "a": "Yes. Aluminized thermal and 99.9% blackout fabric sample books ship via international courier, and sample drive motors can be dispatched for bench evaluation prior to container consolidation."
+            "a": "Yes. Aluminized thermal and 99.9% blackout fabric sample books ship via international courier, and sample drive motors can be dispatched for bench evaluation prior to container consolidation. Request sample books for the <Link href=\"/products/aluminized-energy-climate-screen\">Aluminized Energy-Saving Climate Screen</Link> and the 99.9% blackout screen."
           },
           {
             "q": "What shipping terms and spare parts support are available?",
-            "a": "We quote EXW, FOB, CIF, or DDP depending on destination port and container volume, and recommend a 3-5% spare kit of limit switches, pinions, and couplings for uninterrupted seasonal operation."
+            "a": "We quote EXW, FOB, CIF, or DDP depending on destination port and container volume, and recommend a 3-5% spare kit of limit switches, pinions, and couplings for uninterrupted seasonal operation. Include the <Link href=\"/products/galvanized-rack-pinion-assembly\">Galvanized Rack & Pinion Drive Assembly</Link> in your spare kit for easy field replacement."
           }
         ]
       }

@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { companyInfo } from "@/data/navigation";
 import { resolveLocalizedProducts } from "@/data/products";
 import { useCopy } from "@/lib/use-copy";
+import { renderBodyText } from "@/lib/body-text";
 
 function ContactPageInner() {
   const copy = useCopy();
@@ -278,7 +279,7 @@ function ContactPageInner() {
                   </span>
                 </summary>
                 <p className="text-sm leading-relaxed text-[#81C784] mt-3 pt-3 border-t border-white/5">
-                  {faq.a}
+                  {renderBodyText(faq.a)}
                 </p>
               </details>
             ))}
