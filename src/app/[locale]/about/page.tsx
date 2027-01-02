@@ -2,6 +2,7 @@
 import { Link } from "@/i18n/navigation";
 import { stats } from "@/data/navigation";
 import { useCopy } from "@/lib/use-copy";
+import { renderBodyText } from "@/lib/body-text";
 
 export default function AboutPage() {
   const c = useCopy();
@@ -16,7 +17,7 @@ export default function AboutPage() {
             <span className="text-[#F59E0B]">{a.h1b}</span> {a.h1c}
           </h1>
           <p className="max-w-[60ch] text-base leading-relaxed text-[#81C784]">
-            {a.intro}
+            {renderBodyText(a.intro)}
           </p>
         </div>
       </section>
@@ -111,7 +112,7 @@ export default function AboutPage() {
                   </span>
                 </summary>
                 <p className="text-sm leading-relaxed text-[#81C784] mt-3 pt-3 border-t border-white/5">
-                  {faq.a}
+                  {renderBodyText(faq.a)}
                 </p>
               </details>
             ))}

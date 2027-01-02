@@ -128,7 +128,7 @@
         "h1a": "Motorisations",
         "h1b": "d’occultation et",
         "h1c": "d’écrans thermiques",
-        "sub": "Écrans d’occultation photopériodique 99,9 %, toiles thermiques aluminisées et motoréducteurs IP65 à crémaillère et pignon conçus pour les serres professionnelles.",
+        "sub": "Écrans d’occultation photopériodique automatisés à 99,9 %, rideaux climatiques thermiques aluminisés et motoréducteurs à crémaillère et pignon IP65 conçus pour les serres commerciales, dont l’<Link href=\"/products/aluminized-energy-climate-screen\">Écran thermique aluminisé d’économie d’énergie</Link>.",
         "ctaQuote": "Demander un devis technique",
         "ctaProducts": "Explorer les 9 systèmes"
       },
@@ -856,7 +856,7 @@
       "h1a": "Ingénierie",
       "h1b": "Écrans & Moteurs",
       "h1c": "de Serre",
-      "intro": "Fournisseur B2B spécialisé dans les écrans d’occultation 99,9 %, les écrans thermiques aluminisés et les motoréducteurs IP65 à crémaillère pour serres Venlo et multichapelles.",
+      "intro": "Fournisseur export B2B spécialisé dans les écrans d’occultation photopériodique à 99,9 %, les rideaux climatiques aluminisés et les systèmes d’entraînement à crémaillère et pignon IP65 pour les serres commerciales Venlo et multichapelles. Notre <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Motoréducteur à crémaillère serre Venlo</Link> est dimensionné pour les installations push-pull de grande portée.",
       "tech": {
         "h2a": "Ingénierie coordonnée",
         "h2b": "Écrans &",
@@ -897,23 +897,23 @@
         "items": [
           {
             "q": "Quelle est la différence entre un écran d’occultation et un écran thermique aluminisé ?",
-            "a": "L’écran d’occultation utilise un complexe opaque tricouche noir/blanc/aluminium atteignant 99,9 % de coupure lumineuse pour les cultures photopériodiques. L’écran thermique aluminisé associe bandelettes réfléchissantes et transparentes pour 50–75 % d’ombrage diurne et 55–75 % d’économie de chauffage nocturne."
+            "a": "Un écran d’occultation photopériodique utilise un laminage opaque 3 couches noir/blanc/aluminisé conçu pour atteindre 99,9 % de privation lumineuse afin d’induire la floraison, tandis qu’un écran énergétique aluminisé associe des bandes d’aluminium réfléchissant et de polyester transparent pour équilibrer l’ombrage solaire diurne (50-75 %) et les économies de chaleur radiante nocturne (55-75 %). L’<Link href=\"/products/aluminized-energy-climate-screen\">Écran thermique aluminisé d’économie d’énergie</Link> offre cet équilibre thermique réfléchissant dans les largeurs Venlo standard."
           },
           {
             "q": "Comment dimensionnez-vous un motoréducteur à crémaillère pour serre Venlo ?",
-            "a": "Nous calculons le couple d’arbre à partir de la largeur de chapelle (3,2–4,8 m), de la course, du grammage, du nombre de nefs entraînées et de la marge de frottement. Les petites zones utilisent 200 Nm ; les grands blocs Venlo recourent en général à 450 ou 600 Nm."
+            "a": "Nous calculons le couple total d’arbre push-pull à partir de la largeur de chapelle (3,2-4,8 m), de la longueur totale de traction, du grammage de la toile, du nombre de chapelles simultanées par arbre et de la marge de sécurité liée aux frottements. Les petites zones utilisent des unités de 200 Nm, tandis que les grands blocs Venlo nécessitent généralement des motoréducteurs triphasés de 450 Nm ou 600 Nm : notre <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Motoréducteur à crémaillère serre Venlo</Link> couvre la plage des grands blocs."
           },
           {
             "q": "Vos équipements résistent-ils aux serres très humides ou aux climats chauds ?",
-            "a": "Oui. Nos carters moteur sont étanches IP65 contre la condensation, et les faces aluminisées réfléchissent le fort rayonnement solaire. En culture humide, une toile ouverte ou une séquence de déshumidification évite le gouttage."
+            "a": "Oui. Les boîtiers d’entraînement sont étanches IP65 contre la condensation et le lavage, tandis que les surfaces extérieures aluminisées réfléchissent les fortes charges solaires dans les régions arides. Pour les cultures à forte humidité, les écrans thermiques à bandes ouvertes ou les séquences de ventilation double couche évitent le goutte-à-goutte de condensation : la même étanchéité IP65 s’applique à notre <Link href=\"/products/blackout-screen-motor-24v\">Moteur d’écran d’occultation 24V DC</Link>."
           },
           {
             "q": "Fournissez-vous les schémas de câblage et nomenclatures pour nos installateurs ?",
-            "a": "Oui. Chaque devis projet inclut une nomenclature complète (moteurs, crémaillères, pignons, accouplements, rouleaux d’écran) avec schémas électriques, guide de réglage des fins de course et assistance vidéo à distance."
+            "a": "Oui. Chaque devis de projet inclut une nomenclature coordonnée (moteurs, crémaillères, pignons, accouplements, rouleaux d’écran, profilés de rive) ainsi que les schémas de câblage moteur, les guides de réglage des fins de course et une assistance à la mise en service à distance par vidéo. Demandez l’<Link href=\"/products/galvanized-rack-pinion-assembly\">Ensemble crémaillère et pignon galvanisé</Link> dans votre nomenclature pour un dimensionnement push-pull coordonné."
           },
           {
             "q": "Les moteurs VERDANT s’intègrent-ils aux ordinateurs Priva, Hoogendoorn ou Ridder ?",
-            "a": "Oui. Ils supportent la commande standard ouverture/fermeture par contacts secs avec fins de course mécaniques service et sécurité, ainsi que le retour potentiométrique 10 kOhm ou MODBUS RS485 en option."
+            "a": "Oui. Nos motoréducteurs prennent en charge la commande standard avant/arrière par contacts secs avec fins de course mécaniques internes de fonctionnement et de sécurité, ainsi qu’un retour potentiométrique 10 kOhm ou des modules RS485 MODBUS en option. Pilotez-les zone par zone avec le <Link href=\"/products/multi-zone-climate-controller\">Régulateur climatique multizone MODBUS</Link>."
           }
         ]
       }
@@ -968,15 +968,15 @@
         "items": [
           {
             "q": "Quelles informations accélèrent l’établissement du devis ?",
-            "a": "Précisez le type de serre (Venlo verre, polycarbonate ou multichapelle), la largeur de chapelle, le nombre de nefs, la longueur, le taux d’ombrage ou d’occultation visé et la tension (380–415V triphasé ou 24V DC)."
+            "a": "Indiquez le type de serre (verre Venlo, polycarbonate ou multichapelle film), la largeur de chapelle, le nombre de chapelles, la longueur de la serre, le taux d’occultation ou d’ombrage visé et la tension locale (380-415 V triphasé ou 24 V DC). Commencez votre cahier des charges avec l’<Link href=\"/products/photoperiod-blackout-screen-999\">Écran d’occultation photopériodique 99,9 %</Link> pour définir l’objectif de privation lumineuse."
           },
           {
             "q": "Pouvez-vous expédier des échantillons de toile et un moteur d’essai avant commande ?",
-            "a": "Oui. Nos classeurs d’échantillons d’écrans aluminisés et d’occultation 99,9 % partent par messagerie express, et un moteur d’évaluation peut être fourni avant l’expédition complète."
+            "a": "Oui. Les carnets d’échantillons de toiles thermiques aluminisées et occultantes à 99,9 % sont expédiés par courrier international, et des moteurs d’échantillon peuvent être envoyés pour évaluation sur banc avant la consolidation du conteneur. Demandez les carnets d’échantillons pour l’<Link href=\"/products/aluminized-energy-climate-screen\">Écran thermique aluminisé d’économie d’énergie</Link> et l’écran d’occultation à 99,9 %."
           },
           {
             "q": "Quels Incoterms et lots de pièces de rechange proposez-vous ?",
-            "a": "Nous cotons en EXW, FOB, CIF ou DDP selon le port et le volume, et conseillons un kit de 3–5 % de pièces de rechange (fins de course, pignons et accouplements)."
+            "a": "Nous établissons nos devis en EXW, FOB, CIF ou DDP selon le port de destination et le volume du conteneur, et recommandons un kit de pièces de rechange de 3 à 5 % comprenant des fins de course, des pignons et des accouplements pour une exploitation saisonnière ininterrompue. Incluez l’<Link href=\"/products/galvanized-rack-pinion-assembly\">Ensemble crémaillère et pignon galvanisé</Link> dans votre kit de rechange pour un remplacement simple sur site."
           }
         ]
       }

@@ -128,7 +128,7 @@
         "h1a": "Precieze",
         "h1b": "verduisterings- &",
         "h1c": "energiescherm-aandrijving",
-        "sub": "Geautomatiseerde 99,9% verduisteringsschermen, gealuminiseerde energieschermen en IP65 tandheugel-reductiemotoren voor de professionele glastuinbouw.",
+        "sub": "Geautomatiseerde 99,9% fotoperiode verduisteringsschermen, gealuminiseerde thermische klimaatschermen en IP65 tandheugel-aandrijfmotoren ontworpen voor commerciële kassen, waaronder ons <Link href=\"/products/aluminized-energy-climate-screen\">Gealuminiseerd Energiescherm (Venlo)</Link>.",
         "ctaQuote": "Technische offerte aanvragen",
         "ctaProducts": "Bekijk alle 9 systemen"
       },
@@ -856,7 +856,7 @@
       "h1a": "Techniek voor",
       "h1b": "Kasschermen &",
       "h1c": "Aandrijvingen",
-      "intro": "Gespecialiseerde B2B-exportleverancier van 99,9% verduisteringsschermen, gealuminiseerde energieschermen en IP65 tandheugelaandrijvingen voor Venlo- en multispankassen.",
+      "intro": "Gespecialiseerde B2B-exportleverancier van 99,9% fotoperiode verduisteringsschermen, gealuminiseerde klimaatschermen en IP65 tandheugel-aandrijfsystemen voor commerciële Venlo- en meerkaps-kassen. Onze <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Venlo Tandheugel-Schermmotor</Link> is gedimensioneerd voor brede trek-duwinstallaties.",
       "tech": {
         "h2a": "Gecoördineerde",
         "h2b": "Scherm- & Motor-",
@@ -897,23 +897,23 @@
         "items": [
           {
             "q": "Wat is het verschil tussen een verduisteringsscherm en een gealuminiseerd energiescherm?",
-            "a": "Een verduisteringsscherm gebruikt een lichtdicht 3-laags zwart/wit/aluminium laminaat voor 99,9% lichtafsluiting bij kortedaggewassen. Een gealuminiseerd energiescherm gebruikt reflecterende aluminium- en transparante stroken voor 50–75% zonwering overdag en 55–75% warmtebesparing 's nachts."
+            "a": "Een fotoperiode verduisteringsscherm gebruikt ondoorzichtige 3-laags zwart/wit/gealuminiseerde laminering om 99,9% lichtafsluiting voor bloei-inductie te bereiken, terwijl een gealuminiseerd energiescherm reflecterende aluminium- en heldere polyesterstroken gebruikt om zonwering overdag (50-75%) te combineren met stralingswarmtebesparing ’s nachts (55-75%). Ons <Link href=\"/products/aluminized-energy-climate-screen\">Gealuminiseerd Energiescherm (Venlo)</Link> levert die reflecterende thermische balans in standaard Venlo-breedtes."
           },
           {
             "q": "Hoe bereken je het juiste motorkoppel voor een Venlo-scherminstallatie?",
-            "a": "We berekenen het benodigde askoppel op basis van traliebreedte (3,2–4,8 m), treklengte, doekgewicht, aantal kappen per aandrijfbuis en wrijvingsmarge. Kleinere afdelingen draaien op 200 Nm; brede Venlo-blokken vragen meestal 450 of 600 Nm."
+            "a": "We berekenen het totale trek-duw-askoppel op basis van kapbreedte (3,2-4,8 m), totale treklengte, doekgewicht per vierkante meter, het aantal gelijktijdige kappen per aandrijfas en de wrijvingsveiligheidsmarge. Kleine zones gebruiken eenheden van 200 Nm, terwijl brede Venlo-blokken doorgaans driefase reductiemotoren van 450 Nm of 600 Nm vereisen - onze <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Venlo Tandheugel-Schermmotor</Link> dekt het bereik voor brede blokken."
           },
           {
             "q": "Zijn de motoren en doeken geschikt voor hoge kasvochtigheid en warme klimaten?",
-            "a": "Ja. Alle aandrijfmotoren hebben een IP65-behuizing tegen condens en spatwater. Gealuminiseerde bovenlagen reflecteren sterke zomerinstraling, terwijl open energieschermen gecontroleerde vochtafvoer mogelijk maken."
+            "a": "Ja. Aandrijfbehuizingen zijn afgedicht volgens IP65 tegen condensatie en afspuiten, terwijl gealuminiseerde buitenlagen hoge zonbelasting in droge regio’s reflecteren. Voor gewassen met hoge luchtvochtigheid voorkomen thermische schermen met open stroken of dubbellaagse ventilatiesequenties condensdruppels - dezelfde IP65-afdichting geldt voor onze <Link href=\"/products/blackout-screen-motor-24v\">24V DC Verduisteringsscherm-Motor</Link>."
           },
           {
             "q": "Leveren jullie schema's en stuklijsten mee voor lokale installateurs?",
-            "a": "Ja. Elke projectofferte bevat een complete stuklijst (motoren, tandheugels, rondsels, koppelingen, doekrollen) met aansluitschema's, eindschakelaar-instructies en video-ondersteuning op afstand."
+            "a": "Ja. Elke projectofferte bevat een op elkaar afgestemde stuklijst (motoren, tandheugels, rondsels, koppelingen, schermrollen, randprofielen), samen met aansluitschema’s voor motoren, handleidingen voor het afstellen van eindschakelaars en ondersteuning op afstand via video bij inbedrijfstelling. Vraag om de <Link href=\"/products/galvanized-rack-pinion-assembly\">Verzinkte Tandheugel & Rondselset</Link> in uw stuklijst voor een gecoördineerde trek-duwdimensionering."
           },
           {
             "q": "Kunnen VERDANT motoren direct op een Priva-, Hoogendoorn- of Ridder-computer?",
-            "a": "Ja. De motoren werken met standaard links/rechts-relaissturing, ingebouwde bedrijfs- en veiligheidseindschakelaars en optionele 10 kOhm potentiometer of RS485 MODBUS-module."
+            "a": "Ja. Onze reductiemotoren ondersteunen standaard vooruit-/achteruit-aansturing via potentiaalvrije contacten met interne mechanische bedrijfs- en veiligheidseindschakelaars, plus optionele 10 kOhm-potentiometerterugkoppeling of RS485 MODBUS-modules. Regel ze zone per zone met de <Link href=\"/products/multi-zone-climate-controller\">Multizone Kas-Klimaatregelaar</Link>."
           }
         ]
       }
@@ -968,15 +968,15 @@
         "items": [
           {
             "q": "Welke kasgegevens zijn handig voor een snelle offerte?",
-            "a": "Vermeld kastype (Venlo-glas, polycarbonaat of folie), traliebreedte, aantal kappen, kaslengte, gewenst scherm- of verduisteringspercentage en lokale spanning (380–415V 3-fase of 24V DC)."
+            "a": "Geef het kastype (Venlo-glas, polycarbonaat of meerkaps-folie), de kapbreedte, het aantal kappen, de kaslengte, de gewenste verduisterings- of schermingsgraad en de lokale spanning (380-415V 3-fase of 24V DC) op. Begin uw specificatie met het <Link href=\"/products/photoperiod-blackout-screen-999\">99,9% Fotoperiode Verduisteringsscherm</Link> om het doel voor lichtafsluiting vast te leggen."
           },
           {
             "q": "Kunnen jullie eerst doekstalen en proefmotoren versturen?",
-            "a": "Ja. Stalenboeken van gealuminiseerde energieschermen en 99,9% verduisteringsdoek verzenden we per koerier; ook testmotoren zijn vóór projectlevering beschikbaar."
+            "a": "Ja. Staalboeken met gealuminiseerde thermische doeken en 99,9% verduisteringsdoeken worden via internationale koerier verzonden, en proefaandrijfmotoren kunnen vóór containerconsolidatie worden opgestuurd voor testbankevaluatie. Vraag staalboeken aan voor ons <Link href=\"/products/aluminized-energy-climate-screen\">Gealuminiseerd Energiescherm (Venlo)</Link> en het 99,9% verduisteringsscherm."
           },
           {
             "q": "Welke leveringscondities en reservedelen bieden jullie aan?",
-            "a": "We offreren EXW, FOB, CIF of DDP op basis van haven en containervolume, en adviseren een 3–5% reservepakket met eindschakelaars, rondsels en koppelingen."
+            "a": "We offreren EXW, FOB, CIF of DDP afhankelijk van de bestemmingshaven en het containervolume, en raden een reserveonderdelenset van 3-5% aan met eindschakelaars, rondsels en koppelingen voor ononderbroken seizoensgebruik. Neem de <Link href=\"/products/galvanized-rack-pinion-assembly\">Verzinkte Tandheugel & Rondselset</Link> op in uw reserveonderdelenset voor eenvoudige vervanging op locatie."
           }
         ]
       }

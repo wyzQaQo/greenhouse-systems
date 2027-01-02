@@ -128,7 +128,7 @@
         "h1a": "Accionamientos",
         "h1b": "de oscurecimiento",
         "h1c": "y ahorro térmico",
-        "sub": "Pantallas de oscurecimiento fotoperiódico 99,9 %, pantallas térmicas aluminizadas y motorreductores IP65 de cremallera y piñón para invernaderos comerciales.",
+        "sub": "Pantallas automatizadas de oscurecimiento fotoperiódico al 99,9 %, cortinas climáticas térmicas aluminizadas y motorreductores de cremallera y piñón IP65 diseñados para invernaderos comerciales, incluida la <Link href=\"/products/aluminized-energy-climate-screen\">Pantalla Térmica Aluminizada Ahorro Energético</Link>.",
         "ctaQuote": "Solicitar estudio técnico",
         "ctaProducts": "Ver los 9 sistemas"
       },
@@ -856,7 +856,7 @@
       "h1a": "Ingeniería en",
       "h1b": "Sombreo y Motores",
       "h1c": "para Invernaderos",
-      "intro": "Proveedor B2B especializado en pantallas de oscurecimiento fotoperiódico 99,9 %, pantallas térmicas aluminizadas y accionamientos IP65 de cremallera y piñón.",
+      "intro": "Proveedor exportador B2B especializado en pantallas de oscurecimiento fotoperiódico al 99,9 %, cortinas climáticas aluminizadas y sistemas de accionamiento de cremallera y piñón IP65 para invernaderos comerciales Venlo y multitúnel. Nuestro <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Motorreductor Cremallera y Piñón Venlo</Link> está dimensionado para instalaciones push-pull de gran luz.",
       "tech": {
         "h2a": "Ingeniería coordinada de",
         "h2b": "Pantallas y",
@@ -897,23 +897,23 @@
         "items": [
           {
             "q": "¿Cuál es la diferencia entre una pantalla de oscurecimiento y una pantalla térmica aluminizada?",
-            "a": "La pantalla de oscurecimiento emplea un laminado opaco tricapa negro/blanco/aluminio para lograr 99,9 % de bloqueo de luz en cultivos de fotoperíodo. La pantalla térmica aluminizada combina tiras reflectantes y transparentes para ofrecer 50–75 % de sombreo diurno y 55–75 % de ahorro de calefacción nocturna."
+            "a": "Una pantalla de oscurecimiento fotoperiódico emplea una laminación opaca de 3 capas negro/blanco/aluminizado diseñada para alcanzar una privación de luz del 99,9 % para la inducción floral, mientras que una pantalla energética aluminizada utiliza tiras reflectantes de aluminio y poliéster transparente para equilibrar el sombreado solar diurno (50-75 %) con el ahorro de calor radiante nocturno (55-75 %). La <Link href=\"/products/aluminized-energy-climate-screen\">Pantalla Térmica Aluminizada Ahorro Energético</Link> ofrece ese equilibrio térmico reflectante en anchos estándar Venlo."
           },
           {
             "q": "¿Cómo dimensionan un motorreductor de cremallera y piñón para un invernadero Venlo?",
-            "a": "Calculamos el par total en el eje según el ancho de capilla (3,2–4,8 m), la carrera de tracción, el gramaje del tejido, las naves accionadas simultáneamente y el margen por fricción. Los módulos pequeños utilizan 200 Nm; los bloques amplios suelen requerir 450 o 600 Nm."
+            "a": "Calculamos el par total del eje push-pull a partir del ancho de nave (3,2-4,8 m), la longitud total de tracción, el gramaje del tejido, el número de naves simultáneas por eje y el margen de seguridad por fricción. Las zonas pequeñas utilizan unidades de 200 Nm, mientras que los bloques Venlo anchos suelen requerir motorreductores trifásicos de 450 Nm o 600 Nm; nuestro <Link href=\"/products/rack-pinion-drive-gearmotor-600nm\">Motorreductor Cremallera y Piñón Venlo</Link> cubre el rango de bloques anchos."
           },
           {
             "q": "¿Soportan sus sistemas ambientes muy húmedos o invernaderos en zonas desérticas?",
-            "a": "Sí. Las carcasas de los motores cuentan con sellado IP65 frente a condensación, y las caras exteriores aluminizadas reflejan la radiación intensa. Para cultivos con alta humedad, las pantallas abiertas o las secuencias de ventilación evitan el goteo."
+            "a": "Sí. Las carcasas de accionamiento están selladas con grado IP65 contra la condensación y el lavado a presión, mientras que las superficies exteriores aluminizadas reflejan las altas cargas solares en regiones áridas. Para cultivos de alta humedad, las pantallas térmicas de tiras abiertas o las secuencias de ventilación de doble capa evitan el goteo por condensación; el mismo sellado IP65 se aplica a nuestro <Link href=\"/products/blackout-screen-motor-24v\">Motor de Pantalla de Oscurecimiento 24V DC</Link>."
           },
           {
             "q": "¿Entregan esquemas de cableado y listas de materiales para instaladores internacionales?",
-            "a": "Sí. Cada oferta incluye una lista completa de materiales (motores, cremalleras, piñones, acoplamientos y rollos de pantalla) junto con esquemas de conexión, ajuste de finales de carrera y asistencia remota por vídeo."
+            "a": "Sí. Cada presupuesto de proyecto incluye una lista de materiales coordinada (motores, cremalleras, piñones, acoplamientos, rollos de pantalla, perfiles de borde), junto con esquemas de cableado de motores, guías de ajuste de finales de carrera y soporte remoto por vídeo para la puesta en marcha. Solicite el <Link href=\"/products/galvanized-rack-pinion-assembly\">Conjunto de Cremallera y Piñón Galvanizado</Link> en su lista de materiales para un dimensionamiento push-pull coordinado."
           },
           {
             "q": "¿Se integran los motores VERDANT con ordenadores Priva, Hoogendoorn o Ridder?",
-            "a": "Sí. Nuestros motorreductores admiten mando estándar por contacto seco con finales de carrera mecánicos operativos y de seguridad, más potenciómetro opcional de 10 kOhm o módulo RS485 MODBUS."
+            "a": "Sí. Nuestros motorreductores admiten control estándar de avance/retroceso mediante contactos secos con finales de carrera mecánicos internos de operación y seguridad, además de retroalimentación opcional por potenciómetro de 10 kOhm o módulos RS485 MODBUS. Contrólelos zona por zona con el <Link href=\"/products/multi-zone-climate-controller\">Controlador Climático Multizona MODBUS</Link>."
           }
         ]
       }
@@ -968,15 +968,15 @@
         "items": [
           {
             "q": "¿Qué datos ayudan a preparar el presupuesto con mayor rapidez?",
-            "a": "Indique el tipo de estructura (Venlo vidrio, policarbonato o multitúnel), ancho de capilla, número de naves, longitud, porcentaje de sombreo u oscurecimiento y tensión eléctrica (380–415V trifásico o 24V DC)."
+            "a": "Indique el tipo de invernadero (vidrio Venlo, policarbonato o multitúnel de plástico), el ancho de nave, el número de naves, la longitud del invernadero, el porcentaje objetivo de oscurecimiento o sombreado y la tensión local (380-415 V trifásica o 24 V DC). Comience su especificación con la <Link href=\"/products/photoperiod-blackout-screen-999\">Pantalla de Oscurecimiento Fotoperiódico 99,9 %</Link> para definir el objetivo de privación de luz."
           },
           {
             "q": "¿Pueden enviar muestras de tejido y motores de evaluación antes del pedido completo?",
-            "a": "Sí. Enviamos muestrarios de pantallas aluminizadas y de oscurecimiento 99,9 % por mensajería urgente, así como motores de muestra para validación técnica previa."
+            "a": "Sí. Los muestrarios de tejidos térmicos aluminizados y de oscurecimiento al 99,9 % se envían por mensajería internacional, y los motores de muestra pueden despacharse para evaluación en banco de pruebas antes de la consolidación del contenedor. Solicite muestrarios de la <Link href=\"/products/aluminized-energy-climate-screen\">Pantalla Térmica Aluminizada Ahorro Energético</Link> y de la pantalla de oscurecimiento al 99,9 %."
           },
           {
             "q": "¿Qué condiciones de envío y kits de repuestos ofrecen?",
-            "a": "Cotizamos en EXW, FOB, CIF o DDP según puerto de destino y volumen, recomendando un lote del 3–5 % de repuestos (finales de carrera, piñones y acoplamientos)."
+            "a": "Cotizamos EXW, FOB, CIF o DDP según el puerto de destino y el volumen del contenedor, y recomendamos un kit de repuestos del 3-5 % compuesto por finales de carrera, piñones y acoplamientos para un funcionamiento estacional ininterrumpido. Incluya el <Link href=\"/products/galvanized-rack-pinion-assembly\">Conjunto de Cremallera y Piñón Galvanizado</Link> en su kit de repuestos para facilitar la sustitución en campo."
           }
         ]
       }
